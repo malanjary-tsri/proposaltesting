@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forli_Ward_882f6v / Forli_Ward_qf5d7r</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Forli_Ward_882f6v</a>
+    <a href="#" data-target="panel-1">Forli_Ward_qf5d7r</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Structure-Based Virtual Screening for Small-Molecule Modulators of HIV-1 Envelope Glycoprotein Trimer Conformational States</h1>
+<p><strong>Stefano Forli + Andrew Ward</strong> 2025-01-15<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>The HIV-1 envelope glycoprotein (Env) trimer is the sole target for broadly neutralizing antibodies (bnAbs) and a central focus of vaccine design. The Ward lab has generated an extensive library of high-resolution cryo-EM structures of BG505 SOSIP trimers in complex with bnAbs targeting distinct epitopes (V2 apex, CD4bs, V3/N332 glycan supersite, MPER), as well as structures capturing different conformational states of the trimer (closed prefusion, partially open, CD4-triggered). A longstanding challenge in the field is the ability to pharmacologically lock the Env trimer in specific conformational states — for instance, stabilizing the closed prefusion conformation to improve immunogen quality, or trapping intermediate states that expose cryptic bnAb epitopes. Small molecules that modulate Env trimer conformation could serve both as chemical biology tools for dissecting antibody-Env interactions and as potential adjuncts to immunogen stabilization strategies.</p>
+<p>The Forli lab's AutoDock-GPU platform, combined with its WaterKit hydration thermodynamics tool, reactive docking capabilities, and bias-enhanced docking (AutoDock Bias) protocols, provides a uniquely powerful computational pipeline for identifying small molecules that bind specific pockets on the Env trimer. Critically, the Forli lab has demonstrated expertise in docking against cryo-EM-derived structures (including evaluation of AlphaFold2 models for docking), handling glycoprotein targets with extensive glycan shields, and performing large-scale virtual screening campaigns on distributed computing platforms. The Ward lab's cryo-EM structures reveal several druggable pockets on the trimer — including the interprotomer interface near the fusion peptide, the HR1 coiled-coil region, and the gp120-gp41 interface — that have been structurally characterized but never systematically explored via high-throughput virtual screening with state-of-the-art docking methods.</p>
+<p>This collaboration would combine the Ward lab's atomic-resolution structural knowledge of Env trimer conformational dynamics and its capacity for rapid cryo-EM-based validation with the Forli lab's frontier docking technology and virtual screening infrastructure. Neither lab alone could efficiently execute this: the Ward lab lacks the specialized docking methodology and large-scale virtual screening pipeline, while the Forli lab lacks the target-specific structural biology expertise, the panel of cryo-EM structures capturing distinct conformational states, and the biophysical/immunological validation infrastructure.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Forli contributes:</strong> AutoDock-GPU for large-scale virtual screening against multiple Env trimer conformations; WaterKit analysis to identify druggable hydration sites at interprotomer interfaces and cryptic pockets; AutoDock Bias to incorporate pharmacophore constraints derived from known Env-stabilizing mutations; Meeko-based ligand preparation for diverse compound libraries (e.g., Enamine REAL, ZINC); Ringtail for managing and filtering millions of docking poses; MM-GBSA rescoring for hit prioritization.</li>
+<li><strong>Ward contributes:</strong> High-resolution cryo-EM structures of BG505 SOSIP trimers in closed, partially open, and CD4-triggered states as docking targets; negative-stain EM and cryo-EM for rapid structural validation of compound-trimer complexes; EMPEM pipeline to assess whether small-molecule-stabilized trimers alter polyclonal antibody recognition profiles; recombinant Env trimer expression in Expi293F cells; biophysical characterization (DSF, BLI) of compound binding.</li>
+<li><strong>Gap filled:</strong> Systematic computational identification and structural validation of small molecules that bind and conformationally lock the HIV-1 Env trimer — a goal that requires both large-scale docking expertise and rapid cryo-EM feedback, neither of which exists in a single lab.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>The Forli lab will prepare docking targets from three Ward lab cryo-EM structures of BG505 SOSIP: (1) a high-resolution closed prefusion state, (2) a partially open state captured with a CD4-mimetic antibody, and (3) a CD4-triggered conformation. Using WaterKit, the Forli lab will map displaced and conserved water molecules at the interprotomer gp120-gp41 interface and the fusion peptide pocket across all three states, identifying state-specific druggable hydration sites. They will then run AutoDock-GPU virtual screens of ~5 million Enamine REAL compounds against the top 2–3 pockets unique to the closed prefusion conformation, using AutoDock Bias constraints derived from known stabilizing contacts (e.g., the A501 disulfide, I559P mutation site). After Ringtail-based filtering and MM-GBSA rescoring, the top 50–100 compounds will be purchased and shipped to the Ward lab. The Ward lab will incubate hits with purified BG505 SOSIP.664 trimers, measure thermal stabilization by DSF, and perform negative-stain EM on the top 5–10 stabilizers to assess whether the closed prefusion conformation is maintained. This first phase is achievable in 4–6 weeks of computational work followed by 2–3 weeks of experimental validation.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Forli benefits:</strong> A high-profile, structurally rich application of AutoDock-GPU and WaterKit against a medically critical glycoprotein target with immediate experimental feedback. Successful identification of Env-stabilizing compounds would demonstrate the power of the AutoDock pipeline for challenging, glycan-shielded viral targets — a use case that is underrepresented in the docking literature and would strengthen future grant applications and software publications.</li>
+<li><strong>Ward benefits:</strong> Access to computationally prioritized small molecules that could serve as chemical stabilizers for Env trimer immunogens, directly advancing the lab's germline-targeting vaccine design program. If hits stabilize the closed prefusion state, they could be incorporated into nanoparticle immunogens or used as tool compounds to probe conformational selection in EMPEM studies of vaccine-elicited sera, adding a new pharmacological dimension to the lab's immunogen design toolkit.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Which specific BG505 SOSIP cryo-EM maps/models (EMD/PDB accessions) will serve as docking targets? Ward lab to curate 3–5 structures spanning key conformational states.</li>
+<li>Are there existing biophysical data on known Env small-molecule binders (e.g., BMS-626529/fostemsavir class) that could serve as positive controls for docking benchmarking?</li>
+<li>What compound library size is feasible for the first screen? Forli lab to estimate GPU-hours on available infrastructure.</li>
+<li>How will glycan flexibility be handled during docking — rigid glycan shells from cryo-EM, or selective trimming? Requires joint discussion.</li>
+<li>If negative-stain EM confirms stabilization, timeline for high-resolution cryo-EM structure of the compound-trimer complex?</li>
+<li>IP and publication agreement for any novel stabilizing compounds identified.</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Forli lab:</strong> Medium effort. 1 postdoc/graduate student for 4–6 weeks of WaterKit analysis, docking target preparation, virtual screening runs, and hit prioritization. Requires access to GPU cluster (existing AutoDock-GPU infrastructure). Compound purchasing costs (~$5K–10K for 50–100 compounds).</li>
+<li><strong>Ward lab:</strong> Low-to-medium effort. Protein expression and purification of BG505 SOSIP trimers (routine in the lab, ~1 week). DSF and negative-stain EM screening of compounds (~2–3 weeks, 1 postdoc). Higher effort only if hits advance to cryo-EM structure determination (additional 2–4 weeks).</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Covalent Blocker Discovery for the OTOP1 Proton Channel via Reactive Docking and Cryo-EM</h1>
+<p><strong>Andrew Ward + Stefano Forli</strong> 2025-01-24<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>OTOP1 (Otopetrin 1) is a proton-selective ion channel involved in sour taste perception with a unique architecture distinct from classical ion channels. The Ward lab has determined cryo-EM structures of zebrafish OTOP1 and conducted molecular docking-based virtual screening campaigns identifying reversible small molecule modulators validated by whole-cell patch-clamp electrophysiology. However, OTOP1's unconventional pore architecture presents limited druggable surface area for reversible ligands, creating a ceiling on potency and selectivity that has been difficult to overcome with standard approaches.</p>
+<p>The Forli lab has developed a GPU-accelerated reactive docking pipeline (AutoDock-GPU) validated on hundreds of covalent protein-ligand complexes, supporting diverse electrophilic warheads (acrylamides, chloroacetamides, vinyl sulfonamides, aryl fluorosulfates) targeting cysteine and lysine nucleophiles. Their integrated computational cascade — Meeko-based warhead enumeration, reactive docking, Ringtail database filtering, WaterKit hydration thermodynamic analysis, and MM-GBSA rescoring — can systematically evaluate whether appending covalent warheads to existing reversible scaffolds could convert moderate hits into potent, irreversible OTOP1 blockers.</p>
+<p>This collaboration addresses a genuine mechanistic bottleneck: the OTOP1 pore contains cysteine residues at constriction points that gate proton flux, and covalent modification of these residues could achieve state-dependent channel blockade that reversible ligands cannot. Neither lab can execute this strategy alone — the Ward lab lacks the reactive docking infrastructure to computationally design and prioritize warhead-decorated analogs, and the Forli lab lacks the cryo-EM structures, existing hit scaffolds, mutagenesis data, and electrophysiology platform needed to drive and validate the campaign.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Ward contributes:</strong> Cryo-EM structures of OTOP1 with resolved pore-lining cysteine residues; reversible hit scaffolds with defined binding site locations from prior virtual screening; cysteine mutagenesis data identifying functionally critical residues for proton conductance; whole-cell patch-clamp electrophysiology assay for functional validation of covalent candidates; Expi293F/HEK293T cell expression systems for recombinant OTOP1 production; capacity for cryo-EM co-structure determination of covalent hits bound to OTOP1</li>
+<li><strong>Forli contributes:</strong> AutoDock-GPU reactive docking pipeline validated for cysteine-targeting covalent warheads; Meeko ligand preparation for systematic warhead enumeration from existing scaffolds; WaterKit hydration thermodynamic profiling of OTOP1 binding pockets; Ringtail database management and MM-GBSA rescoring cascade for candidate prioritization; expertise in warhead-residue geometry assessment and state-selective covalent targeting across protein conformational ensembles</li>
+<li><strong>Gap filled:</strong> Systematic computational exploration of covalent druggability of the OTOP1 proton channel pore — converting reversible scaffolds with limited potency into potentially irreversible, state-dependent blockers — with integrated structural and functional validation. Neither lab can design, prioritize, synthesize-ready covalent candidates AND validate them structurally and functionally alone.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Ward lab provides: (1) the OTOP1 cryo-EM structure with annotated pore-lining cysteine and lysine residues, (2) 3–5 reversible hit scaffolds with their docked binding poses relative to those cysteines, and (3) mutagenesis data indicating which pore cysteines are functionally critical for proton conductance. Forli lab then runs WaterKit on the OTOP1 pore region to characterize pocket hydration thermodynamics, uses Meeko to enumerate warhead-decorated analogs (acrylamide, chloroacetamide, vinyl sulfonamide) at synthetically accessible vectors on each scaffold (~50–200 analogs per scaffold), and executes the full reactive docking cascade (AutoDock-GPU → Ringtail top 5% filtering → WaterKit penalty → MM-GBSA rescoring) to produce a ranked shortlist of 5–10 covalent candidates with predicted binding modes and warhead-cysteine bond geometries. Ward lab overlays predicted poses on existing cryo-EM density to check geometric feasibility, then tests the top 2–3 commercially available or readily synthesized candidates in whole-cell patch-clamp assays measuring proton current inhibition. Timeline: 2–4 weeks for computational phase, 2–3 weeks for structural cross-validation and electrophysiology.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Ward benefits:</strong> Breaks through the reversible ligand potency ceiling for OTOP1 — a structurally novel ion channel where conventional drug discovery approaches have yielded only moderate hits. Covalent blockers with defined binding modes would provide tool compounds for probing OTOP1 gating mechanisms and a foundation for therapeutic development in acid-sensing biology. A cryo-EM co-structure of a covalent OTOP1-blocker complex would be the first of its kind.</li>
+<li><strong>Forli benefits:</strong> Demonstrates the reactive docking pipeline's applicability to a structurally novel membrane protein target class (proton channels) beyond the kinase/protease targets where covalent strategies are established. A validated covalent hit against OTOP1 — confirmed by cryo-EM density and electrophysiology — would be a compelling proof-of-concept for the AutoDock-GPU reactive docking cascade in a non-obvious therapeutic context, suitable for a high-impact publication.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Ward lab to confirm with PI which specific OTOP1 reversible hit scaffolds and mutagenesis datasets can be shared</li>
+<li>Determine which pore-lining cysteine(s) are highest priority based on mutagenesis functional impact and geometric accessibility from existing structures</li>
+<li>Assess local resolution around target cysteine residues to confirm side-chain placement confidence for reactive docking</li>
+<li>Identify sourcing route for top covalent candidates (commercial availability vs. custom synthesis) — if synthesis is needed, a medicinal chemistry collaborator may be required</li>
+<li>Confirm OTOP1 expression/purification yields are sufficient for cryo-EM co-structure attempts with covalent hits</li>
+<li>Both PIs to review and approve scope before data exchange begins</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Ward lab:</strong> Medium effort — providing existing structures, scaffolds, and mutagenesis data (low); running patch-clamp electrophysiology on 2–3 candidates (medium); cryo-EM co-structure if hits validate (medium-high, optional second phase)</li>
+<li><strong>Forli lab:</strong> Medium effort — WaterKit analysis and warhead enumeration (low-medium); full reactive docking cascade on GPU cluster (medium); post-docking analysis and candidate selection (low-medium)</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

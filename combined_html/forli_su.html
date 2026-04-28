@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forli_Su_685drq / Forli_Su_ore6xi</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Forli_Su_685drq</a>
+    <a href="#" data-target="panel-1">Forli_Su_ore6xi</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Knowledge Graph-Guided Prioritization of Covalent Drug Repurposing Candidates Across the Ligandable Proteome</h1>
+<p><strong>Stefano Forli + Andrew I. Su</strong> 2025-01-15<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>The Forli lab has developed a unique reactive docking protocol within AutoDock-GPU that can model covalent ligand-target interactions across diverse electrophilic warheads (e.g., acrylamides, chloroacetamides, aryl fluorosulfates) and nucleophilic residues (cysteine, lysine, tyrosine, serine). This capability has been validated on hundreds of protein-ligand complexes and applied to proteome-wide virtual chemoproteomics screens, generating ligandability predictions for reactive residues across cancer cell line proteomes (MDA-MB-231, HeLa, HEK-293T, Jurkat, Ramos). However, a critical bottleneck remains: after a large-scale reactive docking campaign identifies thousands of potential covalent ligand-target pairs, there is no principled way to prioritize which hits are most likely to have therapeutic relevance or to connect predicted covalent binding events to disease biology and existing pharmacological knowledge.</p>
+<p>The Su lab's BioThings Explorer and MechRepoNet knowledge graph infrastructure provide exactly this missing layer. BioThings Explorer federates over sixty biomedical knowledge sources and supports multi-step reasoning queries that can traverse from a protein target to its disease associations, known drug interactions, pathway memberships, and expression profiles. The DBR-X framework (published in Bioinformatics, 2026) applies explainable graph neural networks to mechanistic drug repositioning, generating interpretable paths that link drugs to diseases through intermediate biological entities. DrugMechDB provides curated drug mechanism paths that could serve as templates for evaluating whether a newly predicted covalent interaction falls along a known or plausible mechanism of action.</p>
+<p>Together, these capabilities enable a workflow that neither lab can execute alone: Forli's reactive docking generates proteome-scale covalent binding predictions with structural specificity (binding poses, predicted affinities, warhead-residue geometry), while Su's knowledge graph infrastructure contextualizes these predictions within the broader landscape of disease biology, existing drugs, and mechanistic pathways—transforming raw docking output into actionable repurposing hypotheses with explainable rationales.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Forli contributes:</strong> Reactive docking predictions for covalent ligand-target pairs across the human proteome, including docking scores, binding poses, and warhead-residue interaction geometries generated by AutoDock-GPU's reactive docking protocol; curated libraries of covalent fragment scaffolds with diverse electrophilic warheads; expertise in scoring function evaluation and pose quality assessment; the Ringtail SQLite database infrastructure for managing and querying large-scale virtual screening results.</li>
+<li><strong>Su contributes:</strong> BioThings Explorer federated knowledge graph for multi-hop reasoning from target proteins to disease associations, pathways, and known pharmacology; the DBR-X explainable graph neural network framework for scoring and ranking drug-disease associations with interpretable mechanistic paths; DrugMechDB curated mechanism paths as templates for evaluating plausibility of novel covalent drug-target-disease connections; knowledge graph completion methods validated for Alzheimer's disease drug repurposing.</li>
+<li><strong>Gap filled:</strong> Currently, proteome-wide reactive docking produces thousands of covalent binding predictions that are ranked only by docking score and structural criteria, with no systematic connection to disease relevance or mechanistic plausibility. Conversely, knowledge graph-based drug repurposing methods like DBR-X lack structural-level binding evidence and cannot distinguish between targets that are theoretically disease-relevant and those that are actually ligandable by covalent chemistry. This collaboration creates a structurally-informed, mechanistically-grounded repurposing pipeline that neither approach achieves independently.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p><strong>Pilot: Alzheimer's disease covalent repurposing candidates (2–3 weeks).</strong> The Forli lab selects the top 200 high-confidence covalent ligand-target predictions from their existing reactive docking campaigns across the human proteome (filtered by docking score, binding pose quality, and warhead-residue geometry using Ringtail queries). These predictions are formatted as structured triples (compound–covalent_interaction–target_protein, with UniProt IDs and SMILES). The Su lab ingests these into BioThings Explorer, performs multi-hop queries to retrieve disease associations, pathway memberships (KEGG, Reactome), and known drug-target overlap for each target, then runs the DBR-X framework to score and rank compound-target pairs by their connection strength to Alzheimer's disease specifically—a disease area where both labs have relevant work (Forli: BACE-1 docking benchmarks; Su: AD drug repurposing via knowledge graph completion and insurance claims mining). The output is a ranked list of covalent repurposing candidates for AD with explainable mechanistic paths (e.g., compound X covalently modifies kinase Y → Y phosphorylates tau → tau aggregation → AD), which the Forli lab then validates structurally by examining whether the predicted binding poses are consistent with functional inhibition of the target.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Forli benefits:</strong> Transforms proteome-wide reactive docking data from a catalog of possible covalent interactions into a prioritized set of therapeutically relevant hits with disease-specific mechanistic rationales. This directly addresses the "inverse drug discovery" concept central to the lab's chemoproteomics work—connecting ligandable sites to disease biology—and provides a compelling translational narrative for the AutoDock-GPU reactive docking platform in future publications and grant applications.</li>
+<li><strong>Su benefits:</strong> Gains a unique source of structurally grounded, physics-based binding evidence to incorporate into knowledge graph reasoning, addressing a known limitation of purely data-driven repurposing methods (no structural validation of predicted drug-target links). The covalent docking predictions represent a novel edge type for MechRepoNet and BioThings Explorer that is unavailable from existing databases, potentially improving the precision of DBR-X predictions. The Alzheimer's disease focus directly extends the lab's active grant on compound repositioning for AD using knowledge graphs.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Agree on data exchange format: can Forli's Ringtail SQLite output be directly mapped to Biolink Model entity types (ChemicalEntity, Protein, SmallMoleculeToProteinAssociation) for ingestion into BioThings Explorer?</li>
+<li>Determine the coverage overlap: how many of the top reactive docking targets have sufficient annotation in BioThings-federated sources to support multi-hop reasoning?</li>
+<li>Establish ground truth validation set: identify known covalent drugs with established mechanisms (e.g., ibrutinib, afatinib, osimertinib) to benchmark the combined pipeline's ability to recover known drug-disease connections.</li>
+<li>Assess whether the pilot should focus on a specific warhead class (e.g., acrylamides targeting cysteine) or span multiple warhead-nucleophile combinations.</li>
+<li>Explore whether AlphaFold2 predicted structures (which Forli has evaluated for docking suitability) could expand the targetable proteome beyond crystallographically characterized proteins.</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Forli lab:</strong> Low-to-medium. Much of the reactive docking data already exists from prior proteome-wide campaigns. Primary effort is curating and formatting the top predictions, running validation docking on prioritized hits, and interpreting binding poses (~1 postdoc, 2–3 weeks).</li>
+<li><strong>Su lab:</strong> Medium. Requires mapping Forli's predictions into the BioThings/Biolink schema, running BioThings Explorer queries and DBR-X scoring for the target set, and interpreting output paths (~1 postdoc or graduate student, 2–3 weeks). Infrastructure already exists but may need minor customization for the covalent interaction edge type.</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Mechanistically Prioritized Covalent Drug Repurposing via Proteome-Scale Reactive Docking and Explainable Knowledge Graph Reasoning</h1>
+<p><strong>Andrew Su + Stefano Forli</strong> 2025-01-24<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>Covalent drugs engage their targets through irreversible or slowly reversible electrophilic modification of nucleophilic amino acid residues, but this reactivity also generates off-target engagement across the proteome. The Forli lab has developed a proteome-scale reactive docking pipeline using AutoDock-GPU with covalent warhead modeling, validated across hundreds of covalent ligand–target complexes and capable of scoring electrophilic drugs against reactive cysteines and lysines in cancer cell proteomes (MDA-MB-231, HeLa, HEK-293T, Jurkat, Ramos). This generates ranked lists of 50–300 predicted off-target interactions per drug, but distinguishing biologically meaningful off-targets from noise remains a critical bottleneck — raw docking scores alone cannot tell you which off-target engagements explain clinical phenotypes or harbor repurposing potential.</p>
+<p>The Su lab's recently published DBR-X explainable graph neural network framework (<em>Bioinformatics</em>, 2026 — https://doi.org/10.1093/bioinformatics/btag008) directly addresses this gap by generating interpretable multi-hop reasoning paths (drug → target → pathway → phenotype → disease) through a heterogeneous knowledge graph, benchmarked against DrugMechDB's ~4,500 curated drug mechanism paths (<em>Scientific Data</em>, 2023 — https://doi.org/10.1038/s41597-023-02534-z). BioThings Explorer (<em>Bioinformatics</em>, 2023 — https://doi.org/10.1093/bioinformatics/btad570) provides a federated query layer across 60+ biomedical APIs to enrich sparse knowledge around understudied off-targets before reasoning. Additionally, the Su lab's insurance claims mining for Alzheimer's disease (<em>Alzheimer's Research &amp; Therapy</em>, 2023 — https://doi.org/10.1186/s13195-023-01255-0) provides a real-world epidemiological validation layer. By combining proteome-scale reactive docking predictions with explainable KG reasoning and claims-level clinical signal, this collaboration would create a uniquely rigorous three-way validation pipeline for covalent drug repurposing that neither lab could build alone.</p>
+<p>The pilot will focus on Alzheimer's disease as the primary disease target, leveraging the Su lab's existing claims data and the Forli lab's reactive docking data for kinase inhibitors and BACE-1 ligands with off-targets in neuroinflammation and neurodegeneration pathways.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Forli contributes:</strong> Proteome-scale reactive docking output (AutoDock-GPU) for ~20 FDA-approved covalent drugs docked against cancer cell proteomes, with ranked binding energy scores and warhead–nucleophile geometry metrics per off-target prediction; curated benchmark set of ~10–15 known drug–off-target–phenotype triplets from chemoproteomic literature (Lanning et al. <em>Nat Chem Biol</em> 2014, Backus et al. <em>Nature</em> 2016) including known positives and known negatives; UniProt-mapped target identifiers ensuring clean interoperability.</li>
+<li><strong>Su contributes:</strong> DBR-X GNN for explainable multi-hop path reasoning from off-target proteins to disease phenotypes; BioThings Explorer federated enrichment of understudied off-targets across 60+ APIs (gene expression, phenotype, pathway, GO annotation); DrugMechDB (~4,500 curated mechanism paths) for benchmarking path plausibility; insurance claims data from commercial databases linking drug prescriptions to AD incidence for epidemiological cross-validation.</li>
+<li><strong>Gap filled:</strong> Reactive docking predicts <em>where</em> covalent drugs bind off-target at proteome scale but cannot assess biological significance; KG reasoning can generate mechanistic paths from proteins to diseases but has no way to generate structural binding predictions. The combination transforms docking scores into mechanistically annotated, clinically cross-referenced repurposing hypotheses — a pipeline neither lab can construct independently.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p><strong>Week 1:</strong> Forli lab provides reactive docking output for 5 well-characterized FDA-approved covalent drugs (ibrutinib, afatinib, osimertinib, neratinib, carfilzomib) as UniProt-mapped off-target lists with AutoDock-GPU binding energy scores and warhead geometry tiers, plus curates ~10 known drug–off-target–phenotype triplets from chemoproteomic literature as benchmark ground truth. <strong>Week 2:</strong> Su lab runs BioThings Explorer batch queries to enrich each off-target with gene expression, phenotype, pathway, and GO data from federated APIs, then runs DBR-X path identification to generate ranked reasoning paths from each off-target to disease/phenotype nodes, focusing on AD-relevant paths. Cross-references predictions against DrugMechDB for path overlap and against AD insurance claims data for epidemiological signal. <strong>Week 3:</strong> Joint analysis — compute the four-way scoring matrix (docking confidence × DBR-X path confidence × DrugMechDB overlap × claims signal) and evaluate whether the pipeline correctly recovers the known positive triplets, rejects known negatives, and identifies novel AD-relevant off-target repurposing candidates that neither approach surfaces alone.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Su benefits:</strong> A concrete, high-value application of the DBR-X framework to structurally grounded drug repurposing — specifically, demonstrating that explainable KG reasoning can prioritize among proteome-scale binding predictions, which is a novel validation context for GNN-based repositioning. The four-way scoring matrix (docking + KG path + DrugMechDB + claims data) provides the most rigorous benchmarking of DBR-X's predictive and explanatory power to date. Additionally, the reactive docking data injects new structural edge types into the knowledge graph that are currently absent from BioThings/MechRepoNet, expanding the graph's utility for future drug repurposing projects.</li>
+<li><strong>Forli benefits:</strong> Transforms reactive docking from a structural prediction tool into a translationally actionable repurposing engine — off-target predictions gain mechanistic context (pathway, phenotype) and clinical validation (claims data) that docking alone cannot provide. The benchmark framework directly validates the biological relevance of AutoDock-GPU's covalent docking scores, providing the first systematic test of whether docking-confident off-targets are enriched for mechanistic KG evidence. If successful, this pipeline could be applied across the full ~20-drug × cancer proteome dataset, dramatically scaling the impact of existing docking data.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm with Prof. Forli whether the 5-drug pilot set (ibrutinib, afatinib, osimertinib, neratinib, carfilzomib) is optimal or should be adjusted for AD relevance (e.g., swapping in BACE-1 inhibitors)</li>
+<li>Confirm with Prof. Su whether the existing AD insurance claims dataset covers the 5 pilot drugs specifically, or if broader drug class matching is needed</li>
+<li>Determine whether the benchmark triplet curation from chemoproteomic literature requires any data sharing agreements or is entirely from published data</li>
+<li>Assess whether BTE federated API coverage is sufficient for understudied cysteome off-targets, or if additional data sources need integration</li>
+<li>Discuss co-authorship and publication strategy — methodology paper vs. disease-focused paper vs. both</li>
+<li>Determine whether joint grant applications (e.g., R21 for computational drug repurposing) would be appropriate if the pilot succeeds</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Su lab:</strong> Medium effort — 1 computational scientist for ~2–3 weeks running BTE enrichment, DBR-X path analysis, DrugMechDB cross-referencing, and claims data integration. No new data generation required; leverages existing infrastructure and published datasets.</li>
+<li><strong>Forli lab:</strong> Low-to-medium effort — 1 researcher for ~1 week to extract and format reactive docking output for the 5-drug pilot set and curate ~10 benchmark triplets from published chemoproteomic literature. Docking data already exists; main effort is curation and formatting.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

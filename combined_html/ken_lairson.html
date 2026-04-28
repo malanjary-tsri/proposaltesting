@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ken_Lairson_epzepv / Ken_Lairson_z5eyt4</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Ken_Lairson_epzepv</a>
+    <a href="#" data-target="panel-1">Ken_Lairson_z5eyt4</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Photoaffinity Probe-Based Cellular RNA Target Engagement for Computationally Prioritized RNA Binders</h1>
+<p><strong>Lairson + Ken</strong> 2025-01-28<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>A major bottleneck in RNA-targeted drug discovery is proving that a small molecule modulates a cellular phenotype <em>via direct engagement of its intended RNA target</em> rather than through off-target RNA or protein interactions. The Ken lab has built a powerful pipeline that goes from dynamic RNA ensemble generation (FARFAR2 + MD simulations) to ensemble-based virtual screening to NMR-validated in vitro binding to cell-based functional assays (TAR-dependent transactivation, RRE-dependent viral export in HEK293 cells). However, as demonstrated in Ken's 2021 RNA paper (https://doi.org/10.1261/rna.076257.120), drug-like molecules commonly bind canonical stem-loops through nonspecific electrostatic and hydrogen-bonding interactions, meaning that even compounds showing both NMR binding and cellular activity may be working through off-target mechanisms. There is currently no direct evidence linking cellular activity to on-target RNA engagement for any of their computationally prioritized hits.</p>
+<p>The Lairson lab has extensive experience designing photoaffinity chemical reporters from bioactive small molecule scaffolds and using them for cellular target identification. In the GPRC5A study (Nature Chemical Biology, 2023 — https://doi.org/10.1038/s41589-023-01328-z), diazirine-containing photoaffinity probes derived from indole metabolites were used to identify interacting proteins via UV crosslinking and chemoproteomic pulldown. The same probe design and crosslinking chemistry can, in principle, be applied to RNA-binding compounds — with the downstream readout adapted from mass spectrometry-based proteomics to RT-qPCR or RNA-seq-based identification of crosslinked RNA species. This "chemoRNAomics" approach would provide the first direct cellular target engagement evidence for computationally designed RNA binders, closing the critical gap between in vitro binding and cellular function.</p>
+<p>Neither lab can execute this alone: the Ken lab lacks photoaffinity probe chemistry and chemoproteomic infrastructure; the Lairson lab lacks RNA targets, NMR-based binding validation, computational RNA structural models, and cell-based RNA functional reporters. The combination creates a closed-loop workflow — computational hit prioritization → NMR binding validation → probe-enabled cellular target engagement → functional confirmation — that would be novel and high-impact for the RNA-targeted therapeutics field.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Lairson contributes:</strong> Photoaffinity probe design and synthesis from RNA-binding scaffolds (diazirine + biotin/alkyne tagging), SAR-guided medicinal chemistry to identify probe-tolerant positions (10–20 analog synthesis capacity), established UV crosslinking and streptavidin pulldown infrastructure, and experience with cellular chemoproteomic workflows</li>
+<li><strong>Ken contributes:</strong> FARFAR2 ensemble-based virtual screening pipeline producing computationally prioritized RNA-binding hits validated by NMR chemical shift perturbation, validated cell-based RNA functional reporters (TAR-dependent transactivation luciferase assay, RRE-dependent export in HEK293 cells), deep expertise in RNA conformational dynamics and selectivity, and rapid NMR-based binding confirmation for probe analogs</li>
+<li><strong>Gap filled:</strong> Direct evidence of on-target cellular RNA engagement for small molecules — currently unmeasurable by either lab alone. This bridges the gap between Ken's in vitro NMR binding data and cellular functional readouts, directly addressing the selectivity concern raised by nonspecific stem-loop binding</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Ken lab selects one validated TAR-binding hit from their published FARFAR2 virtual screens (e.g., a compound with confirmed NMR chemical shift perturbations against HIV-1 TAR and demonstrated activity in the TAR-dependent transactivation luciferase assay) and provides the structure, existing SAR data, and NMR binding spectra indicating which molecular positions are solvent-exposed vs. critical for RNA contact. Lairson lab designs and synthesizes 3–5 photoaffinity probe analogs with a compact diazirine + alkyne tag appended at predicted tolerant positions (~2–3 weeks synthesis). Ken lab tests each probe by NMR CSP against TAR RNA to confirm retained binding and rank order affinity (~1 week). The best probe is then applied in HEK293 cells expressing the TAR transactivation reporter: UV crosslinking (365 nm, on-ice), cell lysis, click chemistry conjugation of biotin-azide to the alkyne handle, streptavidin pulldown, RNA extraction from beads, and RT-qPCR quantification of TAR RNA enrichment vs. control RNAs (GAPDH mRNA, 18S rRNA, and ideally a second stem-loop RNA like RRE). A competition condition (probe + excess parent compound) confirms specificity. This experiment is scoped to ~4–6 weeks total and directly tests whether the probe chemistry and RNA pulldown readout are feasible.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Lairson benefits:</strong> Extension of established photoaffinity probe and chemoproteomic platform into RNA target space — a fundamentally new application domain that differentiates the lab's chemical biology capabilities beyond protein targets. Successful demonstration would open a new research axis (chemoRNAomics) with broad applicability to any RNA-targeted drug discovery program, and positions the lab competitively for future funding in the growing RNA therapeutics space</li>
+<li><strong>Ken benefits:</strong> Direct cellular target engagement evidence for computationally prioritized RNA binders — the key missing validation layer between their in vitro NMR binding data and cell-based functional assays. This would strengthen the translational narrative for their FARFAR2 ensemble-based screening platform, provide a scalable method to triage selective vs. nonspecific RNA binders (addressing the concern raised in their 2021 RNA paper), and add a compelling new dimension to their active grants on predictive modeling of viral RNA cellular behavior and selective RNA recognition</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Can diazirine photoaffinity probes efficiently crosslink to RNA (vs. protein) targets in cells? RNA crosslinking efficiency may differ from protein crosslinking — pilot experiments are needed</li>
+<li>Is RT-qPCR after streptavidin pulldown sensitive enough to detect enrichment of specific RNA targets? RNA recovery after formaldehyde or UV crosslinking + pulldown has been demonstrated in CLIP-seq literature, but the diazirine-based chemistry is untested for RNA</li>
+<li>What is the optimal UV crosslinking wavelength and duration for diazirine probes in an RNA-binding context? Our standard 365 nm protocol may need adjustment</li>
+<li>Does the Ken lab's TAR transactivation reporter express enough TAR RNA in HEK293 cells for detectable pulldown enrichment?</li>
+<li>Prof. Ken and Prof. Lairson would need to discuss bandwidth, IP considerations, and publication plans before committing</li>
+<li>Which specific TAR-binding hit scaffold is the best candidate for probe derivatization (balance of potency, synthetic tractability, and available SAR)?</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Lairson lab:</strong> Medium effort — probe design and synthesis (1 medicinal chemist, 2–3 weeks), UV crosslinking and pulldown (1 chemical biologist, 1–2 weeks), RT-qPCR readout development (new protocol, ~1 week optimization). Primary resource cost is synthetic chemistry time and consumables</li>
+<li><strong>Ken lab:</strong> Low-to-medium effort — selection and provision of validated hit compound + SAR data (existing data, ~days), NMR confirmation of probe binding (1 NMR spectroscopist, ~1 week), provision of HEK293 TAR reporter cells (existing reagent). Primary resource cost is NMR instrument time</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>RNA-Targeted Small Molecule Discovery Against cGAS-STING Pathway RNA Regulators Using Ensemble-Based Virtual Screening</h1>
+<p><strong>Megan Ken + Luke Lairson</strong> 2025-01-15<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>The cGAS-STING innate immune signaling pathway is a central focus of the Lairson lab, which has identified both agonists and antagonists of the pathway through phenotypic screening and chemical biology (e.g., non-nucleotide STING agonists inducing distinct oligomeric assemblies, <em>Nat Commun</em> 2025; cGAS/STING antagonists via butenolide heterodimerization, <em>Nat Chem</em> 2020). A key emerging dimension of cGAS-STING regulation involves RNA-mediated modulation: endogenous RNAs and viral RNAs can regulate STING expression, localization, and downstream signaling through structured RNA elements in mRNAs and non-coding RNAs. For example, the STING mRNA 5' UTR and 3' UTR contain conserved structured elements that regulate translation and stability, and these represent unexploited targets for small molecule intervention. However, no systematic effort has been made to target these regulatory RNA structures with small molecules—a gap that the Ken lab's RNA ensemble-based drug discovery platform is uniquely positioned to fill.</p>
+<p>The Ken lab has demonstrated that generating high-resolution dynamic RNA conformational ensembles—combining NMR spectroscopy with molecular dynamics simulations—dramatically improves virtual screening hit rates against structured RNAs (HIV-1 TAR, <em>Nat Struct Mol Biol</em> 2018; SARS-CoV-2 FSE, <em>ChemBioChem</em> 2025). Their approach captures excited conformational states that create transient druggable pockets invisible to static structure-based methods. This capability, applied to RNA elements regulating STING pathway components, could identify first-in-class RNA-targeting modulators of innate immunity—compounds that would act through a fundamentally different mechanism than the protein-targeting STING agonists/antagonists the Lairson lab has already characterized.</p>
+<p>Neither lab could execute this program alone: the Ken lab lacks the immunological phenotypic screening infrastructure, medicinal chemistry optimization pipeline, photoaffinity probe-based target engagement validation, and disease-relevant cellular models (tumor microenvironment systems, primary immune cells) that the Lairson lab routinely employs. Conversely, the Lairson lab lacks the NMR-based RNA structural characterization, MD simulation-driven ensemble generation, and RNA-specific virtual screening expertise needed to identify and validate small molecules binding structured RNA targets.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Ken lab contributes:</strong> NMR characterization of RNA conformational ensembles for STING mRNA regulatory elements (5' UTR structured regions), FARFAR2 structural modeling, temperature replica exchange MD simulations to generate druggable RNA conformational ensembles, ensemble-based virtual screening against Scripps compound libraries, NMR chemical shift perturbation-based hit validation, and expertise in distinguishing specific from nonspecific RNA binders (as per their <em>RNA</em> 2021 study on nonspecific binding to canonical stem-loops).</li>
+<li><strong>Lairson lab contributes:</strong> High-throughput flow cytometry-based STING pathway reporter assays in immune cells, phenotypic validation of RNA-targeting hits for functional modulation of STING signaling, medicinal chemistry-based hit-to-lead optimization, photoaffinity probe synthesis for confirming RNA target engagement in cellular contexts, and established in vivo models (tumor microenvironment, cuprizone demyelination) for evaluating pathway-relevant compounds.</li>
+<li><strong>Gap filled:</strong> A structure-guided RNA-targeting approach to modulate innate immune signaling—something neither protein-targeting chemical biology nor RNA structural biology alone can achieve. This creates a new mechanistic class of STING pathway modulators distinct from the protein-binding agonists/antagonists the Lairson lab has already explored.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>The Ken lab would select 2–3 conserved structured RNA elements from the human STING (TMEM173) mRNA 5' UTR and 3' UTR based on computational secondary structure prediction (using FARFAR2) and conservation analysis across primates. They would prepare ¹³C/¹⁵N-labeled RNA constructs (~30–60 nt) via in vitro transcription, purify by dPAGE and anion-exchange chromatography, and acquire 2D ¹H-¹³C HSQC NMR spectra to assess structural quality and identify conformational exchange signatures indicative of excited states. In parallel, they would run temperature replica exchange MD simulations to generate conformational ensembles and identify transient pockets. The top ensemble (~20 structures) for the most promising element would be used for virtual screening against a focused library of ~50,000 drug-like compounds from the Scripps compound collection. The top 50–100 virtual screening hits would then be tested by the Ken lab via NMR chemical shift perturbation for binding confirmation, and confirmed binders (expected 5–15 compounds) would be handed to the Lairson lab for testing in their STING pathway reporter assay (STING-dependent IFN-β promoter activity or IRF3 nuclear translocation measured by high-content imaging) in THP-1 monocytes. Timeline: RNA preparation and NMR (2–3 weeks, Ken lab), MD/virtual screening (1–2 weeks, Ken lab), NMR hit validation (1 week, Ken lab), cellular STING reporter assay (1–2 weeks, Lairson lab).</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Ken lab benefits:</strong> Extends their RNA ensemble-based drug discovery platform from viral RNA targets (HIV-1, SARS-CoV-2) into a new disease-relevant biological space—innate immunity and immuno-oncology—with immediate cellular functional readouts provided by the Lairson lab's established assays. Any hits that modulate STING signaling via RNA binding would represent a landmark demonstration that RNA conformational ensemble-guided virtual screening can discover functionally active compounds in a mammalian immune signaling context, significantly strengthening grant competitiveness for their "selective recognition of complex RNAs" program.</li>
+<li><strong>Lairson lab benefits:</strong> Gains access to a mechanistically orthogonal class of STING pathway modulators—RNA-targeting compounds—that complement their existing portfolio of protein-binding STING agonists/antagonists. RNA-targeting STING modulators could offer advantages in selectivity (targeting mRNA regulation rather than the protein directly) and could be combined with existing protein-targeting agents for synergistic effects in tumor immunology models. This also opens a new modality (RNA-targeted chemical biology) within the lab's discovery platform.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Bioinformatic analysis of STING mRNA structured elements: are there sufficiently conserved, structured regions in the 5' UTR or 3' UTR with functional evidence of translational or stability regulation?</li>
+<li>Do the selected RNA constructs yield well-resolved NMR spectra amenable to conformational ensemble generation, or are they too large/flexible?</li>
+<li>What is the baseline hit rate for nonspecific RNA binders in the STING reporter assay? Ken lab's nonspecific binding characterization expertise will be critical for triaging false positives.</li>
+<li>If STING mRNA elements prove unsuitable, alternative targets include structured RNA elements in cGAS mRNA or PLD3/PLD4 mRNA (Lairson lab has identified PLD3/PLD4 modulators, <em>Bioorg Med Chem Lett</em> 2021).</li>
+<li>IP considerations for RNA-targeting compounds in the STING pathway.</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Ken lab:</strong> Medium effort — requires 1 postdoc/graduate student for ~6–8 weeks (RNA preparation, NMR acquisition, MD simulations, virtual screening, hit validation). Uses existing NMR instrumentation and computational resources. Isotopically labeled NTPs are a modest consumable cost.</li>
+<li><strong>Lairson lab:</strong> Low effort — requires 1 research associate for ~2 weeks to run STING reporter assays on 50–100 compounds provided by the Ken lab. Uses existing cell lines and screening infrastructure. Effort would increase to medium if hits warrant medicinal chemistry optimization and photoaffinity probe synthesis.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

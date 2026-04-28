@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lotz_Wu_o38jnx / Lotz_Wu_ptoi4l</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Lotz_Wu_o38jnx</a>
+    <a href="#" data-target="panel-1">Lotz_Wu_ptoi4l</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Knowledge Graph-Driven Identification of Druggable Modulators of the FoxO-KLF4 Transcriptional Axis in Osteoarthritis</h1>
+<p><strong>Martin Lotz + Chunlei Wu</strong> 2025-01-15<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>The Lotz lab has established FoxO transcription factors (FoxO1/3/4) and KLF4 as central regulators of joint homeostasis, cartilage degeneration, and osteoarthritis (OA) pathogenesis. Their multi-omics profiling of human cartilage in aging and OA has produced transcriptomic, proteomic, and epigenomic datasets that define disease-associated molecular signatures — including downstream target gene sets for FoxO and KLF4. However, translating these transcription factor networks into therapeutic opportunities requires systematic identification of upstream small molecules, existing drugs, or pathway modulators that can activate or inhibit specific branches of the FoxO/KLF4 program. This is a knowledge integration problem that exceeds what standard pathway analysis can achieve, because the relevant drug-gene, gene-pathway, and drug-disease associations are scattered across dozens of independent databases (CTD, Reactome, WikiPathways, DrugBank, LINCS L1000, etc.) with no unified query layer.</p>
+<p>The Wu lab's BioThings Explorer is purpose-built for exactly this type of multi-hop federated query. By chaining semantically annotated APIs, BioThings Explorer can execute queries such as: "Which FDA-approved drugs upregulate FoxO3 target genes AND downregulate MMP13/ADAMTS5 in connective tissue contexts?" — traversing gene-drug (LINCS), drug-indication (DrugBank/CTD), gene-pathway (Reactome/WikiPathways), and gene-expression (GEO) edges in a single automated workflow. The Wu lab has also built MyGeneset.info, which can host and programmatically query the specific FoxO/KLF4-regulated gene sets that the Lotz lab has defined through ChIP-seq and RNA-seq, making them computationally accessible for cross-referencing against ~180,000 existing gene sets spanning disease, drug perturbation, and pathway contexts.</p>
+<p>Together, these capabilities create a drug repurposing pipeline anchored in the Lotz lab's deeply characterized OA biology — not a generic screen, but a targeted computational search constrained by experimentally validated transcriptional programs in cartilage.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Lotz contributes:</strong> (1) Experimentally defined FoxO and KLF4 target gene sets from ChIP-seq and RNA-seq in human chondrocytes and cartilage; (2) multi-omics molecular signatures distinguishing aged/OA cartilage from healthy tissue; (3) primary human chondrocyte culture assays and conditional knockout mouse models for functional validation of candidate compounds; (4) deep domain knowledge of which molecular phenotypes (e.g., autophagy activation, MMP suppression, aggrecan preservation) constitute meaningful chondroprotection.</li>
+<li><strong>Wu contributes:</strong> (1) BioThings Explorer's federated multi-hop query engine to traverse drug-gene-pathway-disease associations across &gt;30 integrated biomedical APIs; (2) MyGeneset.info platform to register, standardize, and computationally compare Lotz lab gene sets against curated collections (WikiPathways, MSigDB, CTD, LINCS); (3) gene co-expression network analysis methodology (demonstrated in rat and sheep transcriptomic atlases) applicable to cartilage-specific expression data; (4) FAIR-compliant data harmonization expertise to normalize identifiers across Lotz lab omics datasets.</li>
+<li><strong>Gap filled:</strong> Neither lab alone can systematically link experimentally defined OA transcription factor programs to existing pharmacological agents across federated biomedical knowledge. The Lotz lab lacks the computational infrastructure for multi-database traversal; the Wu lab lacks the disease-specific gene sets and validation systems to make knowledge graph queries biologically meaningful for OA.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>The Lotz lab provides two curated gene sets: (1) FoxO3 direct target genes in human chondrocytes (from existing ChIP-seq data), filtered for those differentially expressed in OA vs. healthy cartilage (from existing RNA-seq); and (2) KLF4-regulated genes that shift between catabolic and anabolic cartilage programs. The Wu lab registers these gene sets in MyGeneset.info with standardized identifiers, then executes a BioThings Explorer query workflow: for each gene set, traverse gene→drug edges (via LINCS L1000 perturbation signatures and CTD chemical-gene interactions) to identify compounds that mimic FoxO activation or KLF4-mediated anabolic signatures, then filter candidates through drug→indication and drug→safety edges to prioritize FDA-approved or clinical-stage molecules. The output is a ranked list of 10–20 candidate compounds with predicted FoxO/KLF4-concordant activity, annotated with supporting evidence paths. The Lotz lab then tests the top 3–5 candidates in primary human chondrocyte cultures, measuring FoxO nuclear localization (immunofluorescence), MMP13 and ADAMTS5 expression (qRT-PCR), and autophagy flux (LC3-II/I ratio) over 48–72 hours. This end-to-end cycle — from gene set curation to computational prioritization to functional validation — is achievable within 4–6 weeks.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Lotz benefits:</strong> Gains a systematic, reproducible computational pipeline for identifying candidate OA therapeutics anchored in their FoxO/KLF4 biology, moving beyond candidate-by-candidate testing (as in their prior cyproheptadine/H1R work). Successful hits would strengthen grant applications for translational OA programs and provide pharmacological tools to probe FoxO/KLF4 pathway branches in vivo.</li>
+<li><strong>Wu benefits:</strong> Obtains a high-value, experimentally grounded use case demonstrating BioThings Explorer's utility for disease-specific drug repurposing — currently a stated research direction but lacking published musculoskeletal/aging disease applications. Validated predictions would serve as a compelling proof-of-concept for grant renewals and new applications of the BioThings platform beyond infectious disease (COVID-19) contexts.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm that the Lotz lab's existing ChIP-seq and RNA-seq data for FoxO and KLF4 targets are in a state suitable for gene set extraction (processed, with defined significance thresholds)</li>
+<li>Determine whether LINCS L1000 perturbation data includes sufficient coverage of chondrocyte-relevant or mesenchymal cell lines to make drug-gene edge predictions meaningful for cartilage biology</li>
+<li>Agree on filtering criteria for candidate compounds (e.g., oral bioavailability, known joint tissue penetration, safety profile acceptability)</li>
+<li>Establish data sharing protocols — Lotz lab gene sets deposited on MyGeneset.info; Wu lab query results returned as annotated, reproducible BioThings Explorer workflows</li>
+<li>Discuss whether a second phase could apply Wu lab's gene co-expression network analysis to the Lotz lab's spatial transcriptomics data from knee joint tissues, identifying spatially resolved co-expression modules linked to innervation or mineralization zones</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Lotz lab:</strong> Low-to-medium. Gene set curation from existing datasets (~1 week, 1 bioinformatician); chondrocyte validation assays for 3–5 compounds (~2–3 weeks, 1 postdoc using established protocols and existing primary cell lines). No new model generation required for the first experiment.</li>
+<li><strong>Wu lab:</strong> Low-to-medium. Gene set registration and BioThings Explorer query design (~1 week, 1 developer/bioinformatician); query execution, result filtering, and annotation (~1–2 weeks). Uses existing infrastructure with no new tool development required.</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Computational Polypharmacology Deconvolution of FoxO-Activating Off-Targets in H1R Ligands Using Federated Knowledge Graph Traversal</h1>
+<p><strong>Chunlei Wu + Martin Lotz</strong> 2025-01-31<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>The Lotz lab identified cyproheptadine — an FDA-approved H1R inverse agonist — as a potent activator of FoxO transcription factors in articular chondrocytes, a pathway critical for cartilage homeostasis whose loss accelerates osteoarthritis in their FoxO conditional knockout mouse models. Crucially, FoxO activation appears independent of canonical H1R antagonism: second-generation antihistamines (cetirizine, fexofenadine) with strong H1R affinity show negligible FoxO activity, while at least 2 compounds in their profiled set show robust FoxO nuclear translocation despite weak H1R binding. This pharmacological discordance strongly implies a distinct, druggable off-target mediates FoxO activation — but identifying it requires systematic interrogation of polypharmacology data across multiple databases, which is not feasible through manual literature review.</p>
+<p>The Wu lab's BioThings Explorer platform is specifically designed for this type of multi-hop, cross-database query. By traversing federated APIs (DrugCentral, ChEMBL, DGIdb, STITCH, CTD) from each compound node to all known protein targets, then contrasting target profiles of FoxO-active versus FoxO-inactive H1R ligands, BioThings can computationally identify candidate off-targets that segregate with FoxO activation rather than H1R binding. The Wu lab's MyGeneset.info platform can further host the Lotz lab's chondrocyte-specific FoxO target gene set (from their FoxO triple-knockout RNA-seq/ChIP-seq data) as a custom queryable resource, enabling evaluation of whether candidate off-targets have reported downstream effects on FoxO target genes in the tissue-relevant context.</p>
+<p>The combination of the Lotz lab's unique pharmacological dataset (10–15 H1R ligands with quantified FoxO activity in primary human chondrocytes, including informative discordant compounds) and the Wu lab's federated knowledge graph infrastructure creates a discovery opportunity that neither lab could execute alone: the Lotz lab lacks the computational platform for systematic cross-database polypharmacology deconvolution, while the Wu lab lacks the experimentally validated compound-activity dataset and biological context needed to anchor and validate the analysis.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Wu lab contributes:</strong> BioThings Explorer federated knowledge graph traversal across ~40 biomedical APIs (DrugCentral, ChEMBL, DGIdb, STITCH, CTD) for systematic polypharmacology deconvolution; MyGeneset.info platform for ingesting and querying a custom chondrocyte-specific FoxO target gene set; two-step workflow integrating PubChem/ChEMBL structural similarity analysis with knowledge graph-based target annotation to separate H1R-binding pharmacophores from FoxO-activating structural features.</li>
+<li><strong>Lotz lab contributes:</strong> A curated set of 10–15 H1R ligands with quantified FoxO activity (FHRE luciferase reporter, FoxO nuclear translocation by immunofluorescence) in primary human chondrocytes, including pharmacologically discordant compounds (high FoxO/low H1R and vice versa); a chondrocyte-specific FoxO target gene set (~300 DEGs from FoxO triple-knockout RNA-seq plus ChIP-seq peaks); experimental validation capacity in primary human chondrocyte assays for any off-target candidates identified.</li>
+<li><strong>Gap filled:</strong> Neither lab alone can identify the non-H1R molecular target responsible for FoxO activation. The Lotz lab has the pharmacological data but not the computational infrastructure for systematic cross-database polypharmacology analysis; the Wu lab has the infrastructure but not the experimentally validated compound set or biological validation assays. Together, they can computationally nominate candidate off-targets and experimentally test them.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>The Lotz lab provides compound identifiers (ChEMBL IDs / PubChem CIDs) and FoxO activity classifications (active/inactive/intermediate, with quantitative FHRE reporter and nuclear translocation data) for their ~15 H1R ligand set, plus a gene list (HGNC symbols, fold-change, FDR) from their FoxO triple-knockout vs. control chondrocyte RNA-seq. The Wu lab ingests the FoxO gene set into MyGeneset.info and then runs BioThings Explorer queries: for each compound, traverse to all known protein targets via DrugCentral, ChEMBL, DGIdb, and STITCH edges, then compute a differential target enrichment between the FoxO-active and FoxO-inactive compound subsets, ranking candidate off-targets by their specificity for the active group. Candidate off-targets are then cross-referenced against CTD chemical-gene interaction data to check for reported effects on genes in the chondrocyte-specific FoxO target set. In parallel, PubChem substructure similarity analysis is run on the discordant compounds (high FoxO/weak H1R vs. strong H1R/no FoxO) to identify structural motifs that correlate with FoxO activation independently of H1R pharmacophore features. Deliverable: a ranked list of 3–10 candidate off-targets with supporting evidence provenance, ready for experimental validation by the Lotz lab (e.g., selective pharmacological inhibition or siRNA knockdown of top candidates in the FoxO-FHRE reporter assay). Timeline: ~2–3 weeks from data handoff to candidate list delivery.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Wu lab benefits:</strong> A concrete, experimentally anchored use case demonstrating BioThings Explorer's utility for drug mechanism deconvolution — specifically, using federated knowledge graph traversal to identify a novel off-target from a real pharmacological SAR dataset, with experimental validation by a collaborator. This strengthens the case for BioThings as a discovery tool (not just data infrastructure) and could feature as a compelling case study in grant renewals for their community platform for data wrangling of gene and genetic variant annotations.</li>
+<li><strong>Lotz lab benefits:</strong> Identification of the specific molecular target mediating cyproheptadine's FoxO-activating activity in chondrocytes — a critical bottleneck for their drug repurposing program. Knowing the actual target would enable rational optimization of FoxO-activating compounds with reduced off-target antihistaminergic/serotonergic side effects, directly advancing their OA therapeutic strategy. The chondrocyte-specific FoxO gene set hosted on MyGeneset.info also becomes a reusable community resource for their ongoing FoxO research program.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Lotz lab to confirm compound identifiers are available in ChEMBL/PubChem and share the activity dataset with classifications</li>
+<li>Lotz lab to provide the FoxO triple-knockout RNA-seq DEG list (gene symbols + statistics) for MyGeneset.info ingestion</li>
+<li>Wu lab to confirm coverage of the specific H1R ligands across DrugCentral, ChEMBL, DGIdb, and STITCH (some compounds may have sparse target annotation)</li>
+<li>Both PIs to review and approve data sharing terms before compound/gene set handoff</li>
+<li>Discuss whether top candidate off-targets would be validated by pharmacological inhibition, siRNA knockdown, or both in the Lotz lab's chondrocyte assays</li>
+<li>Determine authorship and publication plan if the analysis yields actionable candidates</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Wu lab:</strong> Low-to-medium effort. 1 bioinformatics scientist, ~2–3 weeks for query design, execution, and candidate report generation. No new infrastructure required — uses existing BioThings Explorer and MyGeneset.info platforms. Minimal computational costs.</li>
+<li><strong>Lotz lab:</strong> Low effort for initial data provision (compound IDs, activity data, gene list — already generated). Medium effort downstream if experimental validation of candidate off-targets is pursued (FHRE reporter assays, siRNA experiments in primary chondrocytes — weeks to months depending on number of candidates).</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lairson_Wu_9jgpna / Lairson_Wu_l4juo9</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Lairson_Wu_9jgpna</a>
+    <a href="#" data-target="panel-1">Lairson_Wu_l4juo9</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Knowledge Graph-Guided Prioritization of Phenotypic Screening Hits for Chemoproteomic Target Identification</h1>
+<p><strong>Luke Lairson + Chunlei Wu</strong> 2025-01-25<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>The Lairson lab's DNA-tagged ligand platform (RSC Chem Biol, 2025 — https://doi.org/10.1039/D4CB00137K) generates hundreds-to-thousands of phenotypic hits from pooled compound screens, but only a handful can be advanced to photoaffinity probe synthesis and mass spectrometry-based target identification — the lab's established deconvolution pipeline (demonstrated in the GPRC5A deorphanization, Nat Chem Biol, 2023 — https://doi.org/10.1038/s41589-023-01328-z). The critical bottleneck is <strong>hit prioritization</strong>: which compounds are most likely to act through novel mechanisms worth the investment in probe synthesis, versus compounds hitting well-characterized targets?</p>
+<p>The Wu lab's BioThings Explorer platform provides federated multi-hop knowledge graph traversals across heterogeneous biomedical data sources (PubChem, ChEMBL, LINCS/CMap, IUPHAR, Reactome, MyGene.info tissue expression atlases) through SmartAPI-based annotation. Unlike single-database chemoinformatics lookups, BioThings can chain orthogonal edge types — structural similarity, gene expression signatures, pathway annotations, tissue expression — to triangulate likely target space for novel chemotypes. The platform includes provenance metadata and evidence concordance scoring across sources, enabling "novelty scoring" — compounds with convergent annotations on known target classes are deprioritized, while compounds with discordant or absent annotations are flagged as likely-novel-mechanism candidates for chemoproteomic follow-up.</p>
+<p>The collaboration is anchored in a rigorous retrospective benchmark using the Lairson lab's GPRC5A deorphanization as ground truth, followed by a prospective application to the STING agonist program to identify off-pathway secondary targets of structurally distinct agonist classes.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Lairson contributes:</strong> (1) Indole metabolite compound structures (SMILES/InChI) with active/inactive annotations from the GPRC5A deorphanization study; (2) chemoproteomic ground truth data (photoaffinity pull-down target IDs) for benchmark validation; (3) non-nucleotide STING agonist scaffolds (open-LBD vs. closed-LBD classes from Nat Comms, 2025 — https://doi.org/10.1038/s41467-025-58641-5) for prospective off-pathway target prediction.</li>
+<li><strong>Wu contributes:</strong> (1) BioThings Explorer federated KG traversals across PubChem/ChEMBL structural similarity, LINCS gene expression signatures, IUPHAR orphan receptor annotations, and MyGene.info tissue expression atlases (including 7,700 RNA-seq datasets across 585 tissues/cell types); (2) multi-hop query architecture (compound → structural neighbors → target class → tissue filter → orphan flag); (3) annotation concordance scoring framework for novelty assessment.</li>
+<li><strong>Gap filled:</strong> The Lairson lab cannot computationally triage screening hits across federated heterogeneous knowledge sources before committing to expensive probe synthesis; the Wu lab lacks real-world phenotypic screening datasets with chemoproteomic ground truth to rigorously benchmark BioThings Explorer's utility for target prediction in drug discovery workflows.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p><strong>GPRC5A Retrospective Benchmark (~2 weeks):</strong> Lairson lab provides 10-15 indole metabolite structures (SMILES/InChI) with binary active/inactive annotations for GPRC5A modulation from the original microbiota-derived compound study (Nat Chem Biol, 2023). Wu lab executes a 4-layer BioThings traversal: (1) PubChem/ChEMBL Tanimoto similarity (threshold ≥0.7) to identify structural neighbors with annotated bioactivity; (2) target class aggregation across neighbors to infer protein family enrichment (GPCRs, transporters, enzymes); (3) tissue expression filtering via MyGene.info to retain candidates expressed in gut epithelium/immune tissues; (4) IUPHAR cross-reference to flag orphan receptors. Success criterion: does GPRC5A appear within a shortlist of ≤15 candidate orphan GPCRs for the active compounds, and does the concordance scoring correctly rank actives as more likely to hit orphan GPCRs than inactives? Both labs are essential: Lairson provides the compounds and ground truth, Wu provides the federated traversal infrastructure and query design.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Lairson benefits:</strong> A validated computational triage framework for prioritizing which hits from future DNA-tagged ligand screens (hundreds-to-thousands of compounds) warrant investment in photoaffinity probe synthesis. If successful, this directly reduces the cost and time of the target ID bottleneck in ongoing programs (STING agonists, immune checkpoint modulators, oligodendrocyte differentiation compounds). Additionally, the STING off-pathway analysis could reveal secondary targets explaining differential immunological outcomes between open-LBD and closed-LBD STING agonist classes — mechanistic insight not accessible from chemoproteomic pull-downs of STING alone.</li>
+<li><strong>Wu benefits:</strong> A rigorous experimental benchmark for BioThings Explorer in a real phenotypic drug discovery workflow, with chemoproteomic ground truth data that is rarely available for computational validation. The GPRC5A case — deorphanization of a previously unliganded GPCR — tests the platform at the hardest edge of its utility (sparse chemical annotation space), providing a compelling use case for the BioThings methodology in chemical biology applications and future publications/grants.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Lairson lab to confirm availability of indole metabolite structures with SMILES/InChI identifiers and active/inactive annotations in a format compatible with BioThings input</li>
+<li>Wu lab to confirm that SmartAPI connectors for PubChem, ChEMBL, IUPHAR, and MyGene.info tissue atlases are currently operational and do not require new infrastructure</li>
+<li>Define Tanimoto threshold sensitivity analysis plan (e.g., test ≥0.6, ≥0.7, ≥0.8) to assess robustness of structural neighbor retrieval for indole scaffolds</li>
+<li>Agree on success/failure criteria for the retrospective benchmark before running it (pre-registration of expected shortlist size and GPRC5A inclusion threshold)</li>
+<li>If retrospective benchmark succeeds, scope the prospective STING off-pathway analysis as Phase 2 — Lairson to determine which non-nucleotide agonist scaffolds to include</li>
+<li>Both PIs to review and approve before committing personnel time</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Lairson lab:</strong> Low — providing compound structures and annotations from existing published datasets; no new experiments required for Phase 1. One person, ~2-3 days of data preparation.</li>
+<li><strong>Wu lab:</strong> Low-Medium — configuring and executing BioThings traversals for ~10-15 compounds across 4 query layers; parameter tuning for Tanimoto thresholds and tissue filters. One person, ~1-2 weeks of computational effort.</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Knowledge Graph-Guided Prioritization of Non-Nucleotide STING Agonist Scaffolds for Immune-Oncology Target Expansion</h1>
+<p><strong>Chunlei Wu + Luke Lairson</strong> 2025-01-15<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>The Lairson lab has established deep expertise in the cGAS-STING pathway, recently characterizing distinct oligomeric assemblies of STING induced by non-nucleotide agonists (Nature Communications, 2025) and developing cGAS/STING pathway antagonists via novel chemical strategies (Nature Chemistry, 2020). A critical challenge in translating STING agonists to the clinic is understanding how STING activation intersects with the broader tumor microenvironment — specifically, which downstream immune effector pathways are engaged by different agonist chemotypes, and whether co-targeting opportunities exist with other immune checkpoint or immunoregulatory mechanisms (e.g., PLD3/PLD4 exonucleases, HSP90-regulated checkpoint proteins) that the Lairson lab has also probed. However, systematically mapping the landscape of STING-interacting pathways, identifying gene-drug and gene-disease associations for STING pathway members across tumor types, and prioritizing combination targets requires integrative querying across dozens of heterogeneous biomedical databases — a task the Lairson lab is not equipped to perform at scale.</p>
+<p>The Wu lab's BioThings Explorer provides exactly this capability: federated, multi-step knowledge graph queries that traverse drug-target, target-pathway, pathway-disease, and gene-gene interaction edges across distributed APIs (DrugBank, CTD, Reactome, WikiPathways, DisGeNET, etc.) without requiring a centralized database. Critically, this is not generic bioinformatics — BioThings Explorer's unique value is its ability to chain semantically annotated API calls to answer structured questions such as: "What drugs targeting proteins that physically interact with STING pathway members also modulate immune checkpoint expression in tumor contexts?" or "Which STING-downstream gene sets are enriched for known drug targets with existing clinical data?" These multi-hop queries would directly inform the Lairson lab's ongoing medicinal chemistry optimization and combination strategy decisions.</p>
+<p>The collaboration is timely because the Lairson lab's 2025 paper on distinct STING oligomeric states implies that different non-nucleotide agonists may activate different downstream signaling branches. Mapping these branches computationally to druggable nodes — and cross-referencing with the Lairson lab's existing compound libraries (e.g., HSP90 inhibitors that modulate checkpoint proteins, PLD3/PLD4 modulators) — could reveal specific, testable combination hypotheses that neither lab could generate alone.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Wu contributes:</strong> BioThings Explorer's federated knowledge graph querying to execute multi-hop traversals from STING pathway genes → protein-protein interactions → co-expressed gene modules → drug targets → existing compounds with clinical annotations. Also contributes MyGene.info for harmonized gene annotation across species and MyGeneset.info for curated pathway gene sets (WikiPathways, Reactome, CTD) relevant to innate immunity and tumor immunology.</li>
+<li><strong>Lairson contributes:</strong> Curated experimental data on non-nucleotide STING agonist structure-activity relationships, validated hit compounds with distinct mechanisms (nucleotide vs. non-nucleotide, different oligomeric states), photoaffinity probe-derived target interaction data for STING agonists, and the ability to experimentally test computationally prioritized combination targets using established high-throughput flow cytometry-based immune cell phenotyping assays and tumor microenvironment models.</li>
+<li><strong>Gap filled:</strong> Neither lab can independently generate a ranked list of druggable combination targets for distinct STING agonist chemotypes informed by cross-database evidence. Wu lacks the experimental compounds and phenotypic assays; Lairson lacks the computational infrastructure to systematically query federated biomedical knowledge at scale.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>The Lairson lab provides a curated seed list of ~20–30 genes comprising the core STING signaling pathway and its immediate downstream effectors (including TBK1, IRF3, NF-κB subunits, and IFN-stimulated genes differentially engaged by nucleotide vs. non-nucleotide agonists based on their 2025 oligomeric assembly data). The Wu lab uses BioThings Explorer to execute a structured multi-hop query: (1) retrieve all known physical protein-protein interactors of these seed genes from STRING/BioGRID via BioThings APIs; (2) filter interactors for those annotated as drug targets in DrugBank/ChEMBL; (3) cross-reference with CTD and DisGeNET for associations with cancer immune evasion or immune checkpoint regulation; (4) rank candidates by evidence density (number of independent database edges supporting the drug-target-disease triangle). The output is a prioritized list of 5–10 druggable nodes with specific existing compounds. The Lairson lab then tests the top 2–3 compounds (sourced commercially or from internal libraries) in combination with their lead non-nucleotide STING agonist in a flow cytometry-based T cell activation assay measuring IFN-γ production and checkpoint marker expression (PD-1, PD-L1). Timeline: 2–3 weeks for computational querying and prioritization, 2–3 weeks for experimental validation of top candidates.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Wu benefits:</strong> A concrete, experimentally validated use case demonstrating BioThings Explorer's utility for drug combination target discovery in immuno-oncology — a high-impact application that strengthens future grant proposals for the platform (e.g., expanding the "Community Platform for Data Wrangling" grant's scope to drug discovery applications). Experimental validation data from the Lairson lab provides ground-truth benchmarking for knowledge graph query performance.</li>
+<li><strong>Lairson benefits:</strong> A systematic, evidence-ranked map of druggable combination targets specific to their distinct STING agonist mechanisms, directly accelerating their medicinal chemistry and in vivo efficacy programs. This computational layer is particularly valuable given their 2025 finding of distinct oligomeric assemblies, as it could reveal why different agonist chemotypes show different in vivo efficacy profiles by mapping to different downstream druggable networks.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Does the Lairson lab have transcriptomic or proteomic data (e.g., from photoaffinity probe experiments) comparing downstream signaling of nucleotide vs. non-nucleotide STING agonists that could be used as additional seed input for BioThings queries?</li>
+<li>Are there specific tumor types or immune cell contexts the Lairson lab wants to prioritize, which would constrain the knowledge graph traversal?</li>
+<li>Need to confirm BioThings Explorer API coverage for the latest ChEMBL and STRING interaction data relevant to STING pathway members.</li>
+<li>Determine whether the Lairson lab's internal compound library overlaps with computationally prioritized drug candidates, reducing procurement timelines.</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Wu lab:</strong> Low-to-medium effort. Query design and execution by one computational team member (1–2 weeks); results curation and ranking (1 week). Leverages existing BioThings infrastructure with no new development required.</li>
+<li><strong>Lairson lab:</strong> Medium effort. Seed gene list curation (2–3 days); compound procurement or internal library matching (1 week); flow cytometry combination assays for top candidates (~2–3 weeks of one researcher's time using established protocols).</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

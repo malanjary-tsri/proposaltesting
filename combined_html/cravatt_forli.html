@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cravatt_Forli_ge1lgt / Cravatt_Forli_gego75</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Cravatt_Forli_ge1lgt</a>
+    <a href="#" data-target="panel-1">Cravatt_Forli_gego75</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Proteome-Wide Computational Prediction and Experimental Validation of Covalent Fragment Ligandability at Reactive Cysteines</h1>
+<p><strong>Benjamin Cravatt + Stefano Forli</strong> 2025-01-15<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>The Cravatt lab has generated the most comprehensive experimental datasets on cysteine-reactive ligandability in the human proteome through isoTOP-ABPP and covalent fragment screening campaigns. These campaigns have identified thousands of ligandable cysteines across diverse protein classes—including transcription factors, adaptor proteins, and E3 ligases—yet the structural determinants of why certain cysteines are ligandable while others are not remain poorly understood. Experimental screening is resource-intensive and constrained by the cell lines and tissues profiled, leaving the vast majority of the ~250,000 cysteines in the human proteome uncharacterized.</p>
+<p>The Forli lab has developed a reactive docking protocol within AutoDock-GPU that explicitly models covalent bond formation between electrophilic warheads (chloroacetamides, acrylamides, SuFEx reagents) and nucleophilic residues, validated across hundreds of covalent complexes. This protocol can computationally predict covalent ligand binding poses and relative binding energies at specific cysteine sites across protein structures—including AlphaFold2-predicted structures that the Forli lab has systematically evaluated for docking reliability. No other docking group has this combination of GPU-accelerated throughput, covalent-specific scoring, and benchmarked AlphaFold2 compatibility.</p>
+<p>Combining Cravatt's experimental ligandability data (which cysteines bind fragments and with what selectivity) with Forli's reactive docking engine creates a unique feedback loop: the experimental data trains and validates the computational predictions, and the computational predictions prioritize new cysteines for experimental testing. Neither lab can close this loop alone—Cravatt lacks the reactive docking infrastructure, and Forli lacks the chemoproteomic data and experimental validation pipeline.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Cravatt contributes:</strong> Quantitative isoTOP-ABPP datasets mapping ~5,000–10,000 ligandable cysteines with fragment competition ratios across multiple electrophile chemotypes (e.g., iodoacetamide, chloroacetamide, acrylamide scouts and elaborated fragments); validated covalent ligands for proteins like RNF114, HOIP/RNF31, and DCAF16 with known binding sites; gel-based and MS-based competitive ABPP assays for rapid experimental validation of computationally nominated hits.</li>
+<li><strong>Forli contributes:</strong> AutoDock-GPU reactive docking protocol with validated warhead-specific reaction types for cysteine-targeting electrophiles; WaterKit hydration analysis to assess pocket desolvation penalties at cysteine sites; AlphaFold2 structure evaluation pipeline to identify which predicted structures are reliable docking targets; Ringtail database infrastructure for managing large-scale virtual screening results across thousands of protein targets.</li>
+<li><strong>Gap filled:</strong> A validated computational model that predicts cysteine ligandability from protein structure alone, enabling prioritization of unstudied proteins and cysteine sites for covalent drug discovery—something neither chemoproteomic screening nor reactive docking can achieve independently.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>The Forli lab will take 200–300 cysteines from Cravatt's published covalent fragment screening data (selecting cysteines with high, moderate, and no ligandability across chloroacetamide and acrylamide scouts) and run AutoDock-GPU reactive docking against crystal structures or vetted AlphaFold2 models for each protein. For each cysteine, reactive docking scores, pocket volume, WaterKit desolvation energies, and solvent accessibility will be computed. The Forli lab will then build a classifier (random forest or gradient-boosted model, analogous to their peptide docking classifiers) that distinguishes ligandable from non-ligandable cysteines using these structural descriptors. The classifier's top 20 predicted-ligandable cysteines on proteins NOT previously profiled will be nominated to the Cravatt lab, which will test them within 2–3 weeks using gel-based competitive ABPP with iodoacetamide-alkyne probes and a panel of 3–5 cysteine-reactive fragments already in hand. This experiment directly tests whether reactive docking scores predict experimental ligandability, providing a quantitative benchmark for the computational approach.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Cravatt benefits:</strong> A computational pre-filter that prioritizes which proteins and cysteines to screen next, dramatically improving hit rates in future covalent ligand discovery campaigns. This is especially valuable for expanding into understudied protein families (e.g., orphan hydrolases, poorly characterized E3 ligases) where experimental proteomics coverage is thin. Successful predictions would also strengthen grant narratives around proteome-wide ligandability mapping.</li>
+<li><strong>Forli benefits:</strong> The largest and most rigorous experimental validation dataset ever applied to reactive docking predictions, enabling publication of the first proteome-scale benchmark for covalent virtual screening. This directly advances AutoDock-GPU's reactive docking module from a method paper to a translational drug discovery tool, with concrete hit rates and false-positive/negative statistics that the field currently lacks.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Which specific Cravatt datasets (cell lines, fragment libraries, competition ratios) will serve as the training set? Need to agree on data format and thresholds for "ligandable" vs. "non-ligandable."</li>
+<li>How many AlphaFold2 structures pass Forli's quality filters for reactive docking? If structural coverage is insufficient, the initial experiment may need to focus on the ~200 cysteines with experimental crystal structures.</li>
+<li>Will the classifier generalize across warhead chemotypes (chloroacetamides vs. acrylamides vs. SuFEx), or will warhead-specific models be needed?</li>
+<li>Data sharing agreement for unpublished ligandability data—Cravatt lab may need to provide pre-publication fragment screening results for adequate training set size.</li>
+<li>If the first experiment succeeds, the next phase could involve prospective screening of computationally nominated covalent fragments against high-value targets (e.g., predicted ligandable cysteines on undrugged oncology targets).</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Cravatt lab:</strong> Low-to-Medium. Providing existing isoTOP-ABPP datasets requires data curation (~1 week postdoc time). Validation ABPP experiments on 20 nominated cysteines require ~2–3 weeks of one researcher's effort using reagents already in hand.</li>
+<li><strong>Forli lab:</strong> Medium. Reactive docking across 200–300 cysteines with AutoDock-GPU is computationally tractable in days on existing GPU clusters. WaterKit analysis, AlphaFold2 structure vetting, and classifier development require ~4–6 weeks of one computational researcher's time. Ringtail database setup is routine.</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Structure-Selectivity Modeling of Covalent Fragments Across the Immune Proteome via Reactive Docking and Chemoproteomic Profiling</h1>
+<p><strong>Stefano Forli + Benjamin Cravatt</strong> 2025-01-24<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>The Cravatt lab's chemoproteomic platforms (isoTOP-ABPP, cysteine-reactive fragment screening) have mapped &gt;3,000 ligandable cysteines in primary human T cells, many on immunologically critical proteins lacking experimental structures (Cell, 2020 — https://doi.org/10.1016/j.cell.2020.07.001). For each electrophilic fragment, the data includes not just binary hit/miss but quantitative engagement ratios across multiple cysteines, plus downstream functional readouts (T cell activation impairment, protein degradation). However, the structural basis of why a given fragment preferentially engages one cysteine over another — and why engagement at some sites causes functional perturbation while others are silent — remains unknown for the ~75-85% of sites without experimental structures.</p>
+<p>The Forli lab has developed a reactive docking protocol in AutoDock-GPU validated across hundreds of covalent complexes with diverse warheads (α-chloroacetamides, acrylamides, vinyl sulfonamides) and nucleophilic residues. Combined with the Ringtail database management system for large-scale pose analysis, WaterKit/GIST for hydration thermodynamic profiling of binding sites, and AutoDock Bias for pharmacophore-constrained docking, the Forli lab can computationally generate and structurally characterize predicted binding modes at scale across structurally uncharacterized cysteine sites.</p>
+<p>The combination of Cravatt's quantitative, multi-site selectivity and functional data with Forli's reactive docking structural predictions would enable the first structure-selectivity model for covalent fragments across the proteome — connecting computed binding mode features (pocket burial, hydrogen bond networks, displaced water thermodynamics, proximity to functional residues) to experimentally measured selectivity and functional outcomes. This is a question neither lab can answer alone: Cravatt has the selectivity data but no binding modes, and Forli has the binding mode prediction tools but no experimental selectivity ground truth.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Forli contributes:</strong> AutoDock-GPU reactive docking across multiple warhead classes; Meeko ligand preparation for covalent fragments with specified reactive centers; WaterKit/GIST hydration thermodynamic analysis to assess pocket druggability and water displacement upon binding; Ringtail SQLite database infrastructure for cross-target interaction fingerprint extraction; AutoDock Bias for pharmacophore-constrained docking near annotated functional sites; AlphaFold2 structure quality assessment (pLDDT filtering) for targets without experimental structures; machine learning classifier development (random forest or similar) to map structural features to selectivity</li>
+<li><strong>Cravatt contributes:</strong> Quantitative cysteine ligandability profiles from isoTOP-ABPP in primary human T cells (~3,000 ligandable cysteines); electrophilic fragment engagement ratios across multiple sites for each fragment (selectivity ground truth); matched functional data — T cell activation impairment, protein degradation readouts; competitive ABPP data identifying cysteines near active sites; fragment libraries with defined warhead chemistries (α-chloroacetamides, acrylamides); medicinal chemistry infrastructure for follow-up probe optimization on computationally prioritized targets</li>
+<li><strong>Gap filled:</strong> A structure-selectivity model connecting computed binding mode features at structurally uncharacterized cysteine sites to experimentally measured fragment selectivity and functional consequences — enabling rational prioritization of covalent probe targets across the immune proteome without co-crystal structures</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Cravatt lab selects 30-50 ligandable cysteine sites from the T cell chemoproteomic dataset where (a) a single electrophilic fragment (α-chloroacetamide or acrylamide) engages multiple cysteines with quantitative engagement ratios spanning at least 10-fold selectivity range, (b) functional data (T cell activation, degradation) is available for a subset, and (c) no co-crystal structures exist. Forli lab retrieves AlphaFold2 models for each target, filters by pLDDT &gt;80 at the cysteine site, runs WaterKit to assess pocket hydration thermodynamics, then executes AutoDock-GPU reactive docking of the fragment at each qualifying cysteine site. Ringtail extracts interaction fingerprints (burial fraction, H-bond count, displaced water ΔG, distance to nearest annotated functional residue) across all sites. These features are correlated with Cravatt's experimental engagement ratios to build a preliminary structure-selectivity classifier. Timeline: 2-3 weeks for target preparation and docking; 1 week for Ringtail analysis and classifier training; Cravatt provides curated dataset in week 1.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Forli benefits:</strong> First systematic benchmark of AutoDock-GPU reactive docking against quantitative chemoproteomic selectivity data across dozens of cysteine sites — a uniquely powerful validation dataset that does not exist in public benchmarks. Demonstrates that reactive docking + Ringtail can predict selectivity, not just binding modes, which substantially elevates the translational impact of the AutoDock-GPU reactive docking pipeline. Also establishes a new benchmark for evaluating AF2 structures specifically for covalent docking applications.</li>
+<li><strong>Cravatt benefits:</strong> Structural binding mode predictions for dozens of immunologically relevant ligandable cysteines that currently lack any structural characterization — directly informing which sites to prioritize for medicinal chemistry optimization. A structure-selectivity model that could be applied prospectively to newly identified ligandable cysteines, accelerating the hit-to-probe pipeline by computationally predicting which cysteine sites are most likely to produce functional probes before synthesis.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Which specific electrophilic fragments from Cravatt's library have the broadest multi-cysteine engagement data (most sites with quantitative ratios) to maximize training set size for the classifier?</li>
+<li>How many of the 30-50 target cysteine sites pass the AF2 pLDDT &gt;80 quality filter — if attrition is high, should the pilot include some experimental structures as positive controls?</li>
+<li>What format will the chemoproteomic selectivity data be shared in — do engagement ratios need normalization across experiments?</li>
+<li>Should the pilot include a small held-out test set (5-10 sites with functional data) for prospective validation of the classifier?</li>
+<li>IP and data sharing: both labs should confirm that chemoproteomic engagement ratios and docking results can be shared freely for joint publication</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Forli lab:</strong> Medium — Requires ~2-3 weeks of dedicated computational effort (AF2 model retrieval and quality filtering, WaterKit runs, AutoDock-GPU reactive docking across 30-50 sites × 1-3 fragments, Ringtail database construction, classifier development). GPU cluster time is available; personnel effort is the main cost (1 postdoc or senior grad student).</li>
+<li><strong>Cravatt lab:</strong> Low — Primarily involves curating and formatting an existing dataset (selecting sites, extracting engagement ratios, annotating functional data). No new experiments required for the pilot. ~1 week of effort from a lab member familiar with the T cell dataset.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

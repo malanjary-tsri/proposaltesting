@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petrascheck_Su_4xpsap / Petrascheck_Su_terxo8</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Petrascheck_Su_4xpsap</a>
+    <a href="#" data-target="panel-1">Petrascheck_Su_terxo8</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Knowledge Graph-Guided Mechanistic Deconvolution of Polypharmacological Geroprotectors</h1>
+<p><strong>Andrew I. Su + Michael Petrascheck</strong> 2025-01-15<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>The Petrascheck lab recently demonstrated (Aging Cell, 2025) that graph neural networks can design polypharmacological compounds targeting multiple biogenic amine receptors to achieve exceptional lifespan extension in <em>C. elegans</em>. However, a critical bottleneck remains: these multi-target compounds engage complex downstream signaling networks, and the mechanistic paths from receptor engagement to lifespan extension are only partially characterized. The lab's TargetSeeker-MS approach (JASMS, 2025) can identify direct protein targets but does not systematically map the downstream pathway cascades connecting targets to phenotypic outcomes like autophagy activation, lipid remodeling, or proteostasis improvement.</p>
+<p>The Su lab's BioThings Explorer federated knowledge graph and DrugMechDB curated mechanism database provide exactly the infrastructure needed to close this gap. BioThings Explorer integrates over 60 biomedical knowledge sources and supports multi-step reasoning queries that can traverse from drug targets through intermediate signaling nodes to disease-relevant phenotypes. The recently published DBR-X framework (Bioinformatics, 2026) generates explainable, case-based mechanistic paths for drug repositioning — the same architecture can be applied to dissect how polypharmacological geroprotectors produce their effects. Critically, DrugMechDB already contains curated mechanism-of-action paths for many bioactive compounds, providing training data and structural templates for reasoning about novel geroprotector mechanisms.</p>
+<p>Neither lab can do this alone. Petrascheck has the compounds, the lifespan phenotypes, the target identification data (from TargetSeeker-MS and ABPP), and the biological validation systems — but lacks the computational infrastructure for systematic pathway reasoning across heterogeneous knowledge sources. Su has the knowledge graph platform, the explainable AI framework, and the federated data access — but lacks the novel compounds, target profiles, and phenotypic datasets that would ground the computational predictions in experimentally validated geroprotective biology.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Su contributes:</strong> BioThings Explorer federated knowledge graph for multi-step pathway queries; DBR-X explainable graph neural network framework for generating and ranking mechanistic paths; DrugMechDB as a template for curating geroprotector mechanisms; knowledge graph completion methods for predicting novel pathway connections.</li>
+<li><strong>Petrascheck contributes:</strong> Library of polypharmacological geroprotectors with known target profiles (biogenic amine receptors identified via graph neural network design); TargetSeeker-MS proteome-wide target data for these compounds; transcriptomic and metabolomic datasets from treated vs. untreated <em>C. elegans</em>; <em>C. elegans</em> lifespan assays and mechanistic validation using genetic mutants (e.g., <em>ser-5</em>, <em>ser-7</em>, <em>faah-4</em>, <em>nhr-25</em>).</li>
+<li><strong>Gap filled:</strong> Systematic, explainable mechanistic path enumeration from polypharmacological geroprotector targets to lifespan-extending phenotypes, enabling rational prioritization of downstream pathways for genetic validation and identification of shared mechanisms across structurally distinct geroprotectors.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Petrascheck provides Su with a structured dataset of 10–15 polypharmacological geroprotectors from the Aging Cell (2025) study, including: (1) primary biogenic amine receptor targets and binding affinities, (2) lifespan extension magnitudes in <em>C. elegans</em>, and (3) known pathway dependencies from existing genetic epistasis data (e.g., autophagy, serotonin signaling, lipid metabolism genes). Su uses BioThings Explorer to perform multi-hop federated queries starting from each compound's target set, traversing through protein-protein interaction, pathway membership, gene ontology, and phenotype association edges to enumerate all mechanistic paths (≤4 hops) connecting the targets to aging-relevant biological processes (autophagy, proteostasis, mitochondrial function, lipid metabolism). The DBR-X framework then ranks these paths by consistency with the Petrascheck phenotypic data — paths that are shared across the most efficacious compounds are prioritized. The output is a ranked list of 5–10 intermediate signaling nodes (genes/proteins) predicted to be critical mediators, which Petrascheck can test in the next phase using existing <em>C. elegans</em> mutant strains and lifespan assays. Timeline: 2–3 weeks for data formatting and query execution; 1 week for path ranking and interpretation.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Su benefits:</strong> A high-value use case for the DBR-X explainable framework and BioThings Explorer in the aging/geroprotection domain, which is underrepresented in current Translator use cases. The collaboration generates a new curated set of geroprotector mechanism paths for DrugMechDB, expanding its coverage. Experimentally validated predictions (from Petrascheck's follow-up genetic tests) provide ground-truth benchmarking data for knowledge graph completion methods, directly strengthening the Su lab's Alzheimer's drug repurposing grant and Translator Consortium contributions.</li>
+<li><strong>Petrascheck benefits:</strong> Systematic mechanistic deconvolution of polypharmacological geroprotectors that would take months of one-at-a-time epistasis experiments. Computationally prioritized intermediate nodes focus expensive <em>C. elegans</em> genetic validation on the highest-probability targets. Identification of shared mechanistic paths across structurally distinct geroprotectors could reveal convergent aging mechanisms, directly supporting the "dietary restriction mimetics" and "reverse fasting" grants by identifying common pathway nodes amenable to pharmacological intervention.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Determine the optimal format for Petrascheck's compound-target-phenotype data to interface with BioThings Explorer's Biolink Model schema</li>
+<li>Assess whether <em>C. elegans</em> gene orthologs are sufficiently represented in the knowledge graph's protein interaction and pathway databases, or whether queries should be run on human orthologs and mapped back</li>
+<li>Establish a validation protocol: how many of the top-ranked intermediate nodes have existing <em>C. elegans</em> mutant strains available in the Petrascheck lab for rapid epistasis testing?</li>
+<li>Evaluate whether TargetSeeker-MS off-target data (beyond primary biogenic amine receptor targets) should be included as additional query seeds to capture polypharmacological complexity</li>
+<li>Discuss whether the resulting geroprotector mechanism paths could form the basis of a DrugMechDB expansion focused on aging biology</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Su lab:</strong> Low-to-medium effort. Primarily involves a computational scientist running BioThings Explorer queries and DBR-X analysis (~2–3 weeks FTE). No new infrastructure development required; leverages existing platforms. May require modest effort to ensure <em>C. elegans</em> gene coverage in the knowledge graph.</li>
+<li><strong>Petrascheck lab:</strong> Low effort for initial phase. Involves curating and formatting existing compound-target-phenotype data (~1 week). Medium effort for validation phase if follow-up genetic epistasis experiments are pursued (~4–6 weeks of <em>C. elegans</em> lifespan assays using existing mutant strains).</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Knowledge Graph Dissection of Polypharmacological Geroprotector Mechanisms via Biogenic Amine Receptor Path Analysis</h1>
+<p><strong>Michael Petrascheck + Andrew Su</strong> 2025-01-24<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>The Petrascheck lab's GNN-based polypharmacology screen (<em>AI-Driven Identification of Exceptionally Efficacious Polypharmacological Compounds That Extend the Lifespan of C. elegans</em>, Aging Cell, 2025 — https://doi.org/10.1111/acel.70060) identified ~20 compounds targeting multiple biogenic amine receptors (HTR1A, HTR2A, HTR7, DRD2, DRD3, HRH1, etc.) that extend C. elegans lifespan, with the top hits in the 95th percentile of all known geroprotectors. Over 70% of GNN-predicted compounds were active, but a critical mechanistic gap remains: why do certain multi-receptor target combinations produce synergistic lifespan extension while other equally polypharmacological compounds targeting different receptor combinations do not? The downstream convergence pathways — whether autophagy (AMPK→ULK1), lipid remodeling (endocannabinoid/sphingolipid), or mTOR signaling — remain unidentified.</p>
+<p>The Su lab's DBR-X framework (<em>Expanding drug repurposing knowledge graphs using explainable path-based reasoning</em>, Bioinformatics, 2025 — https://doi.org/10.1093/bioinformatics/btag008) generates explainable, path-based mechanistic subgraphs from heterogeneous knowledge graphs, and BioThings Explorer (<em>BioThings Explorer: a query engine for a federated biomedical knowledge graph</em>, Bioinformatics, 2023 — https://doi.org/10.1093/bioinformatics/btad570) federates 60+ biomedical APIs including CTD, KEGG, Reactome, and Gene Ontology — sources that annotate aging, autophagy, and longevity processes at the receptor subtype level. Critically, DBR-X operates at the individual gene/protein level (HTR1A vs. HTR2A as distinct nodes), which is essential because the Petrascheck lab's work shows that even closely related receptor subtypes (C. elegans SER-5 vs. SER-7) have opposite effects on lifespan.</p>
+<p>Neither lab can address this question alone: Petrascheck has the quantitative polypharmacology data (binding affinities, lifespan dose-response) but no computational infrastructure for systematic knowledge graph traversal across 60+ databases; Su has the graph reasoning tools but no geroprotector screening data or aging model systems to generate or validate mechanistic predictions.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Petrascheck contributes:</strong> Quantitative binding affinity profiles (from ChEMBL-trained GNN) for ~20 compounds across human biogenic amine receptor subtypes, paired with C. elegans lifespan dose-response data (effect sizes and rank ordering); existing pathway-level data for select compounds (autophagy markers, metabolic readouts); C. elegans genetic mutant strains (e.g., <em>lgg-1</em>, AMPK pathway mutants) for validation; and AD mouse models (APPswe/PSEN1dE9, SAMP8) for downstream prioritization.</li>
+<li><strong>Su contributes:</strong> DBR-X path-based reasoning framework operating on MechRepoNet heterogeneous knowledge graph; BioThings Explorer federated queries across 60+ biomedical APIs for receptor→signaling→pathway→biological process traversals; DrugMechDB curated mechanism-of-action paths (https://doi.org/10.1038/s41597-023-02534-z); and KGE-based AD drug repurposing candidate lists (https://doi.org/10.1101/2023.05.12.540594) for cross-referencing.</li>
+<li><strong>Gap filled:</strong> Identification of specific downstream convergence nodes (e.g., AMPK→ULK1→autophagy, or sphingolipid metabolism intermediates) that mechanistically explain why certain biogenic amine receptor target combinations produce synergistic lifespan extension — transforming correlative polypharmacology into mechanistically grounded, testable hypotheses.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p><strong>Week 1 — Coverage assessment and path construction:</strong> Petrascheck provides a structured dataset of ~20 compounds with continuous binding affinities across human biogenic amine receptor subtypes (HTR1A, HTR2A, HTR7, DRD2, DRD3, HRH1, etc.) and paired lifespan effect sizes. Su runs BioThings Explorer queries on each receptor target to assess knowledge graph coverage of aging-relevant downstream pathways (autophagy, AMPK/mTOR, lipid metabolism, proteostasis), quantifying path completeness per receptor. <strong>Weeks 2–3 — Mechanistic subgraph analysis:</strong> For compounds with adequate graph coverage, Su runs DBR-X to construct full receptor→signaling→pathway→biological process subgraphs, weighting edges by binding affinity. DBR-X's graph neural network then identifies which path features (specific intermediate nodes, convergence patterns) discriminate high-efficacy from low-efficacy geroprotectors. <strong>Week 3–4 — Validation against existing data:</strong> Petrascheck provides any existing pathway-level experimental data (e.g., autophagy markers in treated worms, AMPK phosphorylation readouts) for a subset of compounds. Su tests whether DBR-X's predicted convergence nodes match these observations as ground truth. Concordance validates the approach; discordance identifies knowledge graph gaps. Both labs are essential: Petrascheck supplies the quantitative pharmacology and lifespan data plus experimental validation data that DBR-X cannot access from public databases, while Su's federated knowledge graph infrastructure and path-based reasoning cannot be replicated by hiring a bioinformatics postdoc — it requires the integrated BioThings/DBR-X/MechRepoNet stack built over years.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Petrascheck benefits:</strong> Mechanistically grounded hypotheses for which downstream pathways to target in next-generation polypharmacological geroprotector design — specifically, identification of convergence nodes that explain synergistic lifespan extension, enabling rational compound optimization rather than empirical GNN screening. Additionally, cross-referencing top geroprotectors against Su's KGE-predicted AD candidates provides independent computational evidence for prioritizing specific compounds in APPswe/PSEN1dE9 mouse studies, strengthening translational rationale.</li>
+<li><strong>Su benefits:</strong> A uniquely rich test case for DBR-X's ability to dissect polypharmacological mechanisms — ~20 compounds with quantitative multi-target binding profiles paired with a continuous phenotypic readout (lifespan), which is far more informative than binary drug-indication pairs. Successful prediction of convergence nodes validated by Petrascheck's experimental data would demonstrate DBR-X's utility for mechanistic polypharmacology beyond drug repurposing, opening a new application domain (aging biology) for the framework.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Petrascheck to confirm availability of binding affinity data in structured format (compound × receptor matrix with continuous Ki/Kd values + lifespan effect sizes)</li>
+<li>Petrascheck to inventory which compounds already have pathway-level experimental data (autophagy, AMPK, lipid metabolism markers) for ground-truth validation</li>
+<li>Su to run initial BioThings Explorer coverage assessment on top 5 receptor targets to determine if aging-relevant path completeness is sufficient before full analysis</li>
+<li>Confirm whether GNN binding predictions for any compounds have been experimentally validated (radioligand binding or functional assays) — if not, agree on uncertainty handling in path weighting</li>
+<li>Cross-reference top polypharmacological hits against Su's KGE-predicted AD candidates as a quick (1-day) supplementary analysis</li>
+<li>Both PIs to review and approve data sharing and co-authorship terms</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Petrascheck lab:</strong> Low — primarily data compilation (~1 week of effort to structure binding affinity matrix, lifespan data, and any existing pathway readouts; no new wet-lab experiments for the first phase). Medium if prospective validation experiments (testing convergence node predictions in C. elegans pathway mutants) proceed in a second phase.</li>
+<li><strong>Su lab:</strong> Medium — BioThings Explorer coverage assessment (~1 week), full DBR-X path construction and GNN analysis for ~20 compounds (~2–3 weeks), plus KGE cross-referencing for AD overlap (~1 day). Requires dedicated computational effort but uses existing infrastructure.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

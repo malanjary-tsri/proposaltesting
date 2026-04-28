@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Su_Wiseman_1mssd6 / Su_Wiseman_h3klay</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Su_Wiseman_1mssd6</a>
+    <a href="#" data-target="panel-1">Su_Wiseman_h3klay</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Mechanism-Anchored Disease Repurposing for ISR-Activating Compounds via DBR-X Knowledge Graph Predictions</h1>
+<p><strong>Luke Wiseman + Andrew Su</strong> 2025-01-20<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>The Wiseman lab has developed a pharmacological toolkit for selectively activating individual arms of the integrated stress response (ISR) and unfolded protein response (UPR): compound 147 for ATF6 (eLife, 2018 — https://doi.org/10.7554/eLife.37168), A8/CC81 for HRI via RIG-I (Science Advances, 2025 — https://doi.org/10.1126/sciadv.adt3014), and pathway deconvolution via targeted RNA-seq panels (ACS Chem. Biol., 2019 — https://doi.org/10.1021/acschembio.9b00134). These compounds have demonstrated therapeutic benefit in specific disease models — notably, compound 147 confers tissue protection in cardiac, renal, and cerebral ischemia/reperfusion injury (Nature Communications, 2019 — https://doi.org/10.1038/s41467-018-08129-2) and ATF6 activation reduces amyloidogenic TTR secretion (Cells, 2022 — https://doi.org/10.3390/cells11101661). However, the Wiseman lab currently lacks a systematic approach to identify additional disease contexts where kinase-selective ISR activation would be therapeutic, particularly for the newer HRI/RIG-I pathway.</p>
+<p>The Su lab's BioThings Explorer (Bioinformatics, 2023 — https://doi.org/10.1093/bioinformatics/btad570) integrates 60+ biomedical data sources via federated multi-hop queries, and their DBR-X graph neural network framework (Bioinformatics, 2026 — https://doi.org/10.1093/bioinformatics/btag008) generates explainable mechanistic paths for drug-disease predictions benchmarked against their curated DrugMechDB resource (Scientific Data, 2023 — https://doi.org/10.1038/s41597-023-02534-z). Critically, DBR-X predictions have been validated computationally but lack prospective wet-lab validation — the Wiseman lab's experimental toolkit would provide the first such test.</p>
+<p>The key insight from this discussion is that generic "ISR activation → disease" queries would produce noisy results because existing pathway databases poorly distinguish kinase-selective effects. The Wiseman lab's experimentally defined kinase-selective gene sets (PERK-selective: CHOP/DDIT3, GADD34/PPP1R15A; ATF6-selective: BiP/HSPA5, PDIA4, ERdj3/DNAJB11, GRP94/HSP90B1; HRI-selective: from RIG-I pathway deconvolution) can serve as biologically grounded seed nodes for BioThings Explorer queries, resolving kinase-specific disease associations that public databases alone cannot distinguish.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Wiseman contributes:</strong> (1) Kinase-resolved gene sets from targeted RNA-seq deconvolution across HRI, PERK, and ATF6 arms (~20-50 genes per arm); (2) Curated mechanism path for compound 147 (metabolic activation → ER protein modification → ATF6 activation → BiP/PDIA4/GRP94 upregulation → tissue protection); (3) Experimental validation capacity via cell-based reporter systems (ERSE-FLuc, XBP1s-RLuc), in vivo ischemia/reperfusion models, and iPSC-based disease models for ATTR and AL amyloidosis.</li>
+<li><strong>Su contributes:</strong> (1) BioThings Explorer federated knowledge graph for multi-hop queries from kinase-specific gene sets to disease associations across 60+ integrated sources; (2) DrugMechDB curation infrastructure to encode ISR compound mechanism paths as training data; (3) DBR-X graph neural network framework for generating mechanistic explanations for predicted drug-disease links; (4) Potential reverse-query capability to predict existing approved drugs as GCN2/PKR activators.</li>
+<li><strong>Gap filled:</strong> Neither lab alone can systematically identify which disease contexts would benefit from kinase-selective ISR activation with mechanistic rationale. Wiseman has the compounds and biological knowledge but no computational infrastructure for cross-database disease prioritization; Su has the knowledge graph and prediction tools but no ISR-specific biological anchors or experimental validation capability.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p><strong>Phase 1 (2-3 weeks, computational):</strong> Wiseman provides Su with (a) three kinase-resolved gene sets (HRI-selective, PERK-selective, ATF6-selective, ~20-50 genes each) derived from their targeted RNA-seq deconvolution panel, and (b) a curated mechanism path for compound 147's ATF6-dependent tissue protection. Su curates the 147 mechanism path into DrugMechDB format, then runs BioThings Explorer multi-hop queries from each kinase-specific gene set to disease nodes, triangulating across DisGeNET, CTD, DISEASES, and other integrated sources. In parallel, Su runs DBR-X on the curated 147 mechanism path to predict additional disease contexts where this specific pathway would be therapeutic, generating ranked predictions with multi-hop mechanistic explanations. <strong>Phase 2 (1-2 weeks, experimental, contingent on Phase 1 quality):</strong> Wiseman selects the top 1-2 novel disease predictions from DBR-X output (prioritizing predictions outside known ATF6 disease contexts like ischemia/reperfusion, ATTR, and AL amyloidosis) and tests compound 147 in the most accessible cell-based model, measuring ATF6-dependent transcriptional activation (ERSE-FLuc reporter) and disease-relevant phenotypic readouts. This two-phase structure ensures experimental effort is only invested if the computational predictions are specific and mechanistically grounded.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Wiseman benefits:</strong> Rationale-driven prioritization for expanding compound 147 and A8/CC81 into new disease indications, anchored to specific mechanistic paths rather than broad literature-mining. Additionally, the GCN2/PKR reverse-query could identify tool compounds to complete the kinase-selective pharmacological panel, directly enabling new experiments. These outputs feed directly into existing grants on "Establishing the Broad Therapeutic Potential for Activating ATF6 to Treat Systemic Amyloid Diseases" and "Discovering Small Molecule Activators of Stress-responsive Signaling."</li>
+<li><strong>Su benefits:</strong> First prospective wet-lab validation of DBR-X predictions, creating a publishable proof-of-concept for mechanism-anchored drug repurposing. Curation of ISR compound mechanism paths into DrugMechDB expands the resource into an underrepresented pharmacological space (stress-responsive signaling), improving the training data for DBR-X. The kinase-resolved gene sets from Wiseman provide biologically validated seed data that demonstrates how expert-curated pathway deconvolution enhances knowledge graph queries beyond what public databases offer.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Wiseman lab needs to confirm that kinase-resolved gene sets from targeted RNA-seq can be shared in a format compatible with BioThings Explorer input schema (gene identifiers, ontology mapping)</li>
+<li>Su lab needs to confirm DBR-X can handle reverse queries (target → drug prediction) for the GCN2/PKR activator identification angle — this is exploratory and may not be technically feasible in the current framework</li>
+<li>Both PIs need to agree on criteria for what constitutes an "actionable" prediction from Phase 1 before committing to Phase 2 experimental validation — e.g., minimum number of independent supporting data sources, mechanistic path length, novelty relative to existing ATF6 literature</li>
+<li>Clarify IP considerations if predictions lead to new disease indications for proprietary compounds (147, A8/CC81)</li>
+<li>Determine whether Phase 2 validation cell models are already available in the Wiseman lab or would require new disease-specific lines</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Wiseman lab:</strong> Low effort for Phase 1 (curating and sharing gene sets and mechanism paths, ~1 person-week); Medium effort for Phase 2 (cell-based validation of top predictions, ~2-3 person-weeks depending on model availability)</li>
+<li><strong>Su lab:</strong> Medium effort for Phase 1 (DrugMechDB curation, BioThings Explorer query design and execution, DBR-X prediction runs, ~2-3 person-weeks); Low effort for Phase 2 (interpreting results, refining predictions if needed)</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Knowledge Graph-Guided Identification of Drug Repurposing Candidates for ATF6-Modulatable Amyloid Diseases</h1>
+<p><strong>Andrew I. Su + Luke Wiseman</strong> 2025-01-30<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>The Wiseman lab has established that pharmacologic activation of ATF6 reduces secretion of destabilized amyloidogenic proteins—including transthyretin (TTR) variants and immunoglobulin light chains—by increasing their ER retention through enhanced interactions with BiP, PDIA4, and ERdj3 (Cells 2022; Cell Chemical Biology 2019). They have further shown that ATF6 activators (e.g., compound 147 and analogs) confer tissue protection in ischemia/reperfusion models (Nature Communications 2019) and that RIG-I/HRI-mediated ISR activation provides an orthogonal pharmacologic axis for stress-responsive proteostasis (Science Advances 2025). A major open question is whether existing approved drugs inadvertently activate ATF6- or ISR-dependent proteostasis pathways, which could accelerate clinical translation for ATTR amyloidosis, AL amyloidosis, and ischemic diseases. However, systematically identifying such candidates requires traversing heterogeneous pharmacological, transcriptomic, and protein-interaction datasets at scale—something the Wiseman lab's experimental platform is not designed to do.</p>
+<p>The Su lab's BioThings Explorer federates over 60 biomedical knowledge sources into a queryable virtual knowledge graph, and their DBR-X framework (Bioinformatics 2026) performs explainable graph neural network-based drug repositioning with mechanistic path extraction. Their DrugMechDB provides curated drug mechanism paths that can anchor knowledge graph queries in known biology. Critically, the Su lab has already applied knowledge graph completion and insurance claims mining to Alzheimer's disease drug repurposing (Alzheimer's Research &amp; Therapy 2023), demonstrating a validated pipeline that could be redirected toward amyloid diseases and ER stress-responsive pathways.</p>
+<p>The collaboration leverages the Wiseman lab's deep mechanistic understanding of ATF6/ISR target gene sets (defined by their targeted RNA-seq and quantitative proteomics pipelines) as biologically grounded "seed" inputs for the Su lab's knowledge graph reasoning systems, creating a feedback loop where computational predictions are experimentally validated in disease-relevant cell models that already exist in the Wiseman lab.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Su lab contributes:</strong> BioThings Explorer federated knowledge graph querying, DBR-X explainable graph neural network framework for mechanistic drug repositioning, DrugMechDB curated mechanism paths, and knowledge graph completion methods previously applied to AD drug repurposing—all repurposed to query ATF6/ISR pathway targets as anchors for drug candidate identification.</li>
+<li><strong>Wiseman lab contributes:</strong> Experimentally validated ATF6 target gene sets (from quantitative proteomics and targeted RNA-seq in HepG2 ATF6 cells), HRI/RIG-I pharmacologic tool compounds, ATTR patient-derived iPSC lines, destabilized TTR and LC expression systems, and ERSE-FLuc/XBP1s-RLuc reporter cell lines for functional validation of computationally predicted compounds.</li>
+<li><strong>Gap filled:</strong> Neither lab alone can systematically identify approved drugs that phenocopy ATF6 activation's effect on amyloidogenic protein secretion. The Wiseman lab lacks the computational infrastructure to perform multi-hop knowledge graph reasoning across drug-target-pathway-disease relationships at scale; the Su lab lacks the disease-specific reporter systems and mechanistic gene sets needed to ground predictions in ATF6/ISR biology and validate hits experimentally.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>The Wiseman lab provides three curated gene sets: (1) the ATF6 transcriptional target set defined by their quantitative proteomics in HepG2 ATF6 cells (BiP, PDIA4, ERdj3, HYOU1, etc., from Cell Chemical Biology 2019), (2) the PERK/ISR-responsive gene set from their targeted RNA-seq deconvolution panel (ACS Chemical Biology 2019), and (3) the RIG-I/HRI-activated gene set from their recent Science Advances 2025 paper. The Su lab uses BioThings Explorer to perform multi-hop federated queries starting from these gene sets—traversing drug-target, drug-gene expression (via LINCS L1000 signatures), and drug-disease edges—to identify FDA-approved compounds whose transcriptomic signatures significantly overlap with ATF6 or ISR activation profiles. In parallel, DBR-X is applied to MechRepoNet with ATF6 target genes as seeds and ATTR/AL amyloidosis as disease endpoints, extracting ranked candidate drugs with explainable mechanism paths. The Su lab delivers a ranked list of ≤20 candidates with mechanism-of-action hypotheses within 2–3 weeks. The Wiseman lab then tests the top 5 candidates in their ERSE-FLuc reporter assay (for ATF6 activation) and monitors destabilized TTR-D18G secretion in HEK293T cells expressing FLAG-tagged TTR variants, with compound 147 as a positive control—achievable within 1–2 additional weeks.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Su lab benefits:</strong> Gains a high-value experimental validation loop for their DBR-X and BioThings Explorer drug repurposing methods in a new disease area (systemic amyloidosis), producing a compelling case study demonstrating that knowledge graph predictions translate to validated proteostasis-modulating compounds. This strengthens the "Compound repositioning for Alzheimer's Disease" grant portfolio by extending the same methods to related protein misfolding diseases, and could yield a co-authored publication demonstrating the DBR-X framework's utility beyond AD.</li>
+<li><strong>Wiseman lab benefits:</strong> Gains a systematic, unbiased approach to identifying approved drugs that activate ATF6 or ISR pathways, potentially fast-tracking clinical translation for ATTR and AL amyloidosis beyond their current pharmacologic toolkit (compound 147, RIG-I agonists). Explainable mechanism paths from DrugMechDB/DBR-X could reveal unexpected pathway connections—e.g., drugs that activate ATF6 indirectly through upstream kinases or metabolic intermediates—opening new mechanistic lines of investigation for their grants on ATF6-mediated amyloid disease amelioration.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Wiseman lab needs to confirm which ATF6/ISR target gene sets are most informative (transcriptomic vs. proteomic) and provide standardized gene lists with confidence thresholds.</li>
+<li>Su lab needs to assess coverage of ATF6-related biology in current BioThings Explorer knowledge sources; if LINCS L1000 coverage is sparse for ATF6 targets, alternative expression datasets (e.g., GEO signatures) may need to be integrated.</li>
+<li>Determine whether insurance claims data (previously used for AD in Su lab) could be mined for associations between specific drug prescriptions and reduced amyloidosis diagnoses, as a parallel epidemiological validation arm.</li>
+<li>Establish data sharing agreements and timelines for iterative rounds of prediction → validation → refinement.</li>
+<li>Assess whether initial hits warrant testing in ATTR patient-derived iPSC cardiomyocytes for disease-relevant validation in a second experimental phase.</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Su lab:</strong> Low-to-medium effort. Computationally intensive but uses existing BioThings Explorer and DBR-X infrastructure; requires 1 postdoc or senior graduate student for ~3 weeks of query design, execution, and result curation. No new data generation required on their end.</li>
+<li><strong>Wiseman lab:</strong> Low-to-medium effort. Gene set curation requires ~2–3 days of existing data assembly. Reporter assays and TTR secretion assays for 5 compounds are routine in the lab, requiring ~2 weeks of one researcher's time with existing reagents and cell lines. No new model system development needed for the first experiment.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

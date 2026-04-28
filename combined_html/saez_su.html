@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saez_Su_iiayt3 / Saez_Su_ppzrxl</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Saez_Su_iiayt3</a>
+    <a href="#" data-target="panel-1">Saez_Su_ppzrxl</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Explainable Knowledge Graph-Guided Drug Repositioning for ER Lipid Stress–UPR Axis in Metabolic Disease</h1>
+<p><strong>Andrew Su + Enrique Saez</strong> 2025-01-24<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>The ER membrane lipid saturation → UPR activation axis is a critical but poorly characterized intervention point in metabolic diseases including T2D and NAFLD. The Saez lab has accumulated a uniquely detailed pharmacological dataset: ~15–20 compounds (LXR agonists like T0901317/GW3965, SCD1 inhibitors, ceramide synthase inhibitors targeting CERS2/5/6, and DES1/DEGS1 inhibitors) with paired lipidomic profiles (membrane lipid saturation indices, ceramide/dihydroceramide ratios, sphingolipid species via LC-MS/MS) and quantitative branch-specific UPR readouts (IRE1α phosphorylation, XBP1 splicing, PERK/eIF2α signaling, ATF6 cleavage) in MIN6 beta cells and primary hepatocytes. Additionally, ~8 approved drugs known to alter ceramide/sphingolipid metabolism (including fenretinide and others) have been profiled with the same lipidomic and UPR readouts, revealing unexpected branch-specific UPR effects. This compound-phenotype dataset is exceptionally rich but has not been leveraged computationally for systematic drug repositioning.</p>
+<p>The Su lab's DBR-X framework (Bioinformatics, 2026 — https://doi.org/10.1093/bioinformatics/btag008) generates multi-hop mechanistic path explanations over the MechRepoNet knowledge graph, predicting drug-disease links with ranked, interpretable mechanistic reasoning. Critically, DBR-X doesn't just predict <em>that</em> a drug may treat a disease — it explains <em>why</em> through specific intermediate nodes (targets, pathways, biological processes). Combined with BioThings Explorer's federated querying across 60+ biomedical knowledge sources and the curated drug mechanism paths in DrugMechDB (Scientific Data, 2023 — https://doi.org/10.1038/s41597-023-02534-z), the Su lab can systematically identify approved/clinical-stage compounds predicted to converge on the ER lipid saturation → UPR axis through novel proximal targets. However, the Su lab lacks the experimental systems to validate these predictions or the lipid biology expertise to interpret UPR branch-specific mechanisms.</p>
+<p>Neither lab can execute this project alone: the Saez lab cannot computationally traverse heterogeneous knowledge graphs to identify non-obvious repositioning candidates across thousands of approved drugs, and the Su lab cannot experimentally validate predictions or provide the branch-specific UPR phenotypic data needed to discriminate between mechanistically distinct predictions. The combination creates a closed-loop repositioning pipeline — computational prediction with mechanistic explanation, experimental validation with branch-level resolution, and deposition of validated mechanisms back into DrugMechDB.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Su lab contributes:</strong> DBR-X explainable GNN framework for link prediction over MechRepoNet; multi-hop mechanistic path generation with faithfulness-ranked explanations; BioThings Explorer federated querying for enriching compound annotations; DrugMechDB for benchmarking predicted paths against known drug mechanisms; knowledge graph construction expertise for integrating Saez lab compound-target edges into MechRepoNet</li>
+<li><strong>Saez lab contributes:</strong> ~15–20 characterized compounds with ChEMBL-mappable target annotations (LXRα/β, SCD1, CERS2/5/6, DES1/DEGS1) paired with LC-MS/MS lipidomic profiles and quantitative branch-specific UPR readouts; ~8 profiled approved drugs (already graph-resident nodes with rich edge annotations) as high-confidence mechanistic anchors for DBR-X; established MIN6 palmitate-lipotoxicity assay (viability, ER stress qPCR panel, lipidomic shifts at 24–48h) and UPRE/ERSE-luciferase reporter assays in HepG2 for rapid validation of 10–20 candidates</li>
+<li><strong>Gap filled:</strong> Systematic identification of approved drugs that converge on the ER membrane lipid composition → UPR axis through non-obvious mechanistic paths, with experimental validation resolving UPR branch-specific effects (ceramide → PERK vs. membrane saturation → IRE1α) that current knowledge graphs cannot distinguish</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Saez lab provides structured compound annotations for their ~8 profiled approved drugs (with ChEMBL IDs, UniProt target mappings, and branch-specific UPR readout data) and ~12–15 tool compounds (with target annotations; 3–5 requiring manual node/edge creation). Su lab integrates these as seed nodes in MechRepoNet, then runs DBR-X with T2D (beta-cell failure) as the primary disease node, generating a ranked list of ~50 approved/clinical-stage candidate compounds predicted to converge on the ER lipid saturation → UPR mechanistic subgraph, each with multi-hop path explanations. Su lab filters candidates using faithfulness scores and cross-references paths against DrugMechDB. Saez lab applies their branch-specific UPR signature data as a post-hoc discriminator to categorize the top 20 predictions into "likely PERK-activating via ceramide path" vs. "likely IRE1α-activating via membrane saturation path." Saez lab then selects 10–15 commercially available top-ranked candidates and tests them in the MIN6 palmitate-lipotoxicity assay (CellTiter-Glo viability, qPCR panel for BiP/CHOP/sXBP1/ATF4, and targeted lipidomic readout) over 2–3 weeks. Validated hits with confirmed UPR branch-specific effects are curated as new mechanistic paths for DrugMechDB. Timeline: ~2 weeks for computational prediction + filtering, ~3 weeks for experimental validation.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Su lab benefits:</strong> (1) First experimental validation of DBR-X predictions in a defined metabolic disease context with branch-level mechanistic resolution — strengthening the framework's translational credibility beyond benchmarking against existing databases; (2) New class of curated ER lipid stress → UPR branch-specific mechanisms deposited into DrugMechDB, filling a gap in structured knowledge for lipotoxic disease mechanisms; (3) The Saez lab's approved drug profiling data provides graph-resident "high-confidence anchor" nodes that can improve DBR-X training and benchmark quality for future metabolic disease repositioning</li>
+<li><strong>Saez lab benefits:</strong> (1) Systematic identification of repositioning candidates converging on the ER lipid saturation → UPR axis through non-obvious targets (e.g., fatty acid elongases, phospholipid remodeling enzymes) that would not emerge from the lab's existing pharmacological hypothesis space; (2) Multi-hop mechanistic path explanations for each predicted drug, providing testable hypotheses for <em>why</em> structurally and pharmacologically diverse compounds converge on UPR outcomes — directly addressing the lab's central question of whether UPR-modulating effects of lipid perturbation are target-specific or pathway-convergent; (3) A computational framework that can be re-queried as new compounds are profiled, creating a scalable discovery pipeline rather than a one-off screen</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm that Saez lab can share the ~8 approved drug profiling dataset (lipidomic + branch-specific UPR data) for the initial anchor set — this may require data sharing agreement if unpublished</li>
+<li>Saez lab to provide compound list with ChEMBL IDs and UniProt target mappings; Su lab to assess which tool compounds require manual node/edge creation in MechRepoNet and estimate curation effort</li>
+<li>Determine whether the NAFLD disease node second pass should run concurrently or sequentially based on initial T2D results</li>
+<li>Clarify how multi-target drug path rankings from DBR-X will be integrated with Saez lab experimental branch-specific UPR data — may need a simple scoring rubric agreed upon before the computational run</li>
+<li>Both PIs to review and approve scope before committing lab personnel time</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Su lab:</strong> Medium effort — 1 computational researcher for ~2–3 weeks (knowledge graph integration of Saez compound set, DBR-X runs on T2D and NAFLD disease nodes, path filtering and DrugMechDB cross-referencing, curation of validated paths). Computational infrastructure already in place; primary effort is compound integration and result interpretation.</li>
+<li><strong>Saez lab:</strong> Medium effort — 1 experimentalist for ~3–4 weeks (compound data formatting and annotation, post-hoc UPR branch classification of computational predictions, MIN6 palmitate-lipotoxicity assay for 10–15 candidates with viability + qPCR + lipidomic readouts). Assays are established and routinely run; primary effort is candidate testing and data interpretation.</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Knowledge Graph-Guided Drug Repurposing for ER Stress-Driven Metabolic Disease: Linking Lipid Metabolism Targets to Repositioning Candidates</h1>
+<p><strong>Enrique Saez + Andrew I. Su</strong> 2025-01-15<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>The Saez lab has established that lipid saturation of ER membranes drives UPR activation and lipotoxicity in pancreatic beta cells and hepatocytes, with specific molecular targets including SCD1, DES1 (dihydroceramide desaturase), ceramide synthases, and the three UPR arms (IRE1α, PERK, ATF6α). Through chemical biology screens, the lab has identified compounds that modulate these pathways and alleviate metabolic dysfunction in mouse models of type 2 diabetes and NAFLD. However, systematically connecting these validated targets to the broader universe of approved drugs and their documented mechanisms—across diseases, cell types, and pharmacological contexts—requires integrating heterogeneous biomedical data at a scale beyond what a single experimental lab can efficiently accomplish.</p>
+<p>The Su lab has built precisely the infrastructure for this challenge. Their BioThings Explorer federates over 60 biomedical knowledge sources into a queryable virtual knowledge graph, and their DBR-X framework (published 2026 in <em>Bioinformatics</em>) provides explainable graph neural network-based drug repositioning with mechanistic path explanations. Additionally, DrugMechDB curates known drug mechanisms as knowledge graph paths, enabling mechanistic reasoning about how drugs reach their therapeutic effects. The combination of Saez's deeply characterized target biology (specific lipid enzymes and UPR effectors with validated phenotypic readouts) and Su's computational repositioning infrastructure creates a pipeline where knowledge graph predictions are immediately testable in disease-relevant cell and animal models already running in the Saez lab.</p>
+<p>A key gap in the field is that ER stress modulation for metabolic disease remains pharmacologically underdeveloped—most known UPR modulators are tool compounds with poor drug-like properties. Drug repurposing, guided by mechanistic knowledge graphs anchored in Saez's validated target set, could identify approved or clinical-stage compounds that indirectly modulate ER lipid stress pathways through upstream or parallel mechanisms that have not been explored in a metabolic disease context.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Saez contributes:</strong> A curated set of 8–12 validated molecular targets (SCD1, DES1, specific ceramide synthases, IRE1α, PERK, ATF6α, LXRα, LXRβ, SREBP-1c) with defined phenotypic assays in beta-cell lines (MIN6, INS-1), primary mouse islets, and HepG2 hepatocytes including ER stress reporter assays, lipotoxicity survival assays, and lipidomic profiling by mass spectrometry; established HFD-fed and ob/ob mouse models for in vivo validation.</li>
+<li><strong>Su contributes:</strong> BioThings Explorer federated knowledge graph queries linking Saez's targets to approved drugs via multi-hop paths (target → pathway → gene → drug); DBR-X explainable graph neural network for ranking repositioning candidates with mechanistic path explanations; DrugMechDB curation of mechanism paths for any validated hits; insurance claims mining methodology (as applied to Alzheimer's in their 2023 <em>Alzheimer's Research &amp; Therapy</em> paper) adaptable to identifying metabolic disease associations for candidate drugs.</li>
+<li><strong>Gap filled:</strong> Neither lab alone can systematically generate mechanistically explainable drug repurposing hypotheses for ER stress/lipid metabolism targets AND experimentally validate them in disease-relevant metabolic models. The Saez lab lacks the knowledge graph infrastructure; the Su lab lacks the specific target expertise, phenotypic assays, and animal models.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Saez provides Su with a prioritized list of 8–12 molecular targets central to ER membrane lipid stress and beta-cell/hepatocyte lipotoxicity (SCD1, DES1, ceramide synthase 2, ceramide synthase 6, IRE1α, PERK, ATF6α, LXRα, LXRβ, SREBP-1c), along with directionality of desired modulation (e.g., DES1 inhibition, SCD1 activation). Su's team runs BioThings Explorer multi-hop queries from each target through the federated knowledge graph, identifying approved drugs within ≤3 hops that have documented interactions with these targets or their immediate network neighbors, then applies DBR-X to rank the top 20 candidates with explainable mechanistic paths. Within the same timeframe, Su cross-references candidates against the insurance claims mining pipeline to flag any with unexpected associations to metabolic endpoints (diabetes incidence, insulin resistance markers). Saez then tests the top 5–8 candidates in a 48-hour MIN6 cell palmitate lipotoxicity assay with concurrent ER stress reporter readout and cell viability measurement—a well-established assay in the Saez lab that can be completed in 1–2 weeks. Compounds showing &gt;20% protection from lipotoxic cell death or significant ER stress reporter attenuation proceed to lipidomic profiling to determine whether they alter membrane lipid saturation.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Saez benefits:</strong> Gains a computationally prioritized, mechanistically annotated list of approved drug candidates for ER stress-driven metabolic disease, dramatically accelerating the translational pipeline beyond what screening alone can achieve. Any validated hit with an existing safety profile could move toward preclinical metabolic studies (ob/ob mice, HFD models) rapidly, strengthening grant applications and potential IP.</li>
+<li><strong>Su benefits:</strong> Obtains a high-quality experimental validation dataset for DBR-X predictions in a disease area (type 2 diabetes/NAFLD) that complements existing Alzheimer's repositioning work, providing published proof-of-concept for the platform in metabolic disease. The Saez lab's lipidomic and phenotypic data on validated vs. failed predictions would directly improve model training and path scoring. This also expands the Su lab's disease portfolio within the Translator Consortium, demonstrating utility beyond neurodegeneration and infectious disease.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm that Saez's target list has sufficient representation in BioThings Explorer's federated sources (ChEMBL, DrugBank, STRING, Reactome) to generate meaningful multi-hop paths; Su team runs a feasibility check in ~1 day.</li>
+<li>Determine whether insurance claims datasets available to Su have adequate metabolic endpoint coding (HbA1c, insulin prescriptions, NAFLD diagnoses) for the claims-mining component.</li>
+<li>Establish data sharing logistics: Saez provides target directionality and assay parameters; Su provides ranked candidate lists with mechanistic path annotations in a structured format compatible with Saez's experimental workflow.</li>
+<li>Discuss co-authorship and IP framework before experimental validation begins, particularly for any repositioning candidates that show strong efficacy.</li>
+<li>Assess whether the initial MIN6 screen should be expanded to include primary human islets (available to Saez) if early results are promising.</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Saez lab:</strong> Low-to-medium. Providing the target list and biological context requires minimal effort (~1–2 days of PI/postdoc time). Running the palmitate lipotoxicity assay on 5–8 compounds in MIN6 cells with ER stress reporters is a standard workflow (~1–2 weeks of one postdoc's time). Lipidomic profiling of hits uses existing mass spectrometry infrastructure (~1 additional week). No new reagents or model systems required.</li>
+<li><strong>Su lab:</strong> Medium. Running BioThings Explorer queries and DBR-X ranking for 8–12 targets is computationally straightforward but requires curation of results and generation of explainable paths (~1–2 weeks of one computational scientist's time). Insurance claims analysis for metabolic endpoints may require additional data access setup (~1 week). Infrastructure already exists; no new platform development needed.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

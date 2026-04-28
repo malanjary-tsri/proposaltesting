@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Briney_Wiseman_hkigpl / Briney_Wiseman_xy3321</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Briney_Wiseman_hkigpl</a>
+    <a href="#" data-target="panel-1">Briney_Wiseman_xy3321</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Antibody Language Model-Guided Prediction of Light Chain Amyloidogenicity with Experimental Validation via ER Proteostasis Readouts</h1>
+<p><strong>Bryan Briney + Luke Wiseman</strong> 2025-01-24<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>Light chain (AL) amyloidosis is driven by specific immunoglobulin LC sequences that misfold and form toxic amyloid deposits, yet predicting which LC sequences are amyloidogenic from sequence alone remains a major unsolved problem. Existing aggregation prediction tools (TANGO, CamSol) rely on physicochemical features and miss the critical role of thermodynamic destabilization of the native LC fold — particularly somatic mutations in framework regions that disrupt stability without creating obvious aggregation-prone linear motifs. The Briney lab's CurrAb antibody language model (650M parameters, trained on ~451M human antibody sequences with curriculum learning integrating ~1.6M natively paired sequences; <em>PLoS Computational Biology</em>, 2025) has learned the distribution of "normal" human antibody sequences at massive scale, including V gene-specific positional constraints that encode fold stability. Amyloidogenic LCs — which disproportionately derive from λ V gene families (Vλ6-57, Vλ3-1, Vλ1-44) — may occupy distinct regions of CurrAb's learned embedding space, with per-residue outlier positions mapping to structurally critical sites for fold stability and fibril formation.</p>
+<p>The Wiseman lab has built quantitative experimental systems for measuring LC secretion, ER retention, and chaperone engagement (<em>Cell Chemical Biology</em>, 2019) that provide continuous phenotypic readouts — not just binary amyloidogenic/benign classification. Their destabilized LC expression system in HEK293T cells quantifies secreted LC levels (ELISA/Western), intracellular retention via co-immunoprecipitation with specific ER chaperones (BiP, PDIA4, ERdj3), and conformational state of secreted LC. This creates a tight experimental validation loop where computationally identified outlier positions and sequences can be directly tested by engineering mutations and measuring their impact on secretion and proteostasis engagement within 2–3 weeks.</p>
+<p>Neither lab can do this alone: the Briney lab lacks the LC expression systems and proteostasis readouts to validate computational predictions, while the Wiseman lab lacks the large-scale antibody language model embeddings and healthy repertoire reference datasets needed to identify sequence-level features that distinguish amyloidogenic from benign LCs in a manner that goes beyond simple physicochemical predictors.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Briney lab contributes:</strong> CurrAb antibody language model (per-residue and full-sequence embeddings), preferential CDR3 masking model (<em>Patterns</em>, 2025), V gene-matched healthy LC control sequences extracted from OAS (~451M sequences) using MMseqs2-based pipelines, GhostFold structural predictions for 3D mapping of outlier residue positions, and pseudo-perplexity scoring framework for quantifying sequence deviation from the healthy repertoire distribution.</li>
+<li><strong>Wiseman lab contributes:</strong> Destabilized LC expression system in HEK293T cells with quantitative secretion assays (conditioned media LC ELISA/Western), chaperone co-immunoprecipitation (BiP, PDIA4, ERdj3), conformational reporter assays, curated amyloidogenic LC variant panel, and access to AL-Base patient-derived LC sequences for training/validation.</li>
+<li><strong>Gap filled:</strong> A predictive model that connects antibody sequence-level features (learned from hundreds of millions of real human sequences) to experimentally measured misfolding propensity and chaperone engagement mechanism — something neither generic aggregation predictors nor proteostasis assays alone can achieve.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p><strong>Week 1–2 (Briney lab):</strong> Curate a test set of ~30–50 amyloidogenic LC sequences (from AL-Base and the Wiseman lab's characterized variants, enriched for Vλ6-57 and Vλ3-1) plus ~100–200 V gene-matched non-amyloidogenic LC sequences from OAS healthy donors. Extract per-residue and full-sequence CurrAb embeddings for all sequences. Compute pseudo-perplexity scores and identify per-residue outlier positions in amyloidogenic vs. control LCs. Use GhostFold to generate predicted structures for ~10 representative amyloidogenic LCs and map outlier positions onto 3D structure (buried/surface, dimer interface, hydrophobic core). <strong>Week 2–3 (Wiseman lab):</strong> Select 5–8 specific residue positions flagged as outliers by CurrAb in characterized amyloidogenic LCs and engineer reversion mutations (amyloidogenic → consensus) into the destabilized LC expression system. Measure secretion levels, BiP/PDIA4/ERdj3 co-IP, and conformational reporter readouts for each mutant vs. parent amyloidogenic LC. <strong>Week 3–4 (Joint analysis):</strong> Correlate CurrAb outlier scores with quantitative secretion/retention phenotypes; assess whether per-residue embedding deviations predict which positions most impact fold stability and chaperone engagement.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Briney lab benefits:</strong> A high-impact application of CurrAb that demonstrates the biological and biomedical utility of antibody language models beyond standard benchmarks (binding prediction, pairing accuracy) — specifically showing that AbLM embeddings encode therapeutically relevant information about LC fold stability and misfolding propensity, validated against quantitative experimental readouts. This strengthens the case for AbLMs as tools for clinical antibody assessment and could anchor future grant applications or a high-profile joint publication.</li>
+<li><strong>Wiseman lab benefits:</strong> A sequence-level predictive framework that prioritizes which LC variants and which specific positions to test in their proteostasis assays, dramatically increasing throughput beyond one-at-a-time empirical characterization. If validated, this approach could predict not just amyloidogenicity but the <em>mechanism</em> of misfolding (dimer interface disruption vs. hydrophobic core destabilization) and potentially the therapeutic sensitivity to specific ER proteostasis interventions (ATF6 activators, PERK modulators), enabling precision medicine approaches in AL amyloidosis.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm with Prof. Wiseman the exact number and identities of LC variants with quantitative secretion/chaperone co-IP data already in hand</li>
+<li>Verify Vλ6-57 and Vλ3-1 representation in CurrAb's OAS training data (quick database query, ~1 day)</li>
+<li>Determine whether AL-Base sequences can be used under their data access terms for model development</li>
+<li>Decide on the initial embedding analysis strategy: pure outlier detection vs. supervised classification (depends on labeled dataset size)</li>
+<li>Discuss authorship, data sharing, and whether to pursue this as a pilot for a larger grant application (e.g., R21 or R01 in protein misfolding / AI for amyloidosis)</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Briney lab:</strong> Low-Medium. Computational embedding extraction (~1 person-week), OAS database queries and V gene-matched control curation (~2–3 days), GhostFold structural predictions (~2–3 days), joint analysis and model refinement (~1 person-week). No new reagents or equipment needed.</li>
+<li><strong>Wiseman lab:</strong> Medium. LC variant cloning and expression for reversion mutants (~2 person-weeks), quantitative secretion assays and chaperone co-IP for mutant panel (~1–2 person-weeks), data analysis and interpretation (~1 person-week). Uses existing expression system and reagents.</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Antibody Language Model-Guided Engineering of Therapeutic Antibodies Against Amyloidogenic Immunoglobulin Light Chains</h1>
+<p><strong>Luke Wiseman + Bryan Briney</strong> 2025-01-31<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>Light chain (AL) amyloidosis is driven by destabilized immunoglobulin light chains (LCs) that misfold and aggregate into toxic amyloid fibrils. The Wiseman lab has established cellular systems for modeling AL amyloidosis, including destabilized LC expression systems and quantitative interactome proteomics that define how ER proteostasis factors engage amyloidogenic LCs (Wiseman, <em>Cell Chemical Biology</em> 2019; active grants on ameliorating AL amyloidosis). A key therapeutic frontier is developing antibodies or engineered binding proteins that can recognize and neutralize pathogenic LC conformations before fibril formation—but the sequence diversity of amyloidogenic LCs (each patient's clone is unique due to somatic hypermutation) makes conventional antibody discovery against this target class exceptionally difficult.</p>
+<p>The Briney lab brings unique capabilities to this problem. Their antibody language models (AbLMs), trained on ~451 million human antibody sequences with innovations in curriculum learning and preferential CDR3 masking (<em>PLoS Computational Biology</em> 2025; <em>Patterns</em> 2025), can generate and evaluate antibody sequence space in ways inaccessible to traditional screening. Their paired heavy-light chain datasets (~1.6M natively paired sequences) and AntiRef clustering framework provide an unmatched foundation for understanding how LC variable region sequences relate to structure and function. Critically, Briney's models could be repurposed to analyze and predict which LC sequences are prone to amyloidogenic misfolding—a question that overlaps directly with the sequence features (CDR3 composition, somatic hypermutation patterns, germline gene usage) their models are trained to understand—and to design antibodies targeting conserved structural features across diverse pathogenic LCs.</p>
+<p>Neither lab alone can address this problem effectively. Wiseman lacks the computational immunology infrastructure and antibody language models needed to systematically analyze pathogenic LC sequence space or design anti-LC antibodies. Briney lacks the disease-specific cell biology systems, proteostasis assays, and functional readouts for amyloidogenic protein behavior. Together, they can leverage Briney's AbLM framework to identify sequence features that distinguish amyloidogenic from non-amyloidogenic LCs and, in parallel, design candidate antibodies targeting conserved epitopes on misfolding-prone LC conformations, with Wiseman providing immediate functional validation.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Wiseman contributes:</strong> Destabilized LC expression systems (including multiple pathogenic LC variants used in published interactome studies), conformational reporter assays that distinguish native from misfolded LC species, quantitative secretion and aggregation assays, and patient-derived iPSC resources for AL amyloidosis modeling.</li>
+<li><strong>Briney contributes:</strong> Antibody language models trained on 451M sequences with native pairing data, AntiRef clustering for LC germline/subgroup analysis, ProteinMPNN-based sequence redesign for candidate antibody optimization, and GhostFold/AlphaFold2-based structural prediction of LC conformational states and antibody-LC complexes.</li>
+<li><strong>Gap filled:</strong> A computational-experimental pipeline that can (1) predict amyloidogenic potential from LC sequence features using AbLM embeddings and (2) design antibodies targeting conserved structural features of misfolding-prone LCs—something neither lab can accomplish alone because it requires both deep antibody sequence AI and disease-specific functional validation systems.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Wiseman provides sequences and expression constructs for 8–12 immunoglobulin light chains spanning a range of amyloidogenic potential (including well-characterized destabilized variants from their published work and stable controls). Briney extracts AbLM embeddings (from their curriculum-trained model) for each LC sequence and uses these to build a classifier distinguishing amyloidogenic from stable LCs, benchmarked against Wiseman's functional data (secretion efficiency, aggregation propensity measured by conformational reporter assays). In parallel, Briney uses GhostFold to predict structural ensembles for 3–4 of the most and least amyloidogenic LCs, identifying surface patches that differ between aggregation-prone and stable conformations. This computational analysis (1–2 weeks on Briney's side) is validated against Wiseman's existing interactome data showing differential BiP/PDIA4 engagement (1 week to compile and compare). The output—a ranked list of sequence features and structural epitopes predictive of amyloidogenicity—directly informs a subsequent antibody design step.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Wiseman benefits:</strong> Gains a computational framework for predicting LC amyloidogenic potential from sequence alone, which directly supports his active NIH grants on AL amyloidosis therapeutics. If successful, this provides a rational basis for prioritizing which patient LC variants to target and a path toward engineered anti-LC antibodies—an entirely new therapeutic modality for his program.</li>
+<li><strong>Briney benefits:</strong> Demonstrates a novel application of antibody language models beyond repertoire analysis and into disease biology—specifically, using AbLM embeddings as predictive features for protein misfolding. This represents a high-impact use case that differentiates his models from competitors (ESM, AntiBERTy) and strengthens grant narratives around clinical applications of AbLMs. The LC misfolding prediction task also provides a biologically rich fine-tuning objective for future model development.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>How many amyloidogenic vs. stable LC sequences does the Wiseman lab have with matched functional data (secretion, aggregation, interactome engagement)? A minimum of ~20 would strengthen the classifier.</li>
+<li>Are AbLM embeddings sufficiently sensitive to somatic hypermutation-driven destabilization, or will fine-tuning on thermodynamic stability data be necessary?</li>
+<li>Would GhostFold-predicted LC conformational ensembles correlate with experimentally observed aggregation kinetics?</li>
+<li>Can Briney's ProteinMPNN pipeline be adapted to design single-domain antibodies (VHHs) targeting predicted misfolding-prone epitopes, or would full IgG design be required?</li>
+<li>Data sharing agreement and IP framework for any designed therapeutic antibody candidates.</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Wiseman lab:</strong> Low-to-Medium. Compiling existing LC sequence/functional data (1–2 weeks of a postdoc's effort); running additional conformational reporter assays if needed (2–3 weeks). No new reagent generation required for first experiment.</li>
+<li><strong>Briney lab:</strong> Medium. Running AbLM embedding extraction and classifier training (1–2 weeks computational); GhostFold structural predictions for 6–8 LC variants (1 week GPU time); analysis and visualization (1 week). Uses existing trained models and infrastructure.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

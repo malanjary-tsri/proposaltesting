@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deniz_Wiseman_c6px6u / Deniz_Wiseman_q08hpf</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Deniz_Wiseman_c6px6u</a>
+    <a href="#" data-target="panel-1">Deniz_Wiseman_q08hpf</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Biophysical Basis of IRE1α Non-Canonical Scaffolding at Mitochondria-Associated Membranes: Testing a Condensate Model</h1>
+<p><strong>Luke Wiseman + Ashok Deniz</strong> 2025-01-30<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>Wiseman et al. discovered that IRE1α functions as a structural scaffold at mitochondria-associated ER membranes (MAMs), controlling the spatial distribution of IP3 receptors and thereby governing calcium transfer from the ER to mitochondria (<em>Non-canonical function of IRE1α determines mitochondria-associated endoplasmic reticulum composition to control calcium transfer and bioenergetics</em>, Nature Cell Biology, 2019 — https://doi.org/10.1038/s41556-019-0329-y). This scaffolding function is separable from IRE1α's canonical UPR signaling activity (kinase/RNase), as demonstrated through separation-of-function mutagenesis. However, the biophysical mechanism by which IRE1α organizes MAM composition remains unknown — specifically, whether the scaffolding-competent cytoplasmic domain forms multivalent, condensate-like assemblies or operates through simple stoichiometric binary interactions with IP3R and/or adaptor proteins.</p>
+<p>The Deniz lab's single-molecule FRET approaches are uniquely suited to resolve this question. Their smFRET methodology can detect conformational subpopulations within a protein's ensemble — demonstrated in studies of the E1A oncoprotein ternary complex, α-synuclein, and NPM1 — revealing whether the scaffolding-competent form of IRE1α adopts a conformationally distinct state from the UPR-signaling form. Additionally, the Deniz lab's expertise in characterizing multivalent interaction networks and phase separation thresholds (as in their NPM1 nucleolar condensate and polyK/ATP coacervate work) provides the intellectual and methodological framework to assess whether IRE1α cytoplasmic domain assembly exhibits hallmarks of cooperative, condensate-like behavior (concentration-dependent threshold formation, dynamic exchange, multivalent interaction geometries).</p>
+<p>This question has direct pharmacological implications: if IRE1α MAM scaffolding is governed by phase transition thresholds, then pharmacological agents targeting this non-canonical function would need to modulate condensate stability rather than enzymatic activity — a fundamentally different drug design strategy than current IRE1α inhibitors that target the RNase or kinase domains.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Wiseman contributes:</strong> IRE1α separation-of-function mutants that cleanly distinguish scaffolding-competent from UPR-signaling forms; purified recombinant IRE1α cytoplasmic domain constructs (WT + mutants); cellular assays for IP3R redistribution at MAMs (immunofluorescence in IRE1α conditional knockout/rescue systems); mitochondrial calcium transfer functional readouts; IRE1α conditional knockout mouse models for in vivo validation.</li>
+<li><strong>Deniz contributes:</strong> smFRET with site-specific dual labeling via unnatural amino acid incorporation and click chemistry to resolve conformational subpopulations of IRE1α cytoplasmic domain; quantitative analysis of multivalent interaction states and dynamic exchange rates; concentration-dependent assembly assays to test for cooperative/phase separation thresholds; established analytical pipeline for distinguishing liquid-like vs. gel-like assembly character.</li>
+<li><strong>Gap filled:</strong> Neither lab can independently determine whether IRE1α MAM scaffolding has condensate-like biophysical character. The Wiseman lab has the biological system, mutants, and functional readouts but no single-molecule biophysics capability. The Deniz lab has the biophysical methods and condensate expertise but no IRE1α reagents, constructs, or MAM biology. Together, they can connect biophysical mechanism to cellular function through a mutant-guided, smFRET-to-phenotype pipeline.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Wiseman lab provides purified recombinant IRE1α cytoplasmic domain (kinase + RNase, ~500 residues) for wild-type, scaffolding-competent mutant, and UPR-signaling-only mutant. Deniz lab designs and introduces site-specific donor/acceptor FRET labels at strategic positions bridging the kinase and RNase domains (using their established unnatural amino acid incorporation/click chemistry pipeline), then performs smFRET measurements on all three variants to determine: (a) whether the scaffolding-competent form occupies a conformationally distinct subpopulation compared to the UPR-signaling form, and (b) whether the scaffolding-competent form shows concentration-dependent self-assembly (monitored by changes in FRET efficiency distributions at increasing protein concentrations). Timeline: ~2–4 weeks for Wiseman to express/purify constructs; ~2–3 weeks for Deniz to label and perform initial smFRET measurements. Both labs are essential: Wiseman provides the specific mutant constructs that make the smFRET readout mechanistically interpretable (not just descriptive), while Deniz provides the single-molecule resolution needed to detect subpopulation-level conformational differences invisible to ensemble methods.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Wiseman benefits:</strong> Resolves the mechanistic basis of a key finding from their <em>Nature Cell Biology</em> 2019 paper — how IRE1α scaffolds MAMs — which currently lacks a biophysical explanation. If condensate-like behavior is confirmed, it opens an entirely new pharmacological angle on IRE1α non-canonical function (targeting phase boundaries rather than enzymatic activity), directly relevant to the lab's active work on ER-mitochondria communication and calcium signaling in disease.</li>
+<li><strong>Deniz benefits:</strong> Extends their condensate biophysics framework to a membrane contact site scaffold with validated separation-of-function mutants — a controlled biological system where condensate-like assembly can be tested with built-in positive and negative controls. A positive result would be a significant finding (first evidence for phase separation in MAM organization), and even a null result (no condensate character) would be informative, distinguishing stoichiometric vs. cooperative scaffolding mechanisms.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm availability and purification feasibility of IRE1α cytoplasmic domain separation-of-function mutants as recombinant protein (Wiseman lab to check current construct status with PI)</li>
+<li>Identify optimal FRET labeling sites on IRE1α cytoplasmic domain based on available structures/AlphaFold models (joint design, Deniz lab leads)</li>
+<li>Determine whether His-tag-anchored cytoplasmic domain on GUVs could serve as a Phase 2 experiment if smFRET reveals condensate-like assembly (Deniz lab to assess feasibility)</li>
+<li>Establish whether IP3R redistribution assays in IRE1α conditional cells could test predictions from Phase 1 biophysics (Wiseman lab to assess timeline)</li>
+<li>Both PIs to review proposal before committing personnel time</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Wiseman lab:</strong> Low-Medium. Requires expression/purification of 3 IRE1α cytoplasmic domain constructs (existing molecular biology expertise; may need construct optimization). Cellular validation experiments (Phase 2) would be medium effort using existing conditional systems.</li>
+<li><strong>Deniz lab:</strong> Medium. Requires design and execution of site-specific labeling strategy and smFRET measurements on 3 protein variants at multiple concentrations. Within standard lab capabilities but requires dedicated personnel time (~1 person, 4–6 weeks for first round of data).</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Phase Separation of Amyloidogenic Transthyretin in the ER: Single-Molecule Dissection of ATF6-Regulated Chaperone Condensates</h1>
+<p><strong>Ashok Deniz + Luke Wiseman</strong> 2025-01-31<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>A growing body of evidence suggests that ER chaperones and quality control factors can organize into dynamic condensate-like assemblies that concentrate misfolded client proteins for retention, refolding, or degradation. Wiseman's lab has demonstrated that pharmacologic ATF6 activation increases interactions between destabilized transthyretin (TTR) variants and ER proteostasis factors—specifically BiP, PDIA4, and ERdj3—leading to enhanced ER retention and reduced secretion of amyloidogenic TTR (Cells 2022; Cell Chemical Biology 2019). The quantitative interactome data show that ATF6 activation remodels the stoichiometry of chaperone-client complexes, but whether these enhanced interactions reflect a shift in the material state of ER quality control assemblies—potentially toward condensate-like organization—remains completely unknown.</p>
+<p>Deniz's lab is uniquely positioned to address this question. His group has established single-molecule FRET (smFRET) approaches to characterize the conformational ensembles of intrinsically disordered and multivalent proteins inside and outside condensate phases, as well as reconstituted systems (e.g., NPM1, polyK/ATP coacervates) that reveal how multivalency and electrostatics drive phase behavior. BiP and PDIA4 both contain intrinsically disordered linker regions and multivalent substrate-binding domains that could support phase separation, particularly when their concentrations are elevated by ATF6 transcriptional upregulation. The Deniz lab's expertise in reconstituting minimal condensate systems and measuring client partitioning at the single-molecule level would allow direct testing of whether ATF6-upregulated chaperone mixtures undergo LLPS and whether destabilized TTR variants preferentially partition into such phases.</p>
+<p>Neither lab alone can address this question. Wiseman's group has the pharmacologic tools (compound 147 for ATF6 activation), disease-relevant TTR variant panels, quantitative interactome datasets, and cellular systems, but lacks the biophysical infrastructure to detect and characterize condensate formation by ER chaperone mixtures. Deniz's group has the single-molecule and condensate reconstitution expertise but lacks the specific disease-relevant protein systems, pharmacologic activators, and cell biological context of ER proteostasis remodeling.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Deniz contributes:</strong> Single-molecule FRET assays to measure TTR conformational distributions in the presence and absence of chaperone condensates; turbidity/DIC microscopy-based phase diagrams for reconstituted BiP/PDIA4/ERdj3 mixtures; fluorescence partitioning assays to quantify client enrichment in condensate versus dilute phase; expertise in electrostatic and multivalent interaction analysis of condensate formation.</li>
+<li><strong>Wiseman contributes:</strong> Purified destabilized TTR variants (WT, V122I, D18G, A25T) and their fluorescent derivatives; recombinant BiP, PDIA4, and ERdj3 proteins at defined concentrations reflecting ATF6-activated stoichiometries (informed by quantitative interactome data from Cell Chemical Biology 2019); compound 147-treated vs. untreated HepG2 cell lysates for validation; ATTR patient-derived iPSC lines for downstream cellular studies.</li>
+<li><strong>Gap filled:</strong> Determining whether ATF6-mediated ER proteostasis remodeling creates chaperone condensates that physically sequester amyloidogenic TTR—a mechanistic layer invisible to interactomics alone and inaccessible without single-molecule condensate biophysics.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Wiseman lab provides purified BiP, PDIA4, and ERdj3 at two concentration regimes: (1) basal ER stoichiometries and (2) ATF6-activated stoichiometries (based on quantitative fold-changes from their published interactome data). Deniz lab uses turbidity assays and confocal/DIC microscopy to construct phase diagrams for binary (BiP + TTR) and ternary (BiP + PDIA4 + TTR) mixtures at physiologically relevant salt and crowding conditions. In parallel, fluorescently labeled destabilized TTR-D18G (the most aggregation-prone variant in Wiseman's panel) is added to these mixtures and its partitioning into any condensate phase is quantified using confocal fluorescence microscopy. If phase separation is observed, Deniz lab performs smFRET on TTR-D18G (labeled at positions informed by Wiseman's structural data) to determine whether client conformation shifts upon condensate entry—specifically whether the chaperone condensate stabilizes TTR's native fold or traps it in a retention-competent intermediate. This experiment is scoped to 2–3 weeks assuming proteins are available, and requires both labs: Wiseman for the specific protein reagents and concentration ratios, Deniz for the phase separation and single-molecule readouts.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Deniz benefits:</strong> Gains a disease-relevant condensate system (ER chaperone assemblies regulating amyloid secretion) that goes beyond model coacervates, directly linking condensate biophysics to a therapeutic mechanism—strengthening the translational relevance of the lab's fundamental biophysical approach and opening new funding avenues in proteostasis disease biology.</li>
+<li><strong>Wiseman benefits:</strong> Obtains a mechanistic explanation for <em>how</em> ATF6-upregulated chaperones achieve enhanced ER retention at the material/physical level, potentially revealing that condensate formation is the operative mechanism. This would open an entirely new axis for therapeutic optimization—tuning condensate properties rather than simply upregulating chaperone expression—and differentiate the lab's ATF6 program from conventional chaperone-upregulation narratives.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Do BiP and PDIA4 contain sufficient multivalency (via their disordered linkers and client-binding domains) to phase separate at ER-relevant concentrations, or will molecular crowding agents be needed to recapitulate the ER environment?</li>
+<li>Can Wiseman lab provide sufficient quantities of purified BiP, PDIA4, ERdj3, and labeled TTR variants for in vitro reconstitution, or will collaboration with a protein production core be needed?</li>
+<li>Are the ATF6-activated concentration ratios from the published interactome data sufficient to define the "activated stoichiometry" condition, or should new quantitative proteomics be run on HepG2 cells?</li>
+<li>If in vitro phase separation is confirmed, what is the pathway to validate condensate formation in intact ER? Would Deniz's GUV-based approaches or Wiseman's cell-based systems be the next step?</li>
+<li>Intellectual property considerations for any therapeutic implications of condensate-modulating strategies.</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Deniz lab:</strong> Medium effort — requires dedicated postdoc/student time for 4–6 weeks of phase diagram construction, imaging, and smFRET measurements. Instruments (confocal, smFRET setup) already in place. Fluorescent labeling of TTR may require 1–2 weeks of optimization.</li>
+<li><strong>Wiseman lab:</strong> Low-to-medium effort — requires providing purified proteins (some may already be available from existing interactomics work) and concentration ratio data. Minimal new experiments needed in Phase 1; cellular validation in Phase 2 would increase effort to medium.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

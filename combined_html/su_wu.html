@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Su_Wu_l1som3 / Su_Wu_yo88bo</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Su_Wu_l1som3</a>
+    <a href="#" data-target="panel-1">Su_Wu_yo88bo</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Expanding DrugMechDB Coverage and Validation via Federated Gene Set–Based Mechanism Path Discovery</h1>
+<p><strong>Chunlei Wu + Andrew I. Su</strong> 2025-01-15<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>The Wu and Su labs are co-located at Scripps Research and share foundational infrastructure (BioThings APIs, Schema.org tooling, FAIR data pipelines), yet their recent work has diverged in ways that create a genuine complementarity gap. The Su lab's DrugMechDB (Scientific Data, 2023) curates drug mechanism-of-action paths as knowledge graph traversals, and the DBR-X framework (Bioinformatics, 2026) uses graph neural networks to predict new repositioning candidates—but both approaches are bottlenecked by incomplete coverage of gene-set-level functional annotations linking drugs to downstream biological pathways. Meanwhile, the Wu lab's MyGeneset.info platform aggregates ~180,000 gene sets from WikiPathways, CTD, Reactome, SMPDB, MSigDB, GO, and DO, and the Wu lab's gene co-expression network (GCN) analyses (e.g., rat transcriptomic atlas across 585 tissues/cell types) provide tissue-contextualized functional modules that are not currently exposed to the Su lab's reasoning pipelines. Bridging these resources could systematically identify mechanistic path segments that DrugMechDB is missing and provide tissue-specific evidence layers that strengthen or refute predicted drug repositioning candidates.</p>
+<p>Specifically, the Su lab's BTE-RAG system (GigaScience, 2026) grounds LLM outputs in federated knowledge, but it currently treats gene sets as atomic nodes rather than exploiting set-level overlap and co-expression coherence to score path plausibility. The Wu lab's GCN modules could serve as an independent validation signal: if a predicted drug mechanism path passes through a gene set whose members are tightly co-expressed in the disease-relevant tissue, the path is more biologically plausible than one that passes through a gene set with no co-expression support. This would add an orthogonal, expression-grounded confidence metric to the Su lab's knowledge graph completion predictions, particularly for the Alzheimer's disease (AD) drug repurposing program (Alzheimer's Research &amp; Therapy, 2023).</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Wu contributes:</strong> MyGeneset.info's curated gene set collection (~180k sets across multiple ontologies and pathway databases), programmatic API access to harmonized gene set memberships, and tissue-specific gene co-expression network modules derived from the rat transcriptomic atlas (7,700 RNA-seq datasets, 585 tissues/cell types) that can be used to score co-expression coherence of gene sets implicated in mechanism paths.</li>
+<li><strong>Su contributes:</strong> DrugMechDB's curated drug mechanism paths, the DBR-X graph neural network framework for predicting novel repositioning candidates, MechRepoNet's heterogeneous knowledge graph structure, and the BTE-RAG pipeline for grounding LLM-generated mechanistic hypotheses in federated knowledge—all of which currently lack systematic gene-set-level and tissue-co-expression validation layers.</li>
+<li><strong>Gap filled:</strong> Neither lab alone can systematically score predicted drug mechanism paths for tissue-specific co-expression plausibility. The Wu lab has the gene set and co-expression infrastructure but no drug mechanism path framework to apply it to; the Su lab has the path prediction and reasoning infrastructure but no systematic co-expression-based validation signal.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Take the Su lab's existing set of ~50 AD drug repurposing candidates from the insurance claims + knowledge graph completion study (Alzheimer's Research &amp; Therapy, 2023) and their associated predicted mechanism paths in DrugMechDB/MechRepoNet. For each path, Wu lab programmatically queries MyGeneset.info to retrieve the gene sets corresponding to each intermediate node (pathway, biological process, or disease association) in the path. Then, using the rat transcriptomic atlas GCN modules for brain-relevant tissues (hippocampus, cortex, cerebellum), compute a "co-expression coherence score" for each gene set in each path—defined as the mean intra-set Pearson correlation of gene expression across the relevant tissue GCN. Paths whose gene sets show high co-expression coherence in brain tissues are flagged as "expression-supported"; those with low coherence are flagged for re-examination. This analysis can be executed in 1–2 weeks using existing APIs and pre-computed co-expression networks, producing a ranked list of AD repositioning candidates stratified by mechanistic plausibility. The Su lab then evaluates whether the expression-supported subset enriches for candidates that also have positive signals in the insurance claims data, closing the validation loop.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Wu benefits:</strong> Demonstrates a high-impact application of MyGeneset.info and the rat transcriptomic atlas GCN infrastructure for drug repurposing—a concrete translational use case that strengthens the renewal narrative for the "Community Platform for Data Wrangling of Gene and Genetic Variant Annotations" grant. The co-expression coherence scoring metric, once validated, becomes a reusable module within the BioThings ecosystem.</li>
+<li><strong>Su benefits:</strong> Adds an orthogonal, tissue-expression-grounded plausibility layer to DBR-X and DrugMechDB predictions, directly addressing a known limitation of knowledge-graph-only reasoning (lack of expression context). A positive result strengthens the AD repurposing program and provides a generalizable method applicable to other disease areas in the Translator Consortium.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm that the rat brain GCN modules are a reasonable proxy for human AD-relevant tissues, or determine whether a human brain co-expression resource (e.g., Allen Human Brain Atlas via MyGene.info) should be substituted or used in parallel.</li>
+<li>Define the threshold for "co-expression coherence" that meaningfully discriminates plausible from implausible paths—may require calibration against the subset of DrugMechDB paths corresponding to FDA-approved AD drugs (positive controls).</li>
+<li>Assess whether MyGeneset.info gene set identifiers can be automatically mapped to MechRepoNet/Biolink Model node types, or whether manual curation of a mapping layer is needed.</li>
+<li>Determine whether this scoring approach could be integrated directly into the BTE-RAG pipeline as a real-time confidence signal for LLM-generated mechanistic hypotheses.</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Wu lab:</strong> Low–Medium. Primarily computational: API query scripting against MyGeneset.info and pre-computed GCN modules. Estimated 1 bioinformatics staff member for ~2 weeks for the initial experiment, plus ~1 week for threshold calibration.</li>
+<li><strong>Su lab:</strong> Low. Requires providing the AD candidate list, associated mechanism paths, and insurance claims enrichment data. Estimated 1 computational staff member for ~1 week to format inputs and evaluate outputs against existing predictions.</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Tissue-Specific Co-Expression Module Coherence as a Scoring Layer for Knowledge Graph Drug Repositioning Predictions</h1>
+<p><strong>Andrew Su + Chunlei Wu</strong> 2025-01-27<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>Graph neural network frameworks like DBR-X (Su lab; <em>Bioinformatics</em>, 2026 — https://doi.org/10.1093/bioinformatics/btag008) generate mechanistic drug repositioning predictions as multi-hop knowledge graph paths (Drug → Target → Pathway → Disease Gene → Disease), but these predictions are entirely topology-based and tissue-agnostic. A predicted mechanism path may link genes that are never co-regulated in the disease-relevant tissue, yielding biologically implausible explanations even when the link prediction is statistically confident. Currently, there is no systematic method to assess whether KG-derived mechanism paths represent coherent regulatory circuits in tissue context.</p>
+<p>The Wu lab has built tissue-specific gene co-expression networks (GCNs) from a rat transcriptomic atlas comprising 7,700 RNA-seq datasets across 585 tissues and cell types, using WGCNA-style module detection to identify co-regulated gene modules. These module assignments capture tissue-specific regulatory relationships that go beyond simple expression presence/absence. The Su lab's DrugMechDB (<em>Scientific Data</em>, 2023 — https://doi.org/10.1038/s41597-023-02534-z) contains 4,583 curated drug indications with expert-annotated mechanism paths that can serve as ground truth for benchmarking. Neither lab has previously tested whether co-expression module coherence discriminates correct from incorrect KG mechanism paths — this is a genuinely novel analytical question at the intersection of knowledge graph reasoning and tissue-level transcriptomics.</p>
+<p>The primary risk is the cross-species mapping requirement (human gene IDs in MechRepoNet/DrugMechDB → rat orthologs for GCN lookup), though MyGene.info's ortholog mapping infrastructure mitigates this. Focusing the first analysis on well-conserved metabolic and signaling genes — which dominate both DrugMechDB mechanism paths and GCN hub genes — further reduces this risk.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Su lab contributes:</strong> DBR-X GNN framework and its predicted drug-disease repositioning candidates with multi-hop explanation paths; DrugMechDB's 4,583 curated drug mechanism paths as ground truth; MechRepoNet heterogeneous knowledge graph; path extraction and aggregation pipeline for case-based reasoning outputs</li>
+<li><strong>Wu lab contributes:</strong> Tissue-specific gene co-expression networks and module assignments derived from 7,700 RNA-seq rat atlas datasets across 585 tissues/cells; WGCNA-style GCN construction and module detection pipeline; MyGene.info cross-species ortholog mapping; expertise in network-based gene function inference from co-expression topology</li>
+<li><strong>Gap filled:</strong> Neither lab can currently assess whether KG-predicted drug mechanism paths represent coherent tissue-specific regulatory modules. The Su lab lacks tissue-resolved co-expression network data and GCN analysis expertise; the Wu lab lacks the GNN-based drug repositioning framework and curated mechanism ground truth needed to pose and answer this question.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Extract all multi-hop mechanism paths from DrugMechDB's 4,583 curated indications, map human gene nodes to rat orthologs via MyGene.info, and for each path compute a "module coherence score" — the fraction of gene pairs along the path that fall within the same tissue-specific co-expression module in the Wu lab's rat GCN data, using the tissue most relevant to the disease indication (mapped via Disease Ontology to tissue terms). Then generate a matched set of random/shuffled paths (same length, same node-type sequence, but randomly sampled genes) and compare module coherence distributions between curated paths and random paths using a Wilcoxon rank-sum test. If curated paths show significantly higher module coherence, repeat the analysis on DBR-X's top 200 predicted repositioning candidates, testing whether GNN confidence score correlates with GCN module coherence. Su lab provides the path extraction from DrugMechDB and DBR-X, disease-to-tissue mappings, and statistical analysis framework; Wu lab provides GCN module assignments, ortholog mapping, and tissue-specific network querying infrastructure. Estimated timeline: 2-3 weeks for data preparation and initial analysis.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Su lab benefits:</strong> A principled, biologically grounded scoring layer for DBR-X predictions that goes beyond KG topology — if module coherence is discriminative, it can be integrated as a post-hoc filter or even as a GNN input feature, directly improving the repositioning pipeline's precision for future predictions. This addresses a documented limitation of topology-only GNN approaches.</li>
+<li><strong>Wu lab benefits:</strong> A high-impact application of the rat transcriptomic atlas and GCN modules to drug repositioning — demonstrating that tissue-specific co-expression data adds value to state-of-the-art KG reasoning methods. This creates a concrete use case for the GCN atlas beyond gene function annotation, strengthening the translational narrative for the atlas resource.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>What fraction of DrugMechDB mechanism path genes have confident rat orthologs via MyGene.info? A quick pilot mapping would establish feasibility before full analysis.</li>
+<li>Which tissue-to-disease mapping scheme should be used (Disease Ontology tissue annotations, manual curation, or UBERON-based matching)?</li>
+<li>If per-path gene counts are too small for individual module coherence scores, should we aggregate across DBR-X's case-based reasoning sets (expanding to ~15-30 genes per prediction)?</li>
+<li>Does the analysis generalize to human co-expression data (e.g., GTEx-derived networks) if the rat-based results are promising — and would the Wu lab have interest in extending to human GCN construction?</li>
+<li>Both PIs should review before committing personnel time.</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Su lab:</strong> Low-Medium. Requires path extraction scripts for DrugMechDB and DBR-X (existing codebase), disease-to-tissue mapping curation (~1 week effort), and statistical analysis. One computational postdoc/student, ~2-3 weeks.</li>
+<li><strong>Wu lab:</strong> Low-Medium. Requires providing programmatic access to GCN module assignments and running ortholog mapping via MyGene.info. GCN data already exists; main effort is formatting module assignments for batch querying and consulting on tissue-network selection. One computational researcher, ~1-2 weeks.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

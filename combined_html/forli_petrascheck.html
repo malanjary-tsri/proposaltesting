@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forli_Petrascheck_1goo72 / Forli_Petrascheck_mbjate</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Forli_Petrascheck_1goo72</a>
+    <a href="#" data-target="panel-1">Forli_Petrascheck_mbjate</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Structure-Guided Optimization of Polypharmacological Geroprotectors via Reactive Docking and Multi-Target Virtual Screening</h1>
+<p><strong>Stefano Forli + Michael Petrascheck</strong> 2025-01-31<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>The Petrascheck lab recently demonstrated (Aging Cell, 2025) that graph neural networks can design polypharmacological compounds targeting multiple biogenic amine receptors to achieve exceptional lifespan extension in <em>C. elegans</em>. However, the GNN approach operates primarily on ligand-level molecular graphs and does not explicitly leverage three-dimensional receptor binding site information. This creates a critical bottleneck: the designed compounds lack structural rationalization of their multi-target binding modes, making it difficult to understand selectivity profiles, optimize potency at individual receptors, or predict off-target liabilities. Meanwhile, the Forli lab has developed precisely the computational infrastructure—AutoDock-GPU for rapid large-scale docking, AutoDock Bias for pharmacophore-constrained docking, WaterKit for binding site hydration analysis, and reactive docking protocols for covalent ligand modeling—needed to provide this structural dimension.</p>
+<p>The convergence point is specific: Petrascheck's GNN-identified polypharmacological geroprotectors bind multiple biogenic amine receptors (serotonin receptors SER-5/SER-7 and likely dopamine and other aminergic GPCRs), and Forli's lab has direct experience docking to GPCRs, including their published work on GPR158 (the metabotropic glycine receptor) and extensive benchmarking of docking against GPCR structures. Forli's WaterKit can map thermodynamically unfavorable water molecules in each receptor's binding pocket, identifying displacement opportunities that differ across receptor subtypes—information that could rationally guide analog design for desired polypharmacological profiles. Additionally, Petrascheck's TargetSeeker-MS platform (JASMS, 2025) identifies drug-target interactions proteome-wide using activity-based protein profiling (ABPP) with covalent probes, and Forli's reactive docking protocol—validated across hundreds of covalent complexes with diverse warheads—could computationally predict and prioritize the covalent targets identified by TargetSeeker-MS, providing structural models for hits that currently lack co-crystal structures.</p>
+<p>Together, these capabilities would create a closed-loop pipeline: Petrascheck's GNN generates candidate polypharmacological geroprotectors → Forli's multi-target docking provides structural binding models and predicts selectivity → Petrascheck tests analogs in <em>C. elegans</em> lifespan assays → structural insights feed back into the GNN to improve next-generation designs.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Forli contributes:</strong> AutoDock-GPU multi-target docking campaigns against aminergic GPCR structures (5-HT2A, 5-HT7, D2, H1, etc.), WaterKit hydration thermodynamic maps of each receptor binding pocket to identify subtype-specific water displacement opportunities, AutoDock Bias pharmacophore-constrained docking to model polypharmacological binding modes, and reactive docking to structurally rationalize covalent targets identified by TargetSeeker-MS ABPP screens.</li>
+<li><strong>Petrascheck contributes:</strong> The GNN-generated polypharmacological compound library (structures + activity data across multiple receptors), <em>C. elegans</em> lifespan screening infrastructure for rapid in vivo validation of computationally prioritized analogs, TargetSeeker-MS proteome-wide target identification data for geroprotective compounds, and metabolomic/transcriptomic datasets linking receptor engagement to downstream aging biology.</li>
+<li><strong>Gap filled:</strong> Neither lab alone can connect 3D structural binding models at multiple aminergic receptors to in vivo geroprotective efficacy. Forli lacks the biological screening system and the polypharmacological compound set; Petrascheck lacks the computational structural tools to understand why certain polypharmacological profiles extend lifespan and to rationally design the next generation.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Petrascheck provides Forli with the structures and receptor activity profiles (IC50/EC50 values across biogenic amine receptor subtypes) of the top 20–30 GNN-designed polypharmacological geroprotectors from the Aging Cell 2025 study, along with 10–15 inactive or weakly active analogs as negative controls. Forli docks all compounds against available experimental or high-confidence AlphaFold2 structures of human 5-HT2A (PDB: 6WHA), 5-HT7, D2R (PDB: 6CM4), and H1R (PDB: 3RZE) using AutoDock-GPU, then runs WaterKit on each binding site to compute hydration free energy maps. The goal is to identify specific binding site features (displaced waters, key hydrogen bonds, hydrophobic contacts) that differentiate compounds with strong multi-target activity and lifespan extension from inactive analogs. This analysis would take 2–3 weeks of computational effort and would produce a structure-activity model predicting which binding site interactions at which receptor subtypes are most critical for geroprotective polypharmacology. The model would immediately suggest 5–10 specific analog modifications that Petrascheck could test in <em>C. elegans</em> lifespan assays within the following month.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Forli benefits:</strong> A unique, biologically validated multi-target docking benchmark—polypharmacological compounds with quantitative in vivo lifespan data across a panel of aminergic GPCRs—that does not exist in any current docking benchmark set. This enables a high-impact methods publication demonstrating AutoDock-GPU and WaterKit in a polypharmacological drug design context, an area of growing interest but limited structural case studies. It also opens a new application domain (aging biology/geroprotectors) for the AutoDock suite.</li>
+<li><strong>Petrascheck benefits:</strong> Structural rationalization of why specific polypharmacological profiles extend lifespan, enabling rational rather than purely data-driven optimization of next-generation geroprotectors. WaterKit-derived insights into subtype-selective binding could explain why certain receptor combinations are synergistic for lifespan extension, directly informing the "multiple targets, one goal" research program. Reactive docking models for TargetSeeker-MS hits would provide structural context for newly discovered drug-target interactions, strengthening grant applications and publications.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm availability of full compound structures and multi-receptor activity data from the GNN polypharmacological study (some may be unpublished analogs)</li>
+<li>Determine whether homology models or AlphaFold2 predictions are needed for <em>C. elegans</em> SER-5 and SER-7 receptors, or whether human ortholog structures suffice for the initial docking campaign</li>
+<li>Assess whether any GNN geroprotectors contain electrophilic warheads that would warrant reactive docking analysis at specific receptor sites</li>
+<li>Evaluate whether TargetSeeker-MS ABPP data for the top geroprotectors is available and has sufficient covalent target hits to justify a parallel reactive docking campaign</li>
+<li>Discuss data sharing agreement and co-authorship framework</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Forli lab:</strong> Medium effort. Requires ~2–3 weeks of a computational scientist's time for the initial docking campaign and WaterKit analysis across 4 receptor structures × 30–40 compounds. Uses existing AutoDock-GPU infrastructure; no new software development needed. Follow-up reactive docking would add ~1 additional week.</li>
+<li><strong>Petrascheck lab:</strong> Low effort for the first experiment (providing compound structures and activity data, ~days). Medium effort for the validation phase (synthesizing/acquiring suggested analogs and running <em>C. elegans</em> lifespan assays, ~4–6 weeks per round of testing).</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Residue-Level Target Deconvolution of Covalent Geroprotective Probes via Reactive Docking and TargetSeeker-MS Validation</h1>
+<p><strong>Petrascheck + Forli</strong> 2025-01-24<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>The Petrascheck lab has developed TargetSeeker-MS (JASMS, 2025 — https://doi.org/10.1021/jasms.4c00269), a Bayesian inference platform that identifies drug targets from energetics-based protein separation coupled to mass spectrometry. Combined with activity-based protein profiling (ABPP) using covalent probe libraries (chloroacetamide and acrylamide warheads), this pipeline identifies <em>which</em> proteins are engaged by geroprotective compounds on a proteome-wide scale — but it cannot resolve <em>where</em> on those proteins the compounds bind or which specific residue is covalently modified. This is a critical bottleneck: without residue-level binding information, structure-activity relationships remain opaque and rational analog design is limited.</p>
+<p>The Forli lab has developed a validated reactive docking protocol within AutoDock-GPU that models covalent ligand-target interactions across diverse electrophilic warheads (chloroacetamides, acrylamides, vinyl sulfonamides) and nucleophilic residues (Cys, Lys, Ser, Thr, Tyr). This protocol has been benchmarked across hundreds of covalent complexes and can predict the specific modified residue and binding pose for covalent probes, particularly at well-defined enzyme active sites. Critically, the Forli lab has also systematically evaluated AlphaFold2 models for docking applications, enabling predictions even for targets lacking experimental crystal structures.</p>
+<p>Together, these capabilities create an iterative experimental-computational loop that neither lab can execute alone: TargetSeeker-MS identifies high-confidence target proteins for covalent aging-relevant probes → reactive docking predicts the specific modified residue and atomic-resolution binding mode → the Petrascheck lab validates predictions by designing site-directed mutants and re-running TargetSeeker-MS to test whether binding is ablated. This cycle directly generates actionable structural hypotheses for geroprotective compound optimization, connecting experimental chemoproteomics to structure-based drug design in aging biology.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Petrascheck contributes:</strong> 3–5 covalent ABPP probes with high-confidence TargetSeeker-MS target hits (including probes engaging FAAH-4 homologs, ACC1, and SPHK2-pathway enzymes) where the target protein is identified but the binding site and modified residue are unknown; compound structures (SMILES/SDF); Bayesian confidence scores for target ranking; capacity to design and express point mutants and re-run TargetSeeker-MS for binding validation; potential inclusion of the autophagy activator AA-20 (PNAS, 2025 — https://doi.org/10.1073/pnas.2423455122) for docking against ATG9A if direct target remains unidentified.</li>
+<li><strong>Forli contributes:</strong> Reactive docking protocol in AutoDock-GPU validated for chloroacetamide–Cys and acrylamide–Cys pairs; ensemble docking across multiple conformations from PDB crystal/cryo-EM structures and AlphaFold2 models (with pLDDT confidence scoring); ranked covalent binding poses with predicted modified residues and binding energies; existing ATG9A cryo-EM structures prepared as docking targets; expertise in evaluating AlphaFold2 model reliability for guiding experimental mutagenesis.</li>
+<li><strong>Gap filled:</strong> Neither lab can go from proteome-wide target identification to residue-level binding site assignment alone. TargetSeeker-MS identifies targets but not binding sites; reactive docking can predict binding sites but requires experimentally validated target lists to focus on biologically relevant proteins. The mutagenesis validation step closes the loop, producing experimentally confirmed covalent binding sites for aging-relevant targets — a dataset that does not currently exist.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Petrascheck lab provides 3–5 covalent ABPP probes (chloroacetamide or acrylamide warheads) as SMILES/SDF files, along with their TargetSeeker-MS target lists (UniProt IDs and Bayesian confidence scores), focusing on probes with high-confidence hits on aging-relevant targets (e.g., FAAH-4 pathway enzymes, ACC1, SPHK2). Forli lab retrieves PDB crystal structures or generates AlphaFold2 models (flagging pLDDT confidence per target), runs reactive docking with AutoDock-GPU to generate ranked covalent binding poses, and returns predicted modified residues with binding energy scores within 2–3 weeks. For the top 1–2 highest-confidence predictions (well-defined active site, clear top-ranked residue), Petrascheck lab designs Cys→Ala or Lys→Arg point mutants and re-runs TargetSeeker-MS with the same probe to test whether target engagement is ablated — a direct experimental test of the computational prediction, completable within an additional 2–3 weeks.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Petrascheck benefits:</strong> Residue-level binding site assignments for covalent geroprotective probes, directly enabling structure-activity relationship studies and rational analog design for compounds targeting aging-relevant pathways (endocannabinoid metabolism, lipid metabolism, sphingolipid signaling). Validated binding sites strengthen mechanistic narratives for grants on epoxide metabolism, dietary restriction mimetics, and geroprotector development. If AA-20/ATG9A docking succeeds, it would identify the first candidate binding site for this autophagy activator.</li>
+<li><strong>Forli benefits:</strong> A novel application of the reactive docking protocol to aging biology and experimental chemoproteomics — a domain where covalent target engagement is experimentally measured but structurally uncharacterized. The mutagenesis validation loop provides direct experimental benchmarking of reactive docking predictions against TargetSeeker-MS data, generating a published validation dataset for the reactive docking method in a biologically rich context beyond cancer cell line proteomics.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm with Prof. Petrascheck which 3–5 ABPP probe/target pairs are highest priority and have the clearest TargetSeeker-MS signal</li>
+<li>Confirm structural coverage: which targets have PDB structures vs. requiring AlphaFold2 models; flag any targets in low-confidence AF2 regions</li>
+<li>Determine whether AA-20 has electrophilic character suitable for reactive docking, or whether standard docking against ATG9A is more appropriate</li>
+<li>Establish data sharing logistics (SMILES/SDF files, UniProt IDs, Bayesian scores) and timeline</li>
+<li>Agree on authorship framework for any resulting publication combining the two methods</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Petrascheck lab:</strong> Low-to-Medium — preparing compound structures and target lists (days); designing and expressing point mutants for validation (2–3 weeks per target); re-running TargetSeeker-MS (1 week per mutant). Requires existing personnel and infrastructure.</li>
+<li><strong>Forli lab:</strong> Low-to-Medium — structure retrieval/preparation and reactive docking runs for 3–5 probes across 3–5 targets each (2–3 weeks of computational work); analysis and reporting of ranked poses and predicted residues. Leverages existing AutoDock-GPU pipeline and infrastructure.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

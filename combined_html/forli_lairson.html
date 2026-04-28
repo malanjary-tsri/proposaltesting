@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forli_Lairson_doqepp / Forli_Lairson_fzeldn</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Forli_Lairson_doqepp</a>
+    <a href="#" data-target="panel-1">Forli_Lairson_fzeldn</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Identification of Selective MSTR1/RON Kinase Inhibitors with Immunomodulatory Activity via Structure-Based Virtual Screening</h1>
+<p><strong>Lairson + Forli</strong> 2025-01-24<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>The Lairson lab's global immunomodulatory survey (Nature Chemical Biology, 2017 — PMID: 28437395) revealed that crizotinib promotes T cell–monocyte interactions and upregulates MHC expression through inhibition of the receptor tyrosine kinase MSTR1 (RON kinase). This is a compelling immuno-oncology mechanism — enhanced antigen presentation via MHC upregulation could synergize with checkpoint inhibitor therapy. However, crizotinib is a promiscuous kinase inhibitor (ALK, ROS1, c-MET, MSTR1), making it impossible to pharmacologically isolate the MSTR1-driven immunomodulatory effect from off-target kinase activity in translational studies.</p>
+<p>The Forli lab develops and maintains AutoDock-GPU, a high-performance molecular docking platform capable of screening tens of millions of compounds in days, along with validated covalent docking methodology benchmarked on kinase targets with reactive cysteines. These tools are well-suited to the specific challenge of identifying MSTR1-selective scaffolds, because (a) experimental crystal structures of the RON kinase domain are available (e.g., PDB 3PLS), (b) selectivity modeling against closely related kinases (ALK, c-MET) can leverage the structural differences between their ATP-binding sites, and (c) the pharmacophoric features driving MSTR1 binding vs. ALK/c-MET binding can be computationally dissected from the crizotinib binding mode.</p>
+<p>Neither lab can solve this problem alone. The Lairson lab has the phenotypic readout (automated PBMC cell-cell interaction assay with single-cell image analysis) and the biological finding, but lacks the computational infrastructure for large-scale virtual screening. The Forli lab has the docking platform and selectivity modeling expertise but lacks the immunomodulatory phenotypic assay to validate whether computationally predicted MSTR1-selective hits recapitulate crizotinib's immunomodulatory effect.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Lairson contributes:</strong> The original MSTR1/immunomodulatory biology finding; automated microscopy platform for PBMC cell-cell interaction screening (validated at 1,400+ compound throughput); T cell–monocyte interaction and MHC upregulation readouts; medicinal chemistry capacity to evaluate and optimize hit matter.</li>
+<li><strong>Forli contributes:</strong> AutoDock-GPU platform for large-scale virtual screening (10-50M compounds in 1-2 weeks); covalent docking methodology validated on kinase targets; binding mode prediction and selectivity modeling against related kinases (ALK, c-MET, ROS1) using available crystal structures; pharmacophore model generation for SAR rationalization.</li>
+<li><strong>Gap filled:</strong> Identification of MSTR1-selective chemical matter that can pharmacologically isolate the MHC upregulation / immunomodulatory mechanism from crizotinib's off-target kinase activities — something neither phenotypic screening alone nor virtual screening alone can achieve without the other.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p><strong>Week 1:</strong> Forli lab docks crizotinib into the RON kinase crystal structure (PDB 3PLS or best available RON kinase structure with a bound ligand), predicts the binding mode, and identifies the key pharmacophoric features and residue contacts. In parallel, they dock crizotinib into ALK (PDB 2XP2) and c-MET (PDB 2WGJ) structures to generate a selectivity pharmacophore — identifying interactions unique to the MSTR1 binding site vs. ALK/c-MET. <strong>Weeks 2-3:</strong> Using the MSTR1-selective pharmacophore as a filter, the Forli lab runs an AutoDock-GPU virtual screen of a 10-20M compound subset of Enamine REAL (pre-filtered by drug-like properties and kinase-relevant chemotypes) against the RON kinase structure, counter-screening the top 500 hits against ALK and c-MET structures to prioritize MSTR1-selective scaffolds. The top 50-100 predicted MSTR1-selective hits are procured. <strong>Weeks 4-5:</strong> Lairson lab tests these compounds in the automated PBMC cell-cell interaction assay, scoring for promotion of T cell–monocyte interactions and MHC upregulation, benchmarked against crizotinib as a positive control.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Lairson benefits:</strong> Obtains selective MSTR1 tool compounds that can cleanly validate whether the immunomodulatory MHC upregulation phenotype is MSTR1-dependent (vs. an artifact of crizotinib polypharmacology) — a critical question for any translational development of this mechanism in immuno-oncology.</li>
+<li><strong>Forli benefits:</strong> Gains a high-quality prospective validation dataset for AutoDock-GPU's ability to predict selective kinase inhibitors from a virtual screen, with the experimental phenotypic data providing a unique readout beyond standard biochemical IC50s — strengthening the case for docking-driven selectivity design in publications and grant applications.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm with Prof. Lairson that expanding MSTR1 chemical matter and validating the immunomodulatory mechanism is a current lab priority</li>
+<li>Confirm with Prof. Forli on GPU compute availability and timeline for a 10-20M compound screen</li>
+<li>Identify the optimal RON kinase crystal structure for docking (assess resolution, ligand occupancy, and conformational state of available PDB entries)</li>
+<li>Determine compound procurement strategy and budget for 50-100 virtual screening hits (Enamine REAL make-on-demand vs. in-stock compounds)</li>
+<li>Assess whether biochemical MSTR1 kinase assays should supplement the phenotypic readout for hit validation</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Lairson lab:</strong> Low-Medium. Phenotypic screening of 50-100 compounds in the established PBMC assay is within existing throughput. Compound procurement costs (~$5-15K for 50-100 compounds). 1-2 weeks of researcher time for screening and data analysis.</li>
+<li><strong>Forli lab:</strong> Medium. 1-2 weeks of GPU compute time for virtual screening and counter-screening. ~1 week for binding mode analysis and pharmacophore generation. Dedicated postdoc/student effort for 3-4 weeks total.</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Structure-Based Virtual Screening and Docking of Non-Nucleotide STING Agonist Scaffolds to Enable Next-Generation Immune-Oncology Agents</h1>
+<p><strong>Stefano Forli + Luke Lairson</strong> 2025-01-16<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>The Lairson lab has recently characterized distinct oligomeric assemblies of STING induced by non-nucleotide agonists (Nature Communications, 2025), revealing that structurally distinct small molecules can stabilize different STING oligomeric states with distinct downstream signaling consequences. This finding opens a new chemical space for STING modulation beyond cyclic dinucleotide (CDN) mimetics, but systematic exploration of this space—particularly understanding which chemical features drive specific oligomeric outcomes—requires high-throughput computational approaches that go beyond what the Lairson lab routinely employs.</p>
+<p>The Forli lab's AutoDock-GPU platform, combined with their expertise in covalent/reactive docking, macrocyclic docking, and hydration thermodynamics (WaterKit), is uniquely suited to this problem. STING's binding site undergoes significant conformational rearrangement across its oligomeric states, and the non-nucleotide agonists identified by Lairson occupy a binding mode distinct from CDN agonists. Forli's bias-enhanced docking protocol (AutoDock Bias) can incorporate pharmacophore constraints derived from Lairson's structural and SAR data to bias virtual screens toward compounds predicted to stabilize specific oligomeric assemblies. Furthermore, WaterKit's explicit water thermodynamic profiling of the STING binding pocket across different oligomeric conformations could reveal hydration signatures that discriminate between assembly states—information that is inaccessible from static crystal structures alone and would directly inform medicinal chemistry optimization.</p>
+<p>Neither lab alone can efficiently bridge the gap between the structural insight into STING oligomeric diversity and the identification of new chemical matter that selectively engages specific assemblies. Lairson's phenotypic HTS pipeline can identify active compounds but cannot computationally predict which oligomeric state a given scaffold will stabilize. Forli's docking tools can model binding modes across conformational states but lack the cell-based assay infrastructure, SAR datasets, and photoaffinity probe-based target engagement data that the Lairson lab generates. Together, they can build a predictive framework linking chemical structure to oligomeric outcome, enabling rational design of next-generation STING modulators with tunable signaling profiles.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Forli contributes:</strong> AutoDock-GPU for large-scale virtual screening against multiple STING oligomeric conformations; WaterKit for explicit water thermodynamic profiling of binding pockets in each oligomeric state; AutoDock Bias for pharmacophore-constrained docking incorporating Lairson's SAR-derived interaction fingerprints; Ringtail database management for organizing and querying multi-target screening results; MM-GBSA rescoring for hit prioritization.</li>
+<li><strong>Lairson contributes:</strong> Structural data on distinct STING oligomeric assemblies induced by non-nucleotide agonists (2025 paper); validated SAR series with defined structure-activity and structure-oligomeric-state relationships; high-content imaging and flow cytometry-based cellular assays for STING pathway activation readouts; photoaffinity probe synthesis and chemoproteomic target engagement validation for computationally nominated hits; medicinal chemistry capacity for hit-to-lead optimization.</li>
+<li><strong>Gap filled:</strong> A predictive computational model linking small molecule binding mode to specific STING oligomeric assembly, validated by cellular and biophysical assays—something neither lab can build independently.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Lairson provides Forli with (1) the cryo-EM or crystal structures of STING in at least two distinct oligomeric assemblies from their 2025 study, along with (2) the structures and binding data for 10–20 non-nucleotide agonists with known oligomeric state selectivity profiles. Forli runs WaterKit on the binding pockets of each oligomeric conformation to map differential hydration thermodynamics, then uses AutoDock-GPU to dock all 10–20 compounds into each conformational state. Interaction fingerprints and binding energy scores are extracted and correlated with experimental oligomeric selectivity data to define a pharmacophore model for each assembly state. This pharmacophore model is then used as input for AutoDock Bias to screen a focused library (~500K compounds from the Scripps compound collection or ZINC20 drug-like subset) against both states simultaneously, prioritizing compounds predicted to selectively stabilize one oligomeric form. The top 50 computationally ranked hits (25 per oligomeric state) are sent to Lairson for experimental testing in existing STING pathway activation assays. Timeline: structure preparation and WaterKit analysis (1 week), retrospective docking and pharmacophore definition (1 week), prospective virtual screen and hit selection (1–2 weeks), experimental testing by Lairson (2–3 weeks).</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Forli benefits:</strong> A uniquely rich experimental dataset (oligomeric-state-resolved binding data for structurally diverse STING agonists) to benchmark and publish new capabilities for AutoDock Bias and WaterKit in discriminating between protein conformational/oligomeric states—a frontier problem in computational docking that goes beyond standard single-conformation virtual screening. Successful predictions would be a high-impact methodological advance for the AutoDock suite.</li>
+<li><strong>Lairson benefits:</strong> Computational prioritization of new non-nucleotide scaffolds with predicted oligomeric state selectivity, dramatically expanding the chemical space beyond what phenotypic screening alone can cover. The hydration thermodynamic maps from WaterKit would provide actionable medicinal chemistry guidance for optimizing potency and selectivity in ongoing SAR campaigns, and a validated computational model would enable rapid in silico triage of future analog series.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm that the cryo-EM/crystal structures from Lairson's 2025 study are at sufficient resolution for reliable docking grid generation (typically ≤3.0 Å for binding site residues).</li>
+<li>Determine whether Lairson's existing SAR data includes enough structurally diverse compounds with clear oligomeric selectivity to build a meaningful pharmacophore model (minimum ~10 compounds per state is ideal).</li>
+<li>Agree on compound library for prospective screening (Scripps internal collection vs. ZINC20 vs. Enamine REAL).</li>
+<li>Establish data sharing format for experimental results to enable iterative model refinement.</li>
+<li>Discuss IP considerations given potential therapeutic implications of identified hits.</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Forli lab:</strong> Medium. Requires 1 postdoc/graduate student for ~4–6 weeks of focused effort for WaterKit analysis, retrospective docking, pharmacophore development, prospective screen, and hit analysis. GPU compute time on existing infrastructure (AutoDock-GPU is highly efficient for screens of this size).</li>
+<li><strong>Lairson lab:</strong> Low-to-Medium. Providing existing structural and SAR data is low effort. Experimental testing of 50 compounds in established STING assays is moderate effort (~2–3 weeks of a researcher's time using existing assay protocols and reagents). No new assay development required for the first experiment.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

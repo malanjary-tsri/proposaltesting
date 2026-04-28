@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cravatt_Lairson_8wodan / Cravatt_Lairson_pchvaj</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Cravatt_Lairson_8wodan</a>
+    <a href="#" data-target="panel-1">Cravatt_Lairson_pchvaj</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Chemoproteomic Mapping of Ligandable Cysteines on STING Oligomeric Assemblies to Enable Conformation-Selective Covalent Modulators</h1>
+<p><strong>Benjamin Cravatt + Luke Lairson</strong> 2025-01-31<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>The cGAS-STING pathway has emerged as a central node in innate immunity and anti-tumor immune responses, but pharmacological modulation of STING remains challenging due to the multiple oligomeric states the protein adopts upon activation. Lairson's lab recently demonstrated (Nature Communications, 2025) that non-nucleotide STING agonists induce distinct oligomeric assemblies compared to canonical cyclic dinucleotide agonists, revealing that the conformational landscape of STING is far more complex than previously appreciated. This raises a critical mechanistic question: can small molecules selectively stabilize or disrupt specific STING oligomeric states, and do different states drive distinct downstream signaling outcomes (e.g., type I interferon vs. NF-κB vs. autophagy)? Answering this requires a chemical strategy that can discriminate between conformational states at the residue level — something neither structural biology nor conventional pharmacology can readily provide.</p>
+<p>Cravatt's lab has pioneered cysteine-reactive chemoproteomic profiling (isoTOP-ABPP), which maps ligandable cysteine residues across the proteome in native cellular contexts. Critically, cysteine reactivity is exquisitely sensitive to protein conformation: a cysteine buried in one oligomeric state may become solvent-exposed in another. By applying isoTOP-ABPP to cells treated with Lairson's structurally distinct STING agonists — which induce different oligomeric assemblies — the collaboration could identify cysteines on STING (and proximal signaling partners) whose reactivity changes as a function of oligomeric state. These state-selective cysteines would become handles for developing covalent probes that lock STING into defined conformations, enabling dissection of which oligomeric assembly drives which downstream immune phenotype.</p>
+<p>Neither lab can execute this alone. Lairson has the agonists and the phenotypic readouts (immune cell activation, checkpoint modulation, tumor microenvironment models) but lacks the chemoproteomic infrastructure to identify conformation-specific ligandable sites. Cravatt has the cysteine-profiling platform and covalent fragment libraries but has not worked on STING biology or characterized its distinct oligomeric states. Together, they can convert a structural observation into a chemical biology program.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Cravatt contributes:</strong> isoTOP-ABPP platform for quantitative, site-specific cysteine reactivity profiling across the proteome; covalent fragment libraries (electrophilic scouts: iodoacetamide, acrylamide, and chloroacetamide fragments) for competitive screening against state-selective cysteines; LC-MS/MS expertise for site-of-labeling analysis; and established workflows for covalent ligand optimization.</li>
+<li><strong>Lairson contributes:</strong> Panel of structurally distinct STING agonists (non-nucleotide agonists inducing distinct oligomeric assemblies, characterized in the 2025 Nat. Commun. paper); engineered cell systems expressing defined STING variants; phenotypic readouts including high-content imaging of STING puncta formation, flow cytometry-based immune checkpoint profiling (e.g., PD-L1 surface expression), and functional immune activation assays (IFN-β, NF-κB reporters); and pharmacological expertise in cGAS-STING pathway modulation.</li>
+<li><strong>Gap filled:</strong> Identification of conformation-selective ligandable cysteines on STING that differ across oligomeric states — enabling covalent chemical tools to lock specific signaling-competent conformations and dissect their functional consequences. Neither lab independently possesses both the agonist panel/phenotypic expertise and the chemoproteomic profiling capability needed to connect oligomeric state to druggable sites.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Lairson provides THP-1 monocytes (a well-characterized STING-responsive cell line) treated with (1) vehicle, (2) 2'3'-cGAMP (canonical cyclic dinucleotide agonist), (3) a non-nucleotide STING agonist from the Lairson panel that induces a distinct oligomeric assembly, and (4) a STING antagonist (e.g., Lairson's butenolide-based antagonist from Nature Chemistry 2020). Cravatt's group lyses these cells under native conditions and performs isoTOP-ABPP with iodoacetamide-alkyne (IA-alkyne) probe, followed by CuAAC-mediated biotin enrichment, tryptic digestion, and TMT-based quantitative LC-MS/MS. The output is a matrix of cysteine reactivity ratios (treated/vehicle) for thousands of cysteines, with specific focus on STING itself (human STING has 8 cysteines, several at oligomeric interfaces — e.g., C148, C206, C91) and downstream effectors (TBK1, IRF3). Cysteines showing differential reactivity between the two agonist conditions represent candidate conformation-selective sites. This experiment requires ~1–2 weeks of cell treatment and lysis (Lairson) and ~2 weeks of chemoproteomic profiling and data analysis (Cravatt). Both labs meet to analyze the data jointly, prioritizing hits for follow-up with covalent fragment screening.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Cravatt benefits:</strong> Opens a new target class for covalent ligand discovery — innate immune signaling complexes in defined conformational states. STING is a high-value immuno-oncology target, and conformation-selective covalent probes would be first-in-class tools. The dataset also broadly demonstrates that isoTOP-ABPP can resolve conformational dynamics of multi-state signaling proteins, extending the platform's utility beyond static proteome snapshots.</li>
+<li><strong>Lairson benefits:</strong> Gains molecular-level resolution on why distinct STING agonists produce different signaling outcomes, directly advancing the mechanistic narrative from the 2025 Nat. Commun. paper. State-selective covalent probes would enable Lairson to test whether locking STING in specific oligomeric states biases downstream signaling in tumor microenvironment models — directly informing the design of next-generation STING modulators for immuno-oncology.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm that the distinct STING oligomeric states induced by Lairson's non-nucleotide agonists persist under the lysis conditions used for isoTOP-ABPP (mild, non-denaturing lysis); may need crosslinking controls</li>
+<li>Determine whether STING cysteine coverage is sufficient in THP-1 cells or if overexpression systems (e.g., HEK293T-STING) are needed for initial profiling</li>
+<li>Assess whether the 8 cysteines in human STING are all detectable by IA-alkyne profiling, or whether alternative electrophilic probes are needed for specific residues</li>
+<li>If state-selective cysteines are identified, prioritize covalent fragment screening (Cravatt's library of ~1,000–3,000 electrophilic fragments) against those sites in competitive ABPP format</li>
+<li>Establish timeline for follow-up: phenotypic validation of covalent hits in Lairson's immune cell assays (IFN-β ELISA, PD-L1 flow cytometry)</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Cravatt lab:</strong> Medium. Requires 1 postdoc/research associate for ~4–6 weeks for initial isoTOP-ABPP profiling across 4 conditions (with replicates), plus LC-MS/MS instrument time. Uses existing reagents and infrastructure. Fragment screening follow-up would be an additional medium effort.</li>
+<li><strong>Lairson lab:</strong> Low-to-Medium. Requires preparation of treated cell pellets across 4 conditions in THP-1 cells (~1 week) using existing agonist/antagonist stocks. Subsequent phenotypic validation of hits uses established assay infrastructure. Intellectual contribution to STING biology interpretation is ongoing.</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Covalent Cysteine-Directed Discovery of Oligomeric State-Selective STING Modulators</h1>
+<p><strong>Luke Lairson + Benjamin Cravatt</strong> 2025-01-21<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>STING is a central innate immune adaptor whose activation is being therapeutically targeted in immuno-oncology. The Lairson lab recently demonstrated by cryo-EM that non-nucleotide agonists like diABZI-3 induce a quaternary STING structure — a head-to-head assembly reminiscent of the autoinhibited apo state — that is conformationally and kinetically distinct from the curved oligomers induced by the endogenous ligand 2'3'-cGAMP (<em>Distinct oligomeric assemblies of STING induced by non-nucleotide agonists</em>, Nature Communications, 2025 — https://doi.org/10.1038/s41467-025-58641-5). This raises a critical unanswered question: can small molecules selectively bias STING between these oligomeric states, and does this bias control downstream signaling specificity (IRF3 vs. NF-κB)?</p>
+<p>Cysteines on STING — particularly C91 (the palmitoylation site controlling ER-to-Golgi trafficking) and potentially cysteines at or near the oligomeric interfaces — represent unexplored pharmacological handles for controlling STING quaternary assembly. However, no systematic map of ligandable STING cysteines exists, and no covalent tool compounds exist that engage specific STING cysteines with defined selectivity. The Cravatt lab's isoTOP-ABPP platform and ~1,000-compound cysteine-reactive fragment library can provide exactly this: unbiased, proteome-wide cysteine ligandability data for STING at single-residue resolution, with simultaneous selectivity profiling across thousands of off-target cysteines. The Lairson lab contributes the only existing functional assay pipeline capable of distinguishing STING oligomeric states (BN-PAGE for direct oligomeric resolution, plus multiplexed IRF3 nuclear translocation and IFN-β/NF-κB reporter assays in 384-well high-content format), combined with structural models from cryo-EM that define the head-to-head and curved oligomer interfaces at atomic resolution.</p>
+<p>Neither lab could execute this alone. The Cravatt lab lacks STING oligomeric state readouts and the mechanistic framework to interpret which cysteine engagements are functionally consequential. The Lairson lab's existing STING tools (non-nucleotide agonists, photoaffinity probes) all engage the LBD binding pocket and cannot address allosteric or interface cysteines — the unbiased cysteine-reactive profiling approach is orthogonal to anything currently in the Lairson toolkit.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Lairson contributes:</strong> (1) Cryo-EM-validated structural models defining the head-to-head autoinhibited-like and curved oligomer interfaces, with pre-mapped cysteine-to-interface distances for all STING cysteines; (2) BN-PAGE oligomeric state resolution assay; (3) 384-well high-content imaging for IRF3 nuclear translocation, IFN-β reporter, and NF-κB reporter assays to functionally classify hits by signaling output; (4) C91A STING mutant reporter cell lines for definitive on-target attribution; (5) existing non-nucleotide agonist/antagonist tool compounds (<em>Nature Chemistry</em>, 2020 — https://doi.org/10.1038/s41557-019-0413-8) as positive controls for oligomeric state bias.</li>
+<li><strong>Cravatt contributes:</strong> (1) ~1,000-compound cysteine-reactive fragment library spanning chloroacetamides, acrylamides, α-chloroketones, vinyl sulfonamides, and propiolamides; (2) isoTOP-ABPP platform for competitive cysteine profiling with proteome-wide selectivity quantification at single-residue resolution; (3) gel-based ABPP for rapid hit confirmation; (4) LC-MS/MS site-of-labeling analysis; (5) optimized digitonin-based lysis conditions for membrane protein cysteine profiling.</li>
+<li><strong>Gap filled:</strong> Identification of covalent small molecules that selectively engage specific STING cysteines (at the palmitoylation site and/or oligomeric interfaces) and bias STING toward defined oligomeric assemblies — producing the first chemical genetics tools to dissect the relationship between cysteine modification, trafficking, oligomeric state, and signaling output. Neither existing STING ligands (which all bind the LBD pocket) nor genetic approaches (C→A mutations eliminate the cysteine entirely) can achieve this.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p><strong>Week 1–2 (Cravatt lab):</strong> Profile STING-expressing THP-1 or HEK293T-STING cells with iodoacetamide-alkyne and acrylamide-alkyne broad-reactivity probes under digitonin vs. DDM lysis conditions, identifying which STING cysteines (C88, C91, C148, and others) are accessible and reactive in a native membrane context. In parallel, Lairson lab computationally maps all STING cysteine distances to the head-to-head and curved oligomer interfaces using deposited cryo-EM coordinates, generating a priority list of "interface-proximal" cysteines. <strong>Week 3–5 (Cravatt lab):</strong> Screen the ~1,000-compound cysteine-reactive fragment library by competitive isoTOP-ABPP against the accessible STING cysteines identified in weeks 1–2, generating engagement ratios (R values) and proteome-wide selectivity profiles for each fragment at each STING cysteine site. Top 10–20 hits (ranked by STING cysteine engagement and selectivity) are confirmed by gel-based ABPP and site-of-labeling LC-MS/MS. <strong>Week 5–7 (Lairson lab):</strong> Test confirmed hits (10–20 compounds) in BN-PAGE to resolve oligomeric species, plus IRF3 nuclear translocation (high-content imaging, 384-well), IFN-β reporter, and NF-κB reporter assays in wild-type vs. C91A STING cells. Cross-reference functional data with cysteine site-of-labeling and selectivity profiles to identify structure-activity relationships between cysteine engagement site, oligomeric state bias, and downstream signaling output.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Lairson benefits:</strong> First-in-class covalent tool compounds targeting STING cysteines outside the LBD pocket — directly enabling mechanistic dissection of how palmitoylation status and oligomeric assembly control STING signaling specificity, a central open question from the 2025 Nature Communications paper. Validated covalent fragments would also serve as starting points for medicinal chemistry optimization toward oligomeric state-selective STING modulators for immuno-oncology applications, extending the lab's existing STING agonist/antagonist program.</li>
+<li><strong>Cravatt benefits:</strong> STING as a high-profile case study demonstrating that cysteine-reactive fragment screening can achieve functional selectivity at the level of protein quaternary structure — not just target engagement, but biased oligomeric assembly. This extends the conceptual reach of isoTOP-ABPP from target identification to conformational pharmacology, with direct publication-ready impact. Additionally, any covalent fragments with suitable selectivity profiles become starting points for targeted protein degradation approaches using the Cravatt lab's PROTAC/molecular glue platforms.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm which STING cysteines are accessible in digitonin-lysed membrane preparations by running the initial broad-probe profiling experiment (weeks 1–2)</li>
+<li>Lairson lab to complete computational mapping of cysteine-to-interface distances using deposited cryo-EM structures and share priority list with Cravatt lab before fragment screen</li>
+<li>Determine whether C91A STING mutant reporter cell lines already exist in the Lairson lab or need to be generated (CRISPR knock-in or stable transfection; ~2–4 weeks if needed)</li>
+<li>Agree on STING-expressing cell line to use as the primary screening platform (THP-1 endogenous STING vs. HEK293T-STING overexpression — tradeoffs in signal vs. physiological relevance)</li>
+<li>Both PIs to review and approve commitment of personnel time and reagents before initiating</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Lairson lab:</strong> Medium. Requires 1 postdoc/research associate for ~4 weeks of functional assay work (BN-PAGE, high-content imaging, reporter assays). Uses existing assay infrastructure and cell lines. May require ~2–4 weeks additional if C91A mutant line needs construction. Reagent costs modest (standard cell culture, imaging reagents).</li>
+<li><strong>Cravatt lab:</strong> Medium. Requires 1 postdoc/research associate for ~5 weeks (cysteine profiling, fragment screen, hit confirmation). Uses existing fragment library and isoTOP-ABPP infrastructure. MS instrument time is the primary bottleneck (~2 weeks of LC-MS/MS time for fragment screen and site-of-labeling confirmation).</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

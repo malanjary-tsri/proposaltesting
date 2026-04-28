@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deniz_Su_0fdc2u / Deniz_Su_31y7r0</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Deniz_Su_0fdc2u</a>
+    <a href="#" data-target="panel-1">Deniz_Su_31y7r0</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Knowledge Graph-Guided Discovery of Small Molecule Modulators of Biomolecular Condensate Formation</h1>
+<p><strong>Ashok Deniz + Andrew I. Su</strong> 2025-01-15<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>Biomolecular condensates formed by liquid-liquid phase separation (LLPS) are increasingly recognized as central organizing principles in cell biology, and their dysregulation is implicated in neurodegenerative diseases (e.g., α-synuclein aggregation in Parkinson's, FUS/TDP-43 in ALS), cancer, and viral replication. Despite intense interest, the pharmacology of condensate modulation remains poorly mapped: there is no systematic resource linking small molecules to their effects on specific condensate-forming proteins, phase separation parameters, or material properties. The Deniz lab has deep expertise in quantitatively characterizing condensate formation and IDP conformational behavior using smFRET, turbidity assays, and GUV-based systems across multiple condensate-forming proteins (NPM1, α-synuclein, polyP-DNA, Ebola VP35/NP). The Su lab's BioThings Explorer federated knowledge graph and DrugMechDB can traverse dozens of biomedical databases to identify compounds with reported activities against condensate-relevant targets, and the lab's graph neural network framework (DBR-X) can predict novel drug-target associations for proteins involved in phase separation.</p>
+<p>The key opportunity is to combine the Su lab's ability to computationally identify and rank candidate small molecules that interact with condensate-forming proteins or modulate pathways controlling phase separation (e.g., post-translational modification enzymes, chaperones) with the Deniz lab's ability to rapidly and quantitatively assess condensate modulation at the single-molecule and bulk biophysical level. Neither lab can do this alone: the Deniz lab lacks the computational infrastructure to systematically mine the biomedical literature and databases for candidate modulators, while the Su lab lacks the biophysical assay platforms to validate and mechanistically characterize hits. This collaboration would generate one of the first systematic, experimentally validated datasets linking small molecules to condensate biophysical parameters — a resource that could feed back into knowledge graph training and enable future condensate-targeted drug discovery.</p>
+<p>A natural starting point is α-synuclein, which the Deniz lab has studied extensively using smFRET to characterize conformational ensembles and aggregation pathways, and which is a high-priority target for Parkinson's disease — a disease area where the Su lab has adjacent expertise through their Alzheimer's drug repurposing work using knowledge graph completion and insurance claims mining.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Deniz contributes:</strong> Established smFRET-based conformational assays for α-synuclein (site-specifically labeled constructs, ratiometric analysis of conformational subpopulations), turbidity-based LLPS assays for α-synuclein condensate formation, expertise in quantifying how osmolytes, salts, and small molecules shift IDP conformational equilibria and phase boundaries, and GUV-based systems to assess condensate-membrane interactions relevant to α-synuclein toxicity.</li>
+<li><strong>Su contributes:</strong> BioThings Explorer federated queries across 60+ biomedical APIs to identify compounds with reported binding, activity, or phenotypic effects on α-synuclein or its upstream regulators (kinases, chaperones); DBR-X graph neural network predictions of novel compound–α-synuclein pathway associations ranked by mechanistic explainability; DrugMechDB curated mechanism paths for any known α-synuclein-active compounds to contextualize hits.</li>
+<li><strong>Gap filled:</strong> A systematic, computationally prioritized set of candidate condensate modulators with quantitative biophysical validation — something neither a biophysics lab screening blindly nor a computational lab predicting without validation can achieve.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>The Su lab would run a BioThings Explorer multi-hop query starting from α-synuclein (UniProt: P37840) to retrieve all small molecules with reported binding, activity data, or phenotypic associations within two hops (e.g., α-synuclein → kinase → kinase inhibitor; α-synuclein → chaperone interaction → chaperone modulator), filtering for compounds that are commercially available. The Su lab would rank these candidates using DBR-X link prediction scores and pathway novelty (prioritizing compounds not previously tested for LLPS modulation). This would yield a prioritized list of ~15–20 compounds within 1–2 weeks. The Deniz lab would then test these compounds (at 3 concentrations) in two parallel assays over 2–3 weeks: (1) turbidity-based α-synuclein LLPS assays (measuring critical concentration shifts and droplet size distributions) and (2) smFRET measurements on dye-labeled α-synuclein to detect compound-induced conformational redistribution between extended and compact subpopulations. Both labs are essential: the Su lab provides the non-obvious candidate list that would take months to assemble manually, while the Deniz lab provides the quantitative biophysical readouts that cannot be inferred computationally.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Deniz benefits:</strong> Access to a computationally curated, mechanistically rationalized set of candidate condensate modulators for α-synuclein — far more efficient than ad hoc compound selection. Positive hits would provide new chemical tools for dissecting the relationship between IDP conformation and phase separation propensity, directly advancing the lab's core research program. The dataset would also strengthen translational narratives for future grant applications in Parkinson's disease.</li>
+<li><strong>Su benefits:</strong> Experimentally validated condensate biophysical data (LLPS parameters, conformational distributions) for ~15–20 compounds, providing a unique training dataset for improving DBR-X predictions in the underexplored condensate pharmacology space. Validated hits would demonstrate a concrete translational application of BioThings Explorer and DBR-X beyond traditional drug-target interactions, strengthening the Biomedical Data Translator use case portfolio. This could seed a new "CondensateDB" resource analogous to DrugMechDB.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Which α-synuclein constructs and labeling sites (Deniz lab inventory) are immediately available for smFRET and LLPS assays?</li>
+<li>What concentration range and buffer conditions should be standardized for the LLPS turbidity screen to match conditions used in the Su lab's knowledge graph-derived activity data?</li>
+<li>Are there sufficient commercially available compounds in the BioThings-prioritized list, or will some require synthesis/sourcing?</li>
+<li>Should the initial query scope include only direct α-synuclein interactors or extend to upstream regulators (e.g., LRRK2 kinase inhibitors, Hsp70/Hsp90 modulators)?</li>
+<li>How will false negatives (compounds active in the knowledge graph but inactive in LLPS assays) be handled — as negative training data for DBR-X or as indicators of context-dependent activity?</li>
+<li>Could this framework be extended to other Deniz lab condensate systems (NPM1, Ebola NP/VP35) as a second phase?</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Deniz lab:</strong> Medium. Requires 1 postdoc/graduate student for ~4 weeks of assay time (turbidity screening + smFRET measurements on ~15–20 compounds). Labeled α-synuclein constructs likely already in hand; compound costs estimated at ~$1,000–2,000 for commercial sourcing.</li>
+<li><strong>Su lab:</strong> Low-to-Medium. Requires 1 computational scientist for ~1–2 weeks to design and execute BioThings Explorer queries, run DBR-X predictions, and curate/rank the compound list. Leverages existing infrastructure with no new computational resource needs.</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Mechanism-Stratified Drug Repurposing for α-Synuclein via Explainable KG Predictions and Construct-Specific smFRET Validation</h1>
+<p><strong>Andrew Su + Ashok Deniz</strong> 2025-01-31<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>Drug repurposing for Parkinson's disease has largely relied on screening approved compounds in aggregation or toxicity assays that report binary outcomes (aggregates or not, toxic or not) without mechanistic resolution. The Su lab's DBR-X framework (<em>Bioinformatics</em>, 2026 — https://doi.org/10.1093/bioinformatics/btag008) uniquely generates multi-hop mechanistic path explanations for each drug-disease prediction — not just that Drug X may treat PD, but <em>why</em> (e.g., Drug X → inhibits SRC kinase → reduces Y125 phosphorylation of α-synuclein → decreases aggregation propensity). However, these mechanistic paths have never been experimentally validated at the level of the specific biophysical mechanism they predict — existing validation approaches (clinical correlation, gene expression) cannot discriminate between mechanistically distinct predictions.</p>
+<p>The Deniz lab's single-molecule FRET platform for α-synuclein provides exactly the mechanistic discrimination that DBR-X predictions require. By placing fluorescent dye pairs at specific positions along the α-synuclein chain (e.g., flanking Y125 to probe phosphorylation-dependent local structure, spanning the NAC aggregation-prone core to probe chaperone-mediated effects, or N-term/C-term to probe global compaction from expression-level changes), smFRET can determine not just <em>whether</em> a compound affects α-synuclein conformational ensembles, but <em>how</em> — and whether the observed biophysical signature matches the mechanism predicted by DBR-X. This creates a closed-loop system where computational mechanistic predictions are tested against construct-specific biophysical readouts, a level of mechanistic validation that neither lab could achieve alone.</p>
+<p>The consilience approach from the Su lab (https://doi.org/10.1101/2023.05.12.540594), which requires agreement across path-based and embedding-based KG completion methods, would further increase confidence in the shortlisted candidates, ensuring the 5–10 compounds tested by smFRET are the highest-confidence predictions with the most informative mechanistic diversity.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Su lab contributes:</strong> DBR-X explainable GNN framework applied to the α-synuclein–Parkinson's disease axis on MechRepoNet; mechanistic path extraction and stratification by intermediate node type (kinase, chaperone, transcriptional regulator); consilience scoring across multiple KG completion methods to rank candidates; DrugMechDB (https://doi.org/10.1038/s41597-023-02534-z) for cross-referencing predicted paths against curated drug mechanisms; BioThings Explorer (https://doi.org/10.1093/bioinformatics/btad570) for pulling additional drug-target, expression, and pathway data on candidate compounds.</li>
+<li><strong>Deniz lab contributes:</strong> Site-specifically labeled α-synuclein smFRET constructs with FRET pairs at mechanistically diagnostic positions (Y125-flanking, NAC-spanning, N-term/C-term); confocal single-molecule FRET data acquisition and FRET efficiency distribution analysis; established positive control benchmarks (osmolyte-induced FRET shifts) for assay calibration; expertise in interpreting IDP conformational ensemble shifts in terms of specific intramolecular contacts.</li>
+<li><strong>Gap filled:</strong> Neither lab alone can determine whether a computationally predicted drug mechanism (e.g., "acts via SRC kinase–mediated Y125 phosphorylation") actually produces the specific biophysical signature at the protein level that the mechanism implies. The Su lab cannot test mechanistic predictions experimentally; the Deniz lab cannot rationally prioritize which approved drugs to test or predict which FRET construct should be most affected by which compound.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p><strong>Week 1–2 (Su lab):</strong> Run DBR-X on the SNCA–Parkinson's disease link in MechRepoNet. Extract the top 30–50 approved drug predictions with mechanistic paths. Apply consilience filtering (requiring agreement across path-based and embedding-based methods) to narrow to ~15–20 high-confidence candidates. Stratify these by intermediate mechanism class: (a) kinase-mediated paths (e.g., through SRC, LRRK2, CK1), (b) chaperone/proteostasis paths (e.g., through HSP70/HSPA8, CHIP/STUB1), (c) SNCA transcriptional regulation paths. Select 2–3 top-ranked drugs per mechanism class (6–9 total), plus 1–2 negative controls (high-scoring drugs predicted to act through mechanisms that should NOT shift α-synuclein conformation, e.g., downstream dopamine receptor modulation). Deliver a ranked list with full path annotations to the Deniz lab. <strong>Week 2–4 (Deniz lab):</strong> Test the 8–10 compounds against a panel of 3 α-synuclein smFRET constructs: (1) Y125-flanking pair (sensitive to phosphorylation-dependent structural changes), (2) NAC-spanning pair (sensitive to aggregation-core conformational shifts from chaperone modulation), (3) N-term/C-term pair (sensitive to global compaction). Acquire smFRET histograms for each drug-construct combination at a standardized concentration (informed by known bioactivity data provided by Su lab). <strong>Week 4–5 (joint analysis):</strong> Compare observed FRET shift patterns against DBR-X mechanistic predictions. Score each drug as mechanism-concordant (e.g., kinase-path drug preferentially shifts Y125 construct), mechanism-discordant (shifts a different construct than predicted), or inactive. This directly tests whether DBR-X's mechanistic paths are biophysically meaningful.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Su lab benefits:</strong> First direct experimental validation of DBR-X mechanistic path <em>specificity</em> — not just "does the drug work" but "does the drug work <em>through the predicted mechanism</em>." This addresses the key gap in explainable AI for drug repositioning: current validation is correlational (clinical data, expression data), not mechanistic. A positive result (mechanism-concordant FRET shifts) would be a compelling demonstration of explainable KG-based repositioning with biophysical ground truth — a strong publication and a differentiator for the DBR-X platform in grant applications.</li>
+<li><strong>Deniz lab benefits:</strong> A rationally prioritized, mechanism-annotated set of approved drugs to test against α-synuclein, replacing unguided compound screening with hypothesis-driven experiments. Each compound comes with a specific mechanistic prediction that dictates which FRET construct should be most affected, transforming the smFRET experiment from descriptive biophysics into a mechanistic test. Positive hits would identify approved drugs that modulate α-synuclein conformational ensembles through defined mechanisms — a direct path toward PD drug repurposing with single-molecule biophysical evidence.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Deniz lab to confirm with Prof. Deniz: availability of the 3 proposed smFRET construct variants (Y125-flanking, NAC-spanning, N-term/C-term), or whether existing constructs map to different but equivalently informative positions</li>
+<li>Deniz lab to confirm whether published positive control compound-FRET shift data exist that could serve as a benchmark for the pipeline</li>
+<li>Su lab to confirm: SNCA node connectivity in MechRepoNet — verify that kinase, chaperone, and transcriptional paths are all well-represented before committing to the 3-class stratification</li>
+<li>Agree on compound concentrations: Su lab to provide bioactivity data (IC50/EC50 from ChEMBL via BioThings) to help Deniz lab select testing concentrations</li>
+<li>Determine whether any of the candidate drugs require special handling (e.g., solubility, cell permeability considerations for in vitro smFRET with purified protein)</li>
+<li>Both PIs to review and approve before committing lab resources</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Su lab:</strong> Low-to-Medium. Running DBR-X on a new target node is a defined computational task using existing infrastructure (~1 person, 1–2 weeks). Consilience filtering and path stratification require post-processing but use existing code. No new reagents or equipment needed.</li>
+<li><strong>Deniz lab:</strong> Medium. Requires preparing labeled α-synuclein constructs (if not already in hand), compound incubation, and smFRET data acquisition for ~10 compounds × 3 constructs × replicates. Estimated 2–3 weeks of bench time for one trained lab member, assuming constructs are available. Reagent costs for fluorescent labeling and compound acquisition are modest.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

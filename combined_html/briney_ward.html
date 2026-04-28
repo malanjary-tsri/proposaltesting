@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Briney_Ward_wgr5ml / Briney_Ward_wtjge7</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Briney_Ward_wgr5ml</a>
+    <a href="#" data-target="panel-1">Briney_Ward_wtjge7</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>CurrAb-Guided Structural Triage of EMPEM-Resolved bnAb Clonotypes from Germline-Targeting Vaccine Trials</h1>
+<p><strong>Andrew Ward + Bryan Briney</strong> 2025-01-28<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>A central challenge in germline-targeting HIV vaccine development is efficiently identifying the most promising bnAb precursor clonotypes elicited at each immunization timepoint. The Ward lab's EMPEM pipeline resolves polyclonal Fab densities on HIV Env trimers (e.g., BG505 SOSIP) at 6–15 Å resolution, sufficient to assign epitope bins (V2 apex, CD4bs, V3/N332 glycan supersite) but not to resolve specific antibody-antigen contacts. When paired with BCR sequencing, this yields 15–40 clonotypes per epitope class per timepoint across IAVI G002/G003 clinical trial participants and NHP immunogenicity studies. Currently, the decision of which clonotypes to pursue with high-resolution single-particle cryo-EM—an expensive, time-consuming step—relies on germline gene usage heuristics, CDR3 length/motif features, and expert judgment, with no structure-based computational scoring layer.</p>
+<p>The Briney lab's CurrAb model (650M-parameter AbLM trained via curriculum learning on ~1.6 million natively paired heavy-light chain sequences) and preferential CDR3 masking approach are specifically designed to extract functional meaning from antibody sequences in the CDR3 regions that drive epitope specificity. However, these models have not been benchmarked against bnAb lineages with known structural ground truth (e.g., VRC01-class, PGT121-class complexes solved by cryo-EM). Additionally, GhostFold's ability to predict Fv structures without relying on MSAs—which are inherently shallow for somatically hypermutated antibodies—could generate rapid structural predictions for each clonotype, enabling a structure-aware ranking before committing cryo-EM resources.</p>
+<p>Neither lab can solve this problem alone. The Ward lab has the immunological datasets, EMPEM densities, and cryo-EM infrastructure to generate ground truth, but lacks a calibrated sequence-to-structure ranking tool for bnAb clonotypes. The Briney lab has the AbLMs and structure prediction tools, but lacks the curated bnAb structural benchmarks and real-world polyclonal datasets needed to validate and deploy them in a vaccine development context.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Ward contributes:</strong> (1) Curated structural dataset of ~50+ cryo-EM-solved bnAb-Env complexes spanning VRC01-class, PGT121-class, V2-apex, and MPER lineages with paired sequence, structural, and neutralization data; (2) EMPEM + BCR-seq datasets from IAVI G002/G003 clinical trial timepoints and NHP sequential immunization studies with BG505 SOSIP; (3) High-resolution cryo-EM validation capacity for top-ranked clonotypes</li>
+<li><strong>Briney contributes:</strong> (1) CurrAb 650M-parameter AbLM with curriculum learning and preferential CDR3 masking, generating CDR3-enriched sequence embeddings; (2) GhostFold for MSA-free Fv structure prediction of somatically hypermutated clonotypes; (3) Computational infrastructure for embedding extraction, clustering, and ranking at scale across dozens of clonotypes per condition</li>
+<li><strong>Gap filled:</strong> A structure-aware computational triage step between BCR-seq/EMPEM epitope binning and high-resolution cryo-EM, calibrated specifically on bnAb lineages—something that does not currently exist in any germline-targeting vaccine pipeline</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Ward lab provides a benchmark dataset of ~30 bnAb-Env complexes with known cryo-EM structures, paired heavy-light chain sequences, epitope bin assignments, and neutralization IC50 values, spanning at least 3 epitope classes (V2 apex, CD4bs, V3/N332). Briney lab runs CurrAb to generate CDR3-enriched embeddings for all 30 antibodies, then uses GhostFold to predict Fv structures for each. The two outputs (embedding-based specificity scores and GhostFold-predicted Fv structures) are evaluated against the known cryo-EM structures and epitope assignments to determine: (1) whether CurrAb embeddings cluster by epitope class, (2) whether GhostFold-predicted Fv structures are accurate enough at the CDR loops to enable docking-based epitope prediction, and (3) whether combining both signals improves clonotype ranking versus sequence features alone. This benchmarking phase is scoped to 2–3 weeks: ~1 week for Ward to curate and format the dataset, ~1–2 weeks for Briney to run CurrAb and GhostFold and perform the analysis. If the benchmark succeeds, the next step is applying the pipeline to a blinded set of EMPEM + BCR-seq clonotypes from an IAVI G002/G003 timepoint, where Ward validates the top-ranked predictions by high-resolution cryo-EM.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Ward benefits:</strong> A validated computational triage tool that reduces the number of clonotypes requiring high-resolution cryo-EM by prioritizing those with the highest predicted epitope-contact quality—directly accelerating the bnAb precursor tracking pipeline across ongoing HIV vaccine clinical trials and NHP studies, saving significant cryo-EM beam time and sample preparation effort</li>
+<li><strong>Briney benefits:</strong> Rigorous benchmarking of CurrAb and GhostFold on the most immunologically important antibody class (bnAbs against HIV Env), using gold-standard cryo-EM structural ground truth that the Briney lab does not have access to—producing a high-impact validation study and identifying model failure modes that inform next-generation AbLM training strategies</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm that Ward lab can share pre-publication BCR-seq + EMPEM datasets from IAVI trials under appropriate data sharing agreements</li>
+<li>Determine the optimal embedding layer and dimensionality from CurrAb for epitope-specificity classification (may require initial hyperparameter exploration)</li>
+<li>Assess whether GhostFold Fv predictions are accurate enough at CDR loop conformations to enable meaningful docking scores, or whether embedding-based ranking alone is sufficient</li>
+<li>Decide whether the blinded validation step (applying to real EMPEM + BCR-seq clonotypes) requires separate IRB/data use considerations for the clinical trial samples</li>
+<li>Discuss authorship and data sharing framework for the benchmarking study</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Ward lab:</strong> Low–Medium. Curating the benchmark dataset from existing solved structures and sequences (~1 week of a postdoc's effort); providing blinded EMPEM + BCR-seq clonotype sets for validation (~1 week); high-resolution cryo-EM of top-ranked predictions in the validation phase (medium effort, weeks of beam time if 3–5 structures)</li>
+<li><strong>Briney lab:</strong> Medium. Running CurrAb embeddings and GhostFold predictions on the benchmark set (~1–2 weeks computational); developing the ranking/scoring framework and evaluating against ground truth (~1 week analysis); scaling to the blinded validation set (~1 week)</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Antibody Language Models Meet Structural Epitope Mapping: Predicting Antibody-Antigen Binding Modes from Paired Repertoire Sequences</h1>
+<p><strong>Bryan Briney + Andrew Ward</strong> 2025-01-31<br />
+<strong>Confidence:</strong> High</p>
+<h2>Scientific Rationale</h2>
+<p>Both the Briney and Ward labs have independently advanced antibody language models (AbLMs) — Briney through curriculum learning, preferential CDR3 masking, and native-pairing-aware training on ~1.6M paired sequences (Patterns 2024, PLoS Comp Bio 2025), and Ward through scaling law derivations for paired antibody language models and integration of BCR sequencing with cryo-EM density interpretation for monoclonal discovery. Despite these parallel advances, a critical gap remains: current AbLMs encode sequence-level features but are not trained or evaluated against ground-truth structural data on how antibodies engage their targets. The Ward lab has generated one of the world's largest collections of cryo-EM structures of antibody-glycoprotein complexes — spanning HIV-1 Env (BG505 SOSIP), SARS-CoV-2 spike, influenza HA, and filovirus GPs — along with polyclonal epitope mapping (EMPEM) datasets that link serum-derived antibody populations to defined epitopic footprints. Bridging Briney's sequence-trained AbLMs with Ward's structurally annotated antibody-antigen complexes would enable, for the first time, systematic benchmarking and fine-tuning of AbLMs on epitope-prediction tasks grounded in experimentally determined binding modes.</p>
+<p>The Briney lab's recent work on GhostFold (bioRxiv 2025) demonstrates capacity to predict antibody structures using AF2 with MSA subsampling, generating conformational ensembles rather than single models. However, GhostFold has not been benchmarked against cryo-EM densities of antibodies bound to viral glycoproteins, where quaternary context (angle of approach, CDR loop conformations at the paratope-epitope interface) is critical. The Ward lab's EMPEM pipeline, which resolves polyclonal Fab densities on trimeric antigens, provides exactly this benchmark — not just for individual mAbs but for repertoire-level structural data that can be cross-referenced to BCR sequences from the same donors.</p>
+<p>A combined effort would produce a uniquely powerful training and validation dataset: paired heavy-light chain sequences (Briney's Observed Antibody Space and donor-matched repertoires) linked to structural epitope classifications (Ward's EMPEM and high-resolution cryo-EM complexes), enabling fine-tuned AbLMs that predict not just sequence fitness but epitope targeting probability from sequence alone.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Briney contributes:</strong> Pre-trained antibody language models with curriculum learning and native-pairing awareness; the Observed Antibody Space database (~451M sequences); paired-sequence training infrastructure; GhostFold for rapid structural ensemble prediction of antibody Fvs; computational pipelines for CDR3-focused representation learning and sequence embedding extraction.</li>
+<li><strong>Ward contributes:</strong> A curated library of &gt;100 cryo-EM structures of antibody Fabs bound to HIV-1 Env, SARS-CoV-2 spike, influenza HA, and filovirus GPs, with defined epitope footprints; EMPEM datasets linking polyclonal serum responses to epitope bins on BG505 SOSIP and other trimers; donor-matched BCR sequencing data from immunization studies (IAVI G002/G003 clinical trials, NHP studies) where both sequence and structural epitope data exist for the same antibody lineages.</li>
+<li><strong>Gap filled:</strong> Neither lab alone can systematically test whether AbLM-derived sequence embeddings encode epitope-targeting information. Briney lacks the structurally annotated antibody-antigen complex datasets needed for supervised fine-tuning on epitope prediction. Ward lacks the AbLM training infrastructure and large-scale sequence databases to move beyond individual structure-to-sequence mapping toward predictive models that generalize across donors and antigens.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Ward lab curates a benchmark dataset of ~50–80 monoclonal antibodies for which both (a) paired heavy-light chain sequences and (b) cryo-EM or cryo-EM-derived epitope classifications (V2 apex, CD4bs, V3-glycan, gp120-gp41 interface, etc.) exist from published HIV-1 Env studies (e.g., BG505 SOSIP EMPEM campaigns, IAVI trial samples). Briney lab extracts sequence embeddings from their best-performing paired AbLM (the native-pairing model from Patterns 2024) for each antibody, then trains a lightweight classifier (logistic regression or small MLP) to predict epitope bin from embeddings alone. Performance is evaluated by leave-one-donor-out cross-validation. In parallel, Briney runs GhostFold on the same antibodies and Ward lab compares predicted Fv structures against experimental cryo-EM densities using map-model correlation metrics. This dual evaluation — embedding-based epitope prediction plus structure prediction accuracy — can be completed in 2–4 weeks given that sequences and structures already exist in both labs. The result is a quantitative assessment of how much epitope-targeting information is captured by current AbLMs and where the models fail, directly informing the next round of model architecture or training data improvements.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Briney benefits:</strong> Gains the first rigorous structural benchmark for AbLMs — moving beyond perplexity and masked-token accuracy to biologically meaningful metrics (epitope prediction, paratope geometry). This directly strengthens the impact and novelty of future AbLM publications by demonstrating functional relevance of learned representations. Additionally, benchmarking GhostFold against real cryo-EM densities of antibody-antigen complexes provides validation data that would be otherwise inaccessible.</li>
+<li><strong>Ward benefits:</strong> Gains a computational framework to prioritize antibodies from large BCR sequencing datasets (e.g., from clinical trial participants or NHP studies) for structural characterization — effectively using AbLM embeddings as a pre-screen to predict which clonotypes target which epitopes before running costly cryo-EM. This could dramatically accelerate the EMPEM-to-mAb discovery pipeline by focusing structural efforts on the most informative lineages. It also positions the lab's structural datasets as foundational training data for the antibody AI field.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>How many structurally characterized mAb-antigen complexes with matched paired sequences does the Ward lab currently have curated and accessible? A minimum of ~50 with epitope diversity is needed for meaningful classification.</li>
+<li>Should the benchmark extend beyond HIV-1 Env to include influenza HA and SARS-CoV-2 spike complexes from the Ward lab, and if so, can epitope bin definitions be harmonized across antigens?</li>
+<li>What is the best embedding extraction strategy — final layer, attention-weighted average, CDR3-specific tokens — for maximizing epitope-relevant signal? This is an empirical question the first experiment would address.</li>
+<li>Could the collaboration scale to a joint publication benchmarking multiple AbLMs (ESM-2, IgBert, Briney's models) against the Ward structural atlas, establishing a community resource?</li>
+<li>IP/data sharing: Are BCR sequences from IAVI clinical trial participants publishable, or would the benchmark need to use publicly available sequences only?</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Briney lab:</strong> Medium effort. Requires 1 computational postdoc/student for 2–4 weeks to extract embeddings, train classifiers, and run GhostFold predictions. Uses existing trained models and computational infrastructure. No new wet-lab work needed for the first experiment.</li>
+<li><strong>Ward lab:</strong> Low-to-medium effort. Requires curation of existing structural and sequence datasets (~1–2 weeks of a postdoc's time to compile structures, epitope annotations, and matched sequences). No new cryo-EM data collection needed for the first experiment; existing published and unpublished structures are sufficient.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>

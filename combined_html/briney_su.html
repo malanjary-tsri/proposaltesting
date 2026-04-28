@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Briney_Su_7k2znz / Briney_Su_axhj86</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      color: #1a1a1a;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+      padding: 0 1.5rem;
+      display: flex;
+      gap: 0;
+      overflow-x: auto;
+    }
+    nav a {
+      display: inline-block;
+      padding: 0.75rem 1.25rem;
+      text-decoration: none;
+      color: #555;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    nav a:hover { color: #0066cc; }
+    nav a.active {
+      color: #0066cc;
+      border-bottom-color: #0066cc;
+    }
+    .panel {
+      display: none;
+      max-width: 860px;
+      margin: 2rem auto;
+      padding: 2rem 2.5rem;
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+    }
+    .panel.active { display: block; }
+    /* Markdown content styles */
+    .panel h1, .panel h2, .panel h3,
+    .panel h4, .panel h5, .panel h6 {
+      margin-top: 1.4em;
+      margin-bottom: 0.4em;
+      line-height: 1.3;
+    }
+    .panel h1 { font-size: 1.6rem; border-bottom: 1px solid #eee; padding-bottom: 0.3em; }
+    .panel h2 { font-size: 1.3rem; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+    .panel p { margin: 0.6em 0 0.9em; }
+    .panel a { color: #0066cc; }
+    .panel ul, .panel ol { padding-left: 1.6em; margin: 0.5em 0 0.9em; }
+    .panel li { margin: 0.25em 0; }
+    .panel blockquote {
+      margin: 1em 0;
+      padding: 0.5em 1em;
+      border-left: 4px solid #ccc;
+      color: #555;
+      background: #fafafa;
+    }
+    .panel code {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 0.875em;
+      background: #f0f0f0;
+      padding: 0.15em 0.35em;
+      border-radius: 3px;
+    }
+    .panel pre {
+      background: #f6f8fa;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 1em;
+      overflow-x: auto;
+    }
+    .panel pre code {
+      background: none;
+      padding: 0;
+      font-size: 0.85em;
+    }
+    .panel table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 1em 0;
+    }
+    .panel th, .panel td {
+      border: 1px solid #ddd;
+      padding: 0.5em 0.75em;
+      text-align: left;
+    }
+    .panel th { background: #f0f0f0; font-weight: 600; }
+    .panel hr { border: none; border-top: 1px solid #eee; margin: 1.5em 0; }
+    .panel strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" data-target="panel-0">Briney_Su_7k2znz</a>
+    <a href="#" data-target="panel-1">Briney_Su_axhj86</a>
+  </nav>
+  <div class="panel" id="panel-0">
+<h1>Mechanistic Path Discovery for Flavivirus Antibody Cross-Reactivity via Federated Knowledge Graph Traversal and Antibody Language Model Validation</h1>
+<p><strong>Andrew Su + Bryan Briney</strong> 2025-01-30<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>The Briney lab's work on Zika/Dengue cross-reactive antibody responses (<em>Science Immunology</em>, 2017 — https://doi.org/10.1126/sciimmunol.aan6809) established that DENV-experienced donors recruit cross-reactive memory B cells upon ZIKV infection with distinct germline gene usage patterns (e.g., IGHV1-69 and IGHV3-30 enrichments in cross-reactive vs. type-specific clonotypes). A critical unanswered question is <em>why</em> these specific germline genes predispose to cross-reactive responses — whether through structural features linked to polyreactivity, Fc receptor signaling biases, or other immunological mechanisms — and whether these associations replicate across orthogonal datasets beyond the original cohort. The Briney lab has the antibody sequence data, functional annotations (neutralization, cross-reactivity, ADE activity), and antibody language models (CurrAb) to characterize these clonotypes at the sequence level, but lacks a systematic framework for traversing heterogeneous biomedical knowledge to connect germline gene features to immunological phenotypes through intermediate biological processes.</p>
+<p>The Su lab's BioThings Explorer platform federates 60+ biomedical APIs into a virtual knowledge graph and supports multi-hop path enumeration between biomedical entities — including gene→biological process→phenotype→disease traversals using Biolink Model schema. Upstream sources (MyGene.info, DisGeNET, Reactome, Gene Ontology, CTD, UniProt) contain annotations for IGHV genes linking them to immune processes such as Fc gamma receptor signaling, complement activation, and antibody-dependent cellular cytotoxicity. BioThings Explorer can enumerate and rank these multi-hop mechanistic paths without requiring model training, generating explicit hypotheses (e.g., IGHV1-69 → polyreactivity-associated binding features → Fc gamma receptor engagement → ADE risk in secondary flavivirus infection) that can be independently tested. Neither lab can construct this "repertoire-to-phenotype" bridge alone: the Su lab lacks antibody repertoire data and functional sequence models, while the Briney lab lacks the federated KG infrastructure for systematic multi-hop reasoning across biomedical datasets.</p>
+<p>The collaboration is further strengthened by the prospective validation design: KG-derived mechanistic path predictions would generate specific, testable predictions about which sequence features (CDR3 characteristics, SHM patterns) should distinguish antibodies traveling different mechanistic routes, and these predictions would be independently validated in CurrAb embedding space (<em>PLoS Computational Biology</em>, 2025 — https://doi.org/10.1371/journal.pcbi.1013473) without any information leakage between the two analytical approaches.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Su lab contributes:</strong> BioThings Explorer federated KG traversal from IGHV gene entities through intermediate biological processes (Fc receptor signaling, complement activation, polyreactivity pathways) to immune phenotype and disease endpoints; MyGene.info gene-level annotations for immunoglobulin genes; path enumeration, ranking, and visualization using Biolink Model schema across 60+ federated APIs; expertise in KG-based mechanistic hypothesis generation demonstrated in drug repurposing contexts (DBR-X — <em>Bioinformatics</em>, 2026 — https://doi.org/10.1093/bioinformatics/btag008; DrugMechDB — <em>Scientific Data</em>, 2023 — https://doi.org/10.1038/s41597-023-02534-z)</li>
+<li><strong>Briney lab contributes:</strong> Functionally characterized monoclonal antibodies (~50–100) from Zika/Dengue cross-reactivity cohorts with ground-truth phenotypic labels (cross-reactive, type-specific, de novo, ADE activity, neutralization potency); IGHV gene usage signatures stratified by functional category; CurrAb antibody language model embeddings trained on ~1.6M natively paired sequences (<em>Patterns</em>, 2024 — https://doi.org/10.1016/j.patter.2024.100967) capturing CDR3-driven functional variation; supplementary flavivirus-context sequences from OAS (451M total sequences)</li>
+<li><strong>Gap filled:</strong> Neither lab can independently generate <em>and</em> validate mechanistic hypotheses explaining why specific IGHV germline genes predispose to cross-reactive vs. type-specific antibody responses in flavivirus infection. The Su lab can generate ranked multi-hop mechanistic paths but cannot test them against antibody sequence-function relationships; the Briney lab has the sequence-function data but no framework for systematic traversal across heterogeneous biomedical knowledge sources.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>The Briney lab provides a curated table of ~50–100 functionally characterized mAbs from the Zika/Dengue cross-reactivity cohorts, annotated with: IGHV germline gene call, CDR3 sequence, SHM frequency, paired light chain gene (where available), and functional phenotype labels (cross-reactive, type-specific, de novo, neutralization potency, ADE activity). The Su lab runs BioThings Explorer multi-hop traversals from each enriched IGHV gene (starting with IGHV1-69 and IGHV3-30) through all available intermediate biological process nodes (Fc receptor signaling, polyreactivity, complement activation, antigen processing pathways) to immune phenotype and disease endpoints, generating ranked path lists with edge provenance from each federated source. These paths are then translated into specific sequence-level predictions (e.g., "if IGHV1-69 cross-reactivity operates through polyreactivity-associated structural features, then cross-reactive IGHV1-69 clonotypes should have longer CDR3 loops and lower SHM rates than type-specific IGHV1-69 clonotypes"). The Briney lab independently tests these predictions by (a) checking whether the predicted sequence features distinguish cross-reactive vs. type-specific mAbs in the characterized panel and (b) testing whether CurrAb embeddings of sequences along predicted mechanistic paths cluster separately from sequences using the same germline gene but assigned to different paths. Timeline: ~2–3 weeks for the Su lab to run and curate traversals; ~1 week for the Briney lab to prepare the mAb table and run CurrAb embedding analyses.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Su lab benefits:</strong> A concrete demonstration that BioThings Explorer path-based traversal generates testable and validated mechanistic hypotheses in an immunology domain (gene→phenotype) beyond the drug repurposing context where it has been primarily applied — expanding the use case portfolio for the Biomedical Data Translator. If successful, the curated IGHV→immune phenotype paths could seed a new immunology-focused section of DrugMechDB or an analogous resource, and establish a template for repertoire-informed knowledge graph reasoning.</li>
+<li><strong>Briney lab benefits:</strong> Mechanistic explanations for the germline gene biases observed in cross-reactive vs. type-specific flavivirus antibody responses — moving beyond the descriptive observation that IGHV1-69 and IGHV3-30 are enriched in cross-reactive clonotypes to specific hypotheses about <em>why</em> (e.g., polyreactivity, Fc receptor engagement biases) that can guide rational antibody engineering or vaccine immunogen design. The KG-derived paths also provide a framework for interpreting CurrAb embedding clusters in biological terms.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm that gene-level IGHV resolution in MyGene.info and upstream sources is sufficient for meaningful path enumeration (Su lab to run a pilot traversal on IGHV1-69 before the full experiment)</li>
+<li>Determine which federated sources in BioThings contain the richest annotations for immunoglobulin genes specifically (some sources may have sparse IGHV coverage)</li>
+<li>Assess whether the ~50–100 functionally characterized mAbs provide sufficient statistical power for CurrAb embedding cluster analysis; if not, define criteria for supplementing with OAS-derived flavivirus sequences</li>
+<li>Clarify whether DBR-X fine-tuning on immunological paths is warranted as a Phase 2 — depends on whether Phase 1 BioThings traversal yields enough curated paths to serve as training data</li>
+<li>Both PIs to review and approve before committing lab effort</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Su lab:</strong> Low-Medium. 1 computational researcher, ~2–3 weeks. BioThings Explorer traversals, path curation and ranking, translation of paths into testable sequence-level predictions. No new infrastructure needed — uses existing BioThings APIs and Biolink schema. Potential medium effort if IGHV allele-level schema extension is pursued in Phase 2.</li>
+<li><strong>Briney lab:</strong> Low. 1 researcher, ~1–2 weeks. Preparation of curated mAb table from existing Zika/Dengue datasets, CurrAb embedding generation and cluster analysis for the characterized mAbs. All data and models already exist; effort is in curation and analysis rather than new data generation.</li>
+</ul>
+  </div>
+  <div class="panel" id="panel-1">
+<h1>Knowledge Graph-Guided Discovery of Antibody Repertoire Features Predictive of Broad Viral Neutralization</h1>
+<p><strong>Bryan Briney + Andrew I. Su</strong> 2025-01-15<br />
+<strong>Confidence:</strong> Moderate</p>
+<h2>Scientific Rationale</h2>
+<p>The Briney lab has generated one of the largest curated resources of human antibody sequences (~451M sequences in the Observed Antibody Space, ~1.6M natively paired heavy-light chain sequences) and has developed specialized antibody language models (AbLMs) trained with curriculum learning and preferential CDR3 masking. These models can score antibody sequences for properties like naturalness, developmental stage, and likely antigen-binding features. However, connecting antibody sequence features to the broader landscape of known biological mechanisms—understanding <em>which</em> molecular pathways, gene expression programs, or host factors are associated with the generation of potent broadly neutralizing antibodies (bnAbs)—requires integration across heterogeneous biomedical data sources that the Briney lab does not specialize in.</p>
+<p>The Su lab's BioThings Explorer federates over 60 biomedical knowledge sources and enables multi-step reasoning queries across genes, diseases, drugs, pathways, and molecular interactions. Their recent DBR-X framework provides explainable graph neural network-based link prediction, and their BTE-RAG system can ground LLM queries in federated biomedical knowledge. However, the Su lab lacks deep domain expertise in antibody biology, repertoire-scale sequence data, and the specialized language models needed to extract meaningful features from immunoglobulin sequences.</p>
+<p>A concrete convergence point exists around SARS-CoV-2, where both labs have significant investments: Briney's lab has characterized antibody responses from seropositive donors using single-cell VDJ sequencing and antigen-barcoded sorting, while the Su lab built outbreak.info for SARS-CoV-2 variant surveillance and has deep knowledge graph representations linking viral mutations to immune escape, drug mechanisms, and clinical outcomes. By combining Briney's antibody repertoire features with Su's knowledge graph infrastructure, they could systematically identify host and viral factors that predict whether a donor's B cell repertoire will generate broadly neutralizing versus strain-specific antibodies—a question neither lab can answer alone.</p>
+<h2>True Complementarity</h2>
+<ul>
+<li><strong>Briney contributes:</strong> Natively paired heavy-light chain antibody sequences from SARS-CoV-2 seropositive donors with known neutralization breadth; trained AbLM embeddings (from the curriculum learning and CDR3-focused masking models) that encode sequence-level features of each donor's repertoire; V(D)J gene usage, somatic hypermutation profiles, and clonotype expansion metrics from single-cell data; and the AntiRef clustered reference framework for contextualizing unusual clonotypes.</li>
+<li><strong>Su contributes:</strong> BioThings Explorer federated queries linking V-gene identifiers, cytokine pathways, HLA alleles, and germinal center biology genes to phenotypic and clinical data across dozens of databases; the DBR-X explainable GNN framework for predicting novel gene–phenotype links from the knowledge graph; and DrugMechDB path-based reasoning to connect identified host factors to potential immunomodulatory interventions that could enhance bnAb responses.</li>
+<li><strong>Gap filled:</strong> Neither lab can independently connect donor-level antibody repertoire features (sequence embeddings, clonal diversity metrics, V-gene biases) to the broader molecular context (pathway enrichment, HLA associations, cytokine milieu) in a systematic, multi-source, explainable manner. Briney's data provides the ground truth antibody phenotypes; Su's infrastructure provides the biomedical context layer needed to generate mechanistic hypotheses about what drives breadth.</li>
+</ul>
+<h2>Concrete First Experiment</h2>
+<p>Using Briney's existing single-cell VDJ + transcriptomic data from SARS-CoV-2 seropositive donors (already published/available), extract per-donor feature vectors: (1) AbLM-derived sequence embeddings averaged across each donor's spike-reactive B cell clonotypes, (2) V-gene usage distributions, (3) SHM load distributions, and (4) differentially expressed genes from the scRNA-seq transcriptomic component of those same B cells. Su's team would then use BioThings Explorer to perform systematic enrichment of the differentially expressed genes against pathway databases (Reactome, GO, KEGG) and link them via multi-hop knowledge graph traversals to known regulators of antibody class-switching, germinal center dynamics, and broadly neutralizing antibody development (e.g., Bcl-6, T-bet, CXCR5 signaling). The deliverable from this 2–3 week effort would be a ranked list of host pathways and genes whose expression in antigen-reactive B cells correlates with repertoire features associated with neutralization breadth (e.g., higher SHM, more diverse V-gene usage, longer CDR3s). The Briney lab would validate the top 3–5 pathway hits by checking whether the same associations hold in their longitudinal 4-year repertoire drift dataset from healthy donors, looking for temporal correlations between pathway gene expression and clonal diversification.</p>
+<h2>Benefits to Each Lab</h2>
+<ul>
+<li><strong>Briney benefits:</strong> Gains a mechanistic interpretation layer for their antibody repertoire datasets that goes beyond sequence-level description. Specifically, identifying host pathways (e.g., specific cytokine or transcription factor programs) that correlate with bnAb-like repertoire features would strengthen the biological narrative of their single-cell atlas and longitudinal drift papers, and could inform their vaccine design efforts (e.g., Lassa GPC immunogen work) by suggesting adjuvant strategies that promote the desired B cell programs.</li>
+<li><strong>Su benefits:</strong> Gains a high-value biological use case demonstrating that BioThings Explorer and DBR-X can generate actionable hypotheses in antibody immunology—a domain where knowledge graphs have been underutilized. This extends the Biomedical Data Translator's demonstrated utility into a new biological domain (adaptive immune repertoires) and provides a compelling example of federated knowledge retrieval applied to single-cell immunology data for future grant applications and publications.</li>
+</ul>
+<h2>Open Questions / Next Steps</h2>
+<ul>
+<li>Confirm that Briney's existing SARS-CoV-2 seropositive donor scRNA-seq datasets have sufficient donor-level sample size (n ≥ 10–15 donors with paired transcriptomic + VDJ data) to detect meaningful associations.</li>
+<li>Determine whether neutralization breadth phenotyping data (e.g., pseudovirus neutralization against multiple variants) exists for those same donors, or whether breadth must be inferred from sequence features alone.</li>
+<li>Assess whether BioThings Explorer currently indexes sufficient germinal center biology and B cell differentiation pathway data, or whether additional Wikidata curation of immunological ontologies would be a prerequisite.</li>
+<li>Discuss data sharing logistics given that some donor data may have consent restrictions on sharing raw sequences outside Scripps.</li>
+<li>Evaluate whether a follow-up phase could apply the DBR-X GNN framework to predict novel gene targets that promote bnAb development, which could be tested experimentally using Briney's transgenic mouse models (VRC01-gH or huVH1-2 KI mice).</li>
+</ul>
+<h2>Effort / Resources</h2>
+<ul>
+<li><strong>Briney lab:</strong> Low–Medium. Requires a computational postdoc or graduate student (~1–2 weeks) to extract feature vectors from existing processed single-cell datasets and AbLM embeddings. No new wet-lab experiments needed for the first phase.</li>
+<li><strong>Su lab:</strong> Medium. Requires a bioinformatics developer (~2–3 weeks) to set up BioThings Explorer traversal queries tailored to the antibody biology domain, run enrichment analyses, and generate the ranked pathway/gene lists. May require some Wikidata curation effort if immunological knowledge graph coverage is thin in specific areas.</li>
+</ul>
+  </div>
+  <script>
+    (function () {
+      var links = document.querySelectorAll('nav a');
+      var panels = document.querySelectorAll('.panel');
+
+      function activate(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.dataset.target === id);
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('active', p.id === id);
+        });
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(a.dataset.target);
+        });
+      });
+
+      // Show the first tab by default
+      if (links.length) activate(links[0].dataset.target);
+    })();
+  </script>
+</body>
+</html>
